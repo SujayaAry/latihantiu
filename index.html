@@ -438,10 +438,10 @@
     no28_pembahasan1: 2, no28_pembahasan2: 1.2,
     no33_pembahasan1: 1.4, no33_pembahasan2: 1.4
   };
-  function aturUkuran(im, u){
+  function aturUkuran(im, u, lebar = im.naturalWidth, tinggi = im.naturalHeight){
     const m = u.match(/(no\d+)_(soal|opsi|pembahasan)([A-E]|\d*)/i);
-    if (!m || !im.naturalHeight) return;
-    const rasio = im.naturalWidth / im.naturalHeight;
+    if (!m || !tinggi) return;
+    const rasio = lebar / tinggi;
     let kotak = 1;
     if (m[2] !== 'opsi'){
       const nama = m[1] + '_' + m[2] + m[3];
@@ -453,7 +453,11 @@
     im.style.height = 'auto';
     im.style.maxHeight = 'none';
   }
+  var GAMBAR = {};   // gambar yang sudah ditemukan: nama -> {src, lebar, tinggi}
   function pasangGambar(im, u){
+    const ada = GAMBAR[u];
+    if (ada){ aturUkuran(im, u, ada.lebar, ada.tinggi); im.src = ada.src; return; }
+    im.addEventListener('load', () => { GAMBAR[u] = { src: im.getAttribute('src'), lebar: im.naturalWidth, tinggi: im.naturalHeight }; });
     im.addEventListener('load', () => aturUkuran(im, u));
     if (/^(data:|https?:)/i.test(u) || /\.(png|jpe?g|gif|webp|svg)$/i.test(u)){ im.src = u; return; }
     let n = 0;
@@ -494,6 +498,17 @@
       else { cur.appendChild(document.createTextNode(p)); }
     });
   }
+  var praMuat = [];  // disimpan agar gambar tetap ada di memori
+  function muatAwal(){
+    praMuat = [];
+    const teks = bankSoal.map(q => [q.soal, ...q.opsi.map(o => o.teks)].join(' ')).join(' ');
+    new Set([...teks.matchAll(/\[gambar:([^\]]+)\]/gi)].map(m => m[1].trim())).forEach(nama => {
+      const u = alamatGambarAman(nama);
+      if (!u) return;
+      const im = new Image(), wadah = document.createElement('div');
+      wadah.appendChild(im); pasangGambar(im, u); praMuat.push(im);
+    });
+  }
   function pad(n){ return String(n).padStart(2,'0'); }
   function fmt(t){
     const h = Math.floor(t / 3600), m = Math.floor(t % 3600 / 60), s = t % 60;
@@ -515,6 +530,7 @@
     catch (err){ alert(err.message); return; }
     TOTAL = bankSoal.length;
     answers = Array(TOTAL).fill(null);
+    muatAwal();
     $('pNama').textContent = $('inNama').value.trim();
     $('pPeserta').textContent = $('inPeserta').value.trim();
     $('pDurasi').textContent = teksDurasi(durasiDetik);
@@ -571,9 +587,17 @@
       if (tempAnswer === i){ const d = document.createElement('span'); d.className = 'dot'; radio.appendChild(d); }
       const txt = document.createElement('span'); txt.className = 'opt-text'; rich(txt, q.opsi[i].teks);
       lab.append(letter, radio, txt);
-      lab.onclick = () => { tempAnswer = i; renderQuestion(); };
+      lab.onclick = () => { tempAnswer = i; tandaiPilihan(); };
       box.appendChild(lab);
     }
+  }
+  function tandaiPilihan(){
+    [...$('options').children].forEach((lab, i) => {
+      const dipilih = tempAnswer === i, radio = lab.querySelector('.radio');
+      lab.classList.toggle('selected', dipilih);
+      radio.textContent = '';
+      if (dipilih){ const d = document.createElement('span'); d.className = 'dot'; radio.appendChild(d); }
+    });
   }
   $('layoutToggle').addEventListener('change', e => {
     $('options').classList.toggle('horizontal', e.target.checked);
