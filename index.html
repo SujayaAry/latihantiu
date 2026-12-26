@@ -430,7 +430,31 @@
   }
   // Nama gambar boleh tanpa ekstensi: dicoba satu per satu sampai ada yang cocok.
   var EKSTENSI = ['.png','.jpg','.jpeg','.webp','.gif','.svg','.PNG','.JPG','.JPEG'];
+  // ===== UKURAN GAMBAR =====
+  // Satuannya "kotak": 1 = setinggi gambar opsi jawaban. Gambar opsi selalu 1.
+  var TINGGI_KOTAK = 110;            // piksel; ubah untuk memperbesar/memperkecil semuanya
+  var UKURAN = {                     // pengecualian per gambar: ubah angkanya jika perlu
+    no9_pembahasan1: 2,  no10_pembahasan1: 2,  no11_pembahasan1: 2.5,
+    no28_pembahasan1: 2, no28_pembahasan2: 1.2,
+    no33_pembahasan1: 1.4, no33_pembahasan2: 1.4
+  };
+  function aturUkuran(im, u){
+    const m = u.match(/(no\d+)_(soal|opsi|pembahasan)([A-E]|\d*)/i);
+    if (!m || !im.naturalHeight) return;
+    const rasio = im.naturalWidth / im.naturalHeight;
+    let kotak = 1;
+    if (m[2] !== 'opsi'){
+      const nama = m[1] + '_' + m[2] + m[3];
+      // bawaan: pola (soal, pembahasan1) = 3 baris; hasil (pembahasan2 dst.) atau deret 1 baris = 1,2
+      kotak = UKURAN[nama] || (rasio >= 2.5 || Number(m[3]) > 1 ? 1.2 : 3);
+    }
+    im.style.width = Math.round(kotak * TINGGI_KOTAK * rasio) + 'px';
+    im.style.maxWidth = '100%';
+    im.style.height = 'auto';
+    im.style.maxHeight = 'none';
+  }
   function pasangGambar(im, u){
+    im.addEventListener('load', () => aturUkuran(im, u));
     if (/^(data:|https?:)/i.test(u) || /\.(png|jpe?g|gif|webp|svg)$/i.test(u)){ im.src = u; return; }
     let n = 0;
     im.onerror = () => {
