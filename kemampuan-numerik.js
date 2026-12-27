@@ -1,5 +1,5 @@
-/* ===== BANK SOAL: KEMAMPUAN NUMERIK (16 soal) =====
-   Sumber: Try_Out_SKD_CASN_2027_Part_7.docx (nomor soal dan gambar mengikuti urutan file js: verbal, numerik, figural).
+/* ===== BANK SOAL: KEMAMPUAN NUMERIK (33 soal) =====
+   Sumber: Try_Out_SKD_CASN_2027_Part_7.docx dan Part_39.docx (nomor soal dan gambar mengikuti urutan file js: verbal, numerik, figural).
    Gambar: [gambar:gambar/no<nomor>_soal], [gambar:gambar/no<nomor>_opsi<A-E>],
            [gambar:gambar/no<nomor>_pembahasan<urutan>]  (ekstensi dicari otomatis oleh index.html)
    Tabel: [tabel:Judul1|Judul2//a|b//c|d] atau [tabel0:...] tanpa baris judul.
@@ -501,6 +501,533 @@ window.BANK_SOAL['kemampuan-numerik'] = {
           "teks": "2021",
           "bobot": 0,
           "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 45 ----- (Part_39 no. 38)
+    {
+      "soal": "Nilai dari 455 × 42/35 adalah ...",
+      "opsi": [
+        {
+          "teks": "536",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "546",
+          "bobot": 5,
+          "pembahasan": "455 × 42/35\n= (455 ÷ 35) × 42\n= 13 × 42\n= 546"
+        },
+        {
+          "teks": "556",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "566",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "576",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 46 ----- (Part_39 no. 39)
+    {
+      "soal": "Sebuah perusahaan ekspedisi sedang menentukan kombinasi jumlah perjalanan dan kapasitas barang yang dapat diangkut pada setiap perjalanan. Kombinasi yang menghasilkan total kapasitas angkut yang sama adalah ...",
+      "opsi": [
+        {
+          "teks": "16 × 450 sama dengan 20 × 350",
+          "bobot": 0,
+          "pembahasan": "16 × 450 = 7.200 dan 20 × 350 = 7.000\nMuatan tidak sama."
+        },
+        {
+          "teks": "24 × 375 sama dengan 30 × 280",
+          "bobot": 0,
+          "pembahasan": "24 × 375 = 9.000 dan 30 × 280 = 8.400\nMuatan tidak sama."
+        },
+        {
+          "teks": "28 × 320 sama dengan 32 × 280",
+          "bobot": 5,
+          "pembahasan": "28 × 320 = 8.960 dan 32 × 280 = 8.960\nMuatan sama.\nJadi, kombinasi yang menghasilkan total kapasitas angkut yang sama adalah 28 × 320 dan 32 × 280."
+        },
+        {
+          "teks": "36 × 240 sama dengan 40 × 210",
+          "bobot": 0,
+          "pembahasan": "36 × 240 = 8.640 dan 40 × 210 = 8.400\nMuatan tidak sama."
+        },
+        {
+          "teks": "27 × 280 sama dengan 30 × 240",
+          "bobot": 0,
+          "pembahasan": "27 × 280 = 7.560 dan 30 × 240 = 7.200\nMuatan tidak sama."
+        }
+      ]
+    },
+    // ----- No. 47 ----- (Part_39 no. 40)
+    {
+      "soal": "Sebuah gudang memiliki sejumlah kaleng minuman yang akan disusun ke dalam beberapa rak. Kombinasi yang menghasilkan jumlah kaleng pada setiap rak yang sama adalah ...",
+      "opsi": [
+        {
+          "teks": "720 ÷ 18 sama dengan 950 ÷ 25",
+          "bobot": 0,
+          "pembahasan": "720 ÷ 18 = 40 dan 950 ÷ 25 = 38\nJumlah tidak sama."
+        },
+        {
+          "teks": "840 ÷ 21 sama dengan 1.120 ÷ 32",
+          "bobot": 0,
+          "pembahasan": "840 ÷ 21 = 40 dan 1.120 ÷ 32 = 35\nJumlah tidak sama."
+        },
+        {
+          "teks": "900 ÷ 25 sama dengan 1.250 ÷ 25",
+          "bobot": 0,
+          "pembahasan": "900 ÷ 25 = 36 dan 1.250 ÷ 25 = 50\nJumlah tidak sama."
+        },
+        {
+          "teks": "1.120 ÷ 28 sama dengan 1.440 ÷ 36",
+          "bobot": 5,
+          "pembahasan": "1.120 ÷ 28 = 40 dan 1.440 ÷ 36 = 40\nJumlah sama.\nJadi, kombinasi yang tepat adalah 1.120 ÷ 28 dan 1.440 ÷ 36."
+        },
+        {
+          "teks": "1.260 ÷ 35 sama dengan 1.500 ÷ 50",
+          "bobot": 0,
+          "pembahasan": "1.260 ÷ 35 = 36 dan 1.500 ÷ 50 = 30\nJumlah tidak sama."
+        }
+      ]
+    },
+    // ----- No. 48 ----- (Part_39 no. 41)
+    {
+      "soal": "Sebuah toko akan mengemas sejumlah kelereng ke dalam beberapa kantong. Kombinasi yang menghasilkan jumlah kelereng per kantong yang sama adalah ...",
+      "opsi": [
+        {
+          "teks": "864 ÷ 24 sama dengan 980 ÷ 28",
+          "bobot": 0,
+          "pembahasan": "864 ÷ 24 = 36 dan 980 ÷ 28 = 35\nJumlah tidak sama."
+        },
+        {
+          "teks": "945 ÷ 27 sama dengan 1.152 ÷ 32",
+          "bobot": 0,
+          "pembahasan": "945 ÷ 27 = 35 dan 1.152 ÷ 32 = 36\nJumlah tidak sama."
+        },
+        {
+          "teks": "1.120 ÷ 28 sama dengan 1.350 ÷ 30",
+          "bobot": 0,
+          "pembahasan": "1.120 ÷ 28 = 40 dan 1.350 ÷ 30 = 45\nJumlah tidak sama."
+        },
+        {
+          "teks": "1.260 ÷ 28 sama dengan 1.710 ÷ 38",
+          "bobot": 5,
+          "pembahasan": "1.260 ÷ 28 = 45 dan 1.710 ÷ 38 = 45\nJumlah sama.\nJadi, kombinasi yang tepat adalah 1.260 ÷ 28 dan 1.710 ÷ 38."
+        },
+        {
+          "teks": "1.500 ÷ 30 sama dengan 1.764 ÷ 36",
+          "bobot": 0,
+          "pembahasan": "1.500 ÷ 30 = 50 dan 1.764 ÷ 36 = 49\nJumlah tidak sama."
+        }
+      ]
+    },
+    // ----- No. 49 ----- (Part_39 no. 42)
+    {
+      "soal": "Perhatikan tabel berikut![tabel:Urutan ke-|Nilai//1|0//2|3//9|24//18|?//25|72]Jika perubahan nilai mengikuti pola yang sama, nilai pada urutan ke-18 adalah ...",
+      "opsi": [
+        {
+          "teks": "23",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "29",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "30",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "31",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "51",
+          "bobot": 5,
+          "pembahasan": "Perhatikan hubungan antara urutan dan nilainya.\n• Urutan ke-1 → 3(1) − 3 = 0\n• Urutan ke-2 → 3(2) − 3 = 3\n• Urutan ke-9 → 3(9) − 3 = 24\n• Urutan ke-25 → 3(25) − 3 = 72\nMaka, pola yang digunakan adalah\nNilai = 3 × urutan − 3\nUntuk urutan ke-18 → 3(18) − 3 = 54 − 3 = 51\nJadi, nilai pada urutan ke-18 adalah 51."
+        }
+      ]
+    },
+    // ----- No. 50 ----- (Part_39 no. 43)
+    {
+      "soal": "Diberikan suatu barisan bilangan dengan pola yang tetap dan berlanjut. Beberapa suku pada barisan tersebut diketahui sebagai berikut.[tabel:Suku ke-n|Nilai//4|12//5|22//6|35]Nilai suku ke-10 adalah ...",
+      "opsi": [
+        {
+          "teks": "117",
+          "bobot": 5,
+          "pembahasan": "Diketahui:\nU4 = 12\nU5 = 22\nU6 = 35\n[gambar:gambar/no50_pembahasan1]\nJadi, nilai suku ke-10 adalah 117."
+        },
+        {
+          "teks": "122",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "127",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "135",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "142",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 51 ----- (Part_39 no. 44)
+    {
+      "soal": "Tentukan nilai x![tabel0:2|−3|0//6|9|8//4|3|x]",
+      "opsi": [
+        {
+          "teks": "−8",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "−4",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "0",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "4",
+          "bobot": 5,
+          "pembahasan": "Perhatikan bilangan pada tabel. Bilangan tersebut memiliki pola sebagai berikut.\n[gambar:gambar/no51_pembahasan1]\nMaka, diperoleh nilai x = 4."
+        },
+        {
+          "teks": "6",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 52 ----- (Part_39 no. 45)
+    {
+      "soal": "Diketahui bahwa variabel x dan y merupakan bilangan real yang memenuhi persamaan x + y = 7. Berapakah nilai 2x + y?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut!\n(1) Diketahui x − y = 1.\n(2) Diketahui 2x − y = 5.",
+      "opsi": [
+        {
+          "teks": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Salah satu pernyataan SAJA cukup untuk menjawab pertanyaan.",
+          "bobot": 5,
+          "pembahasan": "Nilai yang ditanyakan: 2x + y\nDiketahui: x dan y bilangan real dengan x + y = 7.\n\nPernyataan (1): x − y = 1\nJumlahkan kedua persamaan:\n(x + y) + (x − y) = 7 + 1\n2x = 8\nx = 4\nSubstitusikan x = 4:\n4 − y = 1\ny = 3\nMaka, 2x + y = 8 + 3 = 11.\nPernyataan (1) saja cukup.\n\nPernyataan (2): 2x − y = 5\nJumlahkan kedua persamaan:\n(x + y) + (2x − y) = 7 + 5\n3x = 12\nx = 4\nSubstitusikan x = 4:\n4 + y = 7\ny = 3\nMaka, 2x + y = 2(4) + 3 = 11.\nPernyataan (2) saja cukup.\n\nJadi, salah satu pernyataan saja cukup untuk menjawab pertanyaan."
+        },
+        {
+          "teks": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 53 ----- (Part_39 no. 46)
+    {
+      "soal": "Variabel x dan y merupakan bilangan real yang memenuhi persamaan 2x + 3y = 12. Berapakah nilai x + y?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut!\n(1) 4x + 6y = 24\n(2) x = 6 − (3/2)y",
+      "opsi": [
+        {
+          "teks": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Salah satu pernyataan SAJA cukup untuk menjawab pertanyaan.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+          "bobot": 5,
+          "pembahasan": "Nilai yang ditanyakan: x + y\n\nPernyataan (1): 4x + 6y = 24\nJika dibagi 2, hasilnya 2x + 3y = 12. Pernyataan ini sama persis dengan persamaan awal sehingga nilai x + y tidak dapat ditentukan.\nPernyataan (1) saja tidak cukup.\n\nPernyataan (2): x = 6 − (3/2)y\nx + (3/2)y = 6\nJika dikali 2, hasilnya 2x + 3y = 12. Pernyataan ini juga hanya menyatakan kembali persamaan awal.\nPernyataan (2) saja tidak cukup.\n\nKedua pernyataan bersama-sama tetap hanya memberikan satu persamaan yang sama, yaitu 2x + 3y = 12.\nJadi, kedua pernyataan bersama-sama tidak cukup untuk menjawab pertanyaan."
+        }
+      ]
+    },
+    // ----- No. 54 ----- (Part_39 no. 47)
+    {
+      "soal": "Sebuah perusahaan travel menggunakan dua jenis kendaraan untuk mengangkut penumpang, yaitu minibus dan van.[tabel:Jenis Kendaraan|Kapasitas per Kendaraan|Jumlah kendaraan//Minibus|18 penumpang|x//Van|12 penumpang|y]Diketahui jumlah minibus yang digunakan adalah 3 kali jumlah van. Berapa jumlah maksimum penumpang yang dapat diangkut seluruh kendaraan tersebut?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut.\n(1) Jumlah seluruh kendaraan yang digunakan adalah 32 unit.\n(2) Jumlah minibus yang digunakan lebih dari 20 unit.",
+      "opsi": [
+        {
+          "teks": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+          "bobot": 5,
+          "pembahasan": "[tabel:Jenis Kendaraan|Kapasitas per Kendaraan|Jumlah kendaraan//Minibus|18 penumpang|x//Van|12 penumpang|y]Misal:\n- x : Jumlah minibus yang terjual\n- y : Jumlah van yang terjual\nDiketahui:\n- Jumlah minibus yang digunakan adalah 3 kali jumlah van, x = 3y\n- Jumlah maksimum penumpang: 18x + 12y\nPernyataan (1): Jumlah seluruh kendaraan yang digunakan adalah 32 unit.\nx + y = 32 → x = 3y\n3y + y = 32\n4y = 32\ny = 8\nSehingga:\nx + y = 32\nx + 8 = 32\nx = 32 − 8\nx = 24\nJumlah maksimum penumpang:\n18x + 12y = 18(24) + 12(8)\n= 432 + 96\n= 528 penumpang\nJadi, Pernyataan (1) SAJA cukup untuk menjawab pertanyaan.\nPernyataan (2): Jumlah minibus yang digunakan lebih dari 20 unit.\nx > 20\nInformasi tersebut hanya menunjukkan bahwa jumlah minibus lebih dari 20 unit, tetapi tidak memberikan nilai pasti x.\nMisalnya:\nx = 21 dan y = 7\natau\nx = 24 dan y = 8\nKeduanya memenuhi x = 3y, tetapi menghasilkan jumlah penumpang yang berbeda.\nJadi, Pernyataan (2) SAJA tidak cukup untuk menjawab pertanyaan."
+        },
+        {
+          "teks": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Salah satu pernyataan SAJA cukup untuk menjawab pertanyaan.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 55 ----- (Part_39 no. 48)
+    {
+      "soal": "Sebuah percetakan menggunakan dua sistem produksi, yaitu produksi reguler dan produksi ekspres, untuk menyelesaikan pesanan yang berbeda. Data penggunaan mesin ditunjukkan pada tabel berikut.[tabel:Sistem Produksi|Jumlah Mesin|Waktu Penyelesaian//Produksi Reguler|6 mesin|18 jam//Produksi Ekspres|m mesin|t jam]Apakah sistem produksi ekspres dapat menyelesaikan pesanan dalam waktu maksimal 9 jam?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut!\n(1) Setiap mesin pada kedua sistem memiliki kemampuan produksi yang sama dan sistem produksi ekspres menggunakan 12 mesin.\n(2) Jumlah buku yang harus dicetak oleh sistem produksi reguler dan sistem produksi ekspres sama.",
+      "opsi": [
+        {
+          "teks": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+          "bobot": 5,
+          "pembahasan": "Pernyataan (1):\nSetiap mesin memiliki kemampuan yang sama dan sistem ekspres menggunakan 12 mesin, tetapi belum diketahui apakah jumlah buku pada sistem ekspres sama dengan jumlah buku pada sistem reguler. Jika jumlah pesanannya berbeda, waktu yang dibutuhkan juga dapat berbeda.\nPernyataan (1) saja tidak cukup.\n\nPernyataan (2):\nJumlah buku yang dicetak kedua sistem sama, tetapi belum diketahui jumlah mesin pada sistem ekspres maupun kemampuan setiap mesinnya.\nPernyataan (2) saja tidak cukup.\n\nKedua pernyataan bersama-sama:\nJumlah buku sama dan kemampuan setiap mesin sama sehingga berlaku perbandingan berbalik nilai.[tabel0:6 mesin|→|18 jam//12 mesin|→|t jam]t = (6 × 18)/12\n= 9 jam\nSistem ekspres memerlukan waktu tepat 9 jam sehingga masih memenuhi batas maksimal.\nJadi, DUA pernyataan BERSAMA-SAMA cukup, tetapi SATU pernyataan SAJA tidak cukup."
+        },
+        {
+          "teks": "Salah satu pernyataan SAJA cukup untuk menjawab pertanyaan.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 56 ----- (Part_39 no. 49)
+    {
+      "soal": "Sebuah kolam renang sedang dikosongkan menggunakan beberapa pompa air yang memiliki kemampuan kerja sama. Jika jumlah pompa ditambah 5 pompa, apakah waktu yang diperlukan untuk mengosongkan kolam menjadi kurang dari 6 jam? Pilihlah informasi yang cukup untuk menjawab pertanyaan tersebut!\n(1) 15 pompa dapat mengosongkan kolam dalam waktu 10 jam.\n(2) Volume air yang terdapat di dalam kolam adalah 18.000 liter.",
+      "opsi": [
+        {
+          "teks": "Cukup (1)",
+          "bobot": 5,
+          "pembahasan": "(1) 15 pompa dapat mengosongkan kolam dalam waktu 10 jam. Informasi (1) memberikan hubungan antara jumlah pompa dan waktu untuk mengosongkan kolam.\nDiketahui:[tabel:Pompa||Waktu//15|→|10 jam//15 + 5 = 20 mesin|→|x jam]Karena semakin banyak pompa, waktu yang dibutuhkan semakin sedikit, maka digunakan perbandingan berbalik nilai.\nx = (15 × 10)/20\nx = 15/2\n= 7 1/2 jam\nKarena 7 1/2 jam > 6 jam, maka waktu yang diperlukan untuk mengosongkan kolam tidak kurang dari 6 jam.\nJadi, pernyataan (1) cukup.\n(2) Volume air yang terdapat di dalam kolam adalah 18.000 liter.\nInformasi (2) hanya menyebutkan volume kolam, tetapi tidak memberikan hubungan antara jumlah pompa dan waktu yang diperlukan untuk mengosongkan kolam, sehingga tidak dapat digunakan untuk menjawab pertanyaan.\nMaka, pernyataan (2) tidak cukup"
+        },
+        {
+          "teks": "Cukup (2)",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Informasi (1) dan (2)",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Menggunakan (1) saja atau (2) saja",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Kedua informasi tidak cukup",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 57 ----- (Part_39 no. 50)
+    {
+      "soal": "Perhatikan informasi berikut!Perhatikan informasi berikut![tabel:Tim|Jumlah Petugas|Waktu Penyelesaian//Tim Penataan Taman A|6 orang|15 hari//Tim Penataan Taman B|x orang|t hari]Tim Penataan Taman A dan Tim Penataan Taman B mengerjakan bagian taman yang berbeda. Apakah Tim Penataan Taman B dapat menyelesaikan seluruh pekerjaannya dalam waktu maksimal 10 hari? Pilihlah informasi yang cukup untuk menjawab pertanyaan tersebut!\n1. Tim Penataan Taman B terdiri dari 10 petugas dan setiap petugas memiliki kecepatan kerja yang sama dengan petugas pada Tim Penataan Taman A.\n2. Luas taman yang harus ditata oleh Tim Penataan Taman B sama persis dengan luas taman yang ditata oleh Tim Penataan Taman A.",
+      "opsi": [
+        {
+          "teks": "Pernyataan (1) SAJA cukup untuk menjawab.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (2) SAJA cukup untuk menjawab.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab.",
+          "bobot": 5,
+          "pembahasan": "(1) Tim Penataan Taman B terdiri dari 10 petugas dan setiap petugas memiliki kecepatan kerja yang sama dengan petugas pada Tim Penataan Taman A.\nDiketahui Tim B memiliki 10 petugas dengan kecepatan kerja yang sama. Namun, luas taman yang harus ditata Tim B belum diketahui, sehingga belum dapat ditentukan waktu yang diperlukan.\nPernyataan (1) saja → tidak cukup\n(2) Luas taman yang harus ditata oleh Tim Penataan Taman B sama persis dengan luas taman yang ditata oleh Tim Penataan Taman A.\nDiketahui luas taman yang ditangani kedua tim sama. Namun, jumlah petugas dan kecepatan kerja Tim B belum diketahui, sehingga waktu penyelesaiannya belum dapat ditentukan.\nPernyataan (2) saja → tidak cukup.\nPernyataan (1) dan (2) bersama-sama → cukup.\nDiketahui:[tabel:Tim|Jumlah Petugas|Waktu Penyelesaian//Tim Penataan Taman A|6 orang|15 hari//Tim Penataan Taman B|x = 10 orang|t hari]Kecepatan setiap petugas sama.\nLuas taman yang ditangani kedua tim sama.\nMaka,\nx = (6 × 15)/10\nx = 18/2\n= 9 hari\nKarena 9 hari ≤ 10 hari, maka Tim Penataan Taman B dapat menyelesaikan pekerjaannya dalam waktu maksimal 10 hari. Jadi, dua pernyataan bersama-sama cukup untuk menjawab."
+        },
+        {
+          "teks": "Pernyataan (1) SAJA cukup atau (2) SAJA cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (1) DAN (2) bersama-sama TIDAK cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 58 ----- (Part_39 no. 51)
+    {
+      "soal": "Perhatikan pembagian anggaran kegiatan berikut![tabel:Kegiatan|Anggaran//Dekorasi|Rp A//Konsumsi|Rp B]Berapakah jumlah seluruh anggaran Dekorasi dan Konsumsi?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut!\n(1) Anggaran Dekorasi adalah Rp2.400.000,00.\n(2) Anggaran Konsumsi adalah Rp3.000.000,00 dan jumlah tersebut 25% lebih besar daripada anggaran Dekorasi.",
+      "opsi": [
+        {
+          "teks": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+          "bobot": 5,
+          "pembahasan": "Pernyataan (1):\nHanya anggaran Dekorasi yang diketahui, sedangkan anggaran Konsumsi belum diketahui.\nPernyataan (1) saja tidak cukup.\n\nPernyataan (2):\n3.000.000 = 125% × Dekorasi\nDekorasi = (3.000.000 × 100)/125\nDekorasi = 2.400.000\nJumlah seluruh anggaran = 2.400.000 + 3.000.000 = Rp5.400.000,00\nPernyataan (2) saja cukup.\n\nJadi, pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup."
+        },
+        {
+          "teks": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (1) SAJA cukup atau pernyataan (2) SAJA cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 59 ----- (Part_39 no. 52)
+    {
+      "soal": "Sebuah percetakan mendapat tugas untuk menyelesaikan pencetakan sejumlah buku dalam waktu tertentu.\nPekerjaan tersebut dapat dikerjakan oleh dua tim dengan informasi sebagai berikut.[tabel:Tim|Jumlah Pekerja|Waktu Penyelesaian//Tim A|6 orang|20 hari//Tim B|n orang|x hari]Apakah Tim B dapat menyelesaikan pekerjaan tersebut dalam waktu paling lama 12 hari?\nPilihlah informasi yang cukup untuk menjawab pertanyaan tersebut!\nPernyataan (1):\nSetiap pekerja memiliki kecepatan kerja yang sama dan Tim B terdiri atas 10 orang.\nPernyataan (2):\nJumlah buku yang harus dicetak oleh Tim A dan Tim B sama.",
+      "opsi": [
+        {
+          "teks": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+          "bobot": 5,
+          "pembahasan": "Yang ditanyakan: Apakah Tim B dapat menyelesaikan pekerjaan tersebut dalam waktu paling lama 12 hari?\nPernyataan (1): Setiap pekerja memiliki kecepatan kerja yang sama, dan Tim B terdiri atas 10 orang.\nDari pernyataan tersebut belum diketahui apakah target yang dihasilkan sama atau tidak, karena kecepatan kerja yang sama jika jumlah anggota tim atau waktunya yang berbeda, belum tentu menghasilkan jumlah produksi sama.\nPernyataan (1) tidak cukup\nPernyataan (2): Jumlah buku yang harus dicetak oleh Tim A dan Tim B sama.\nNamun, belum diketahui jumlah pekerja Tim B dan kecepatan kerja setiap pekerjanya.\nSehingga, waktu yang diperlukan Tim B belum dapat ditentukan.\nBelum bisa menjawab pertanyaan, maka Pernyataan (2) saja tidak cukup.\nPernyataan (1) dan (2)\nDiketahui,\n• Tim A = 6 pekerja\n• Waktu pengerjaan = 20 hari\n• Tim B = 10 pekerja\n• Kecepatan setiap pekerja sama\n• Jumlah buku yang harus dicetak oleh Tim A dan Tim B sama.\nUntuk menyelesaikannya dapat kita gunakan perbandingan berbalik nilai.\n[gambar:gambar/no59_pembahasan1]\n6/10 = x/20\nx = (20 × 6)/10\nx = 120/10\nx = 12 hari\nPertanyaannya adalah apakah pekerjaan dapat diselesaikan dalam paling lama 12 hari.\nKarena 12 ≤ 12, maka jawabannya iya.\nPernyataan (1) & (2) bersama-sama cukup."
+        },
+        {
+          "teks": "Pernyataan (1) SAJA cukup atau (2) SAJA cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 60 ----- (Part_39 no. 53)
+    {
+      "soal": "Sebuah HP memiliki persentase baterai sebesar 10%. Setelah diisi daya hingga baterai mencapai 30%, HP tersebut mampu digunakan untuk mengunduh data sebesar 1.500 MB.\nJika banyak data yang dapat diunduh dianggap berbanding lurus dengan kenaikan persentase baterai, berapakah banyak data yang dapat diunduh ketika persentase baterai HP dinaikkan dari 10% hingga 70%?",
+      "opsi": [
+        {
+          "teks": "3.000 MB",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "4.500 MB",
+          "bobot": 5,
+          "pembahasan": "Kenaikan baterai dari 10% menjadi 30%:\n30% − 10% = 20%\nKenaikan sebesar 20% mampu digunakan untuk mengunduh data sebesar 1.500 MB.\nKenaikan baterai dari 10% menjadi 70%:\n70% − 10% = 60%\nGunakan perbandingan senilai.[tabel0:20%|→|1.500 MB//60%|→|x]20/60 = 1.500/x\n1/3 = 1.500/x\nx = 3 × 1.500\n= 4.500 MB\nJadi, data yang dapat diunduh adalah 4.500 MB."
+        },
+        {
+          "teks": "5.000 MB",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "5.500 MB",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "6.000 MB",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 61 ----- (Part_39 no. 54)
+    {
+      "soal": "Sebanyak 480 pegawai sebuah perusahaan akan mengikuti kegiatan pelatihan di luar kota. Untuk menuju lokasi kegiatan, perusahaan menyediakan tiga jenis bus dengan kapasitas sebagai berikut.[tabel:Jenis Bus|Kapasitas//Bus A|40 orang//Bus B|60 orang//Bus C|80 orang]Ketentuannya sebagai berikut.\n(1) Seluruh pegawai harus dapat terangkut.\n(2) Jumlah kursi kosong dari seluruh bus yang digunakan tidak boleh lebih dari 20 kursi.\nKombinasi bus yang memenuhi ketentuan tersebut adalah ...",
+      "opsi": [
+        {
+          "teks": "2 Bus A dan 3 Bus C",
+          "bobot": 0,
+          "pembahasan": "2(40) + 3(80) = 320\nKapasitas tidak cukup untuk 480 pegawai."
+        },
+        {
+          "teks": "5 Bus B dan 3 Bus C",
+          "bobot": 0,
+          "pembahasan": "5(60) + 3(80) = 300 + 240 = 540\nKursi kosong: 540 − 480 = 60 kursi.\nKarena 60 > 20, pilihan ini tidak memenuhi ketentuan."
+        },
+        {
+          "teks": "3 Bus A, 2 Bus B, dan 3 Bus C",
+          "bobot": 5,
+          "pembahasan": "3(40) + 2(60) + 3(80) = 120 + 120 + 240 = 480\nSeluruh pegawai dapat terangkut dan tidak ada kursi kosong.\nJadi, kombinasi bus yang memenuhi seluruh ketentuan adalah 3 Bus A, 2 Bus B, dan 3 Bus C."
+        },
+        {
+          "teks": "2 Bus A, 2 Bus B, dan 3 Bus C",
+          "bobot": 0,
+          "pembahasan": "2(40) + 2(60) + 3(80) = 80 + 120 + 240 = 440\nKapasitas tidak cukup untuk 480 pegawai."
+        },
+        {
+          "teks": "4 Bus A, 2 Bus B, dan 2 Bus C",
+          "bobot": 0,
+          "pembahasan": "4(40) + 2(60) + 2(80) = 160 + 120 + 160 = 440\nKapasitas tidak cukup untuk 480 pegawai."
         }
       ]
     }
