@@ -1,5 +1,5 @@
-/* ===== BANK SOAL: KEMAMPUAN VERBAL (11 soal) =====
-   Sumber: Try_Out_SKD_CASN_2027_Part_7.docx (nomor soal dan gambar mengikuti urutan file js: verbal, numerik, figural).
+/* ===== BANK SOAL: KEMAMPUAN VERBAL (20 soal) =====
+   Sumber: Try_Out_SKD_CASN_2027_Part_7.docx dan Part_39.docx (nomor soal dan gambar mengikuti urutan file js: verbal, numerik, figural).
    Gambar: [gambar:gambar/no<nomor>_soal], [gambar:gambar/no<nomor>_opsi<A-E>],
            [gambar:gambar/no<nomor>_pembahasan<urutan>]  (ekstensi dicari otomatis oleh index.html)
    Tabel: [tabel:Judul1|Judul2//a|b//c|d] atau [tabel0:...] tanpa baris judul.
@@ -346,6 +346,285 @@ window.BANK_SOAL['kemampuan-verbal'] = {
           "teks": "Kursi kosong ada di antara Bu Lili dan Bagus",
           "bobot": 5,
           "pembahasan": "Misalkan:\nBL = Bu Lili\nA = Amanda\nB = Bagus\nC = Calista\nD = Daniel\nE = Eksanti\nF = Faiz\nGambar lingkaran dengan delapan tempat duduk, lalu susun pernyataan yang diketahui secara melingkar sehingga terbentuk:\n[gambar:gambar/no11_pembahasan1]\nJadi, pernyataan yang benar adalah kursi kosong ada di antara Bu Lili dan Bagus."
+        }
+      ]
+    },
+    // ----- No. 36 ----- (Part_39 no. 31)
+    {
+      "soal": "Tidak ada peneliti yang terlibat dalam proyek rahasia yang diperbolehkan memublikasikan hasil risetnya.\nSeorang peneliti baru saja memublikasikan hasil risetnya di jurnal internasional dan memperoleh penghargaan.\nKesimpulan yang paling tepat adalah ...",
+      "opsi": [
+        {
+          "teks": "Semua peneliti yang memperoleh penghargaan tidak terlibat dalam proyek rahasia.",
+          "bobot": 0,
+          "pembahasan": "Kesimpulan ini menggeneralisasi semua peneliti yang memperoleh penghargaan, sedangkan premis hanya memberikan informasi tentang seorang peneliti."
+        },
+        {
+          "teks": "Peneliti tersebut tidak terlibat dalam proyek rahasia.",
+          "bobot": 5,
+          "pembahasan": "Premis pertama menyatakan bahwa tidak ada peneliti yang terlibat dalam proyek rahasia yang diperbolehkan memublikasikan hasil risetnya. Dengan kata lain, jika seorang peneliti dapat memublikasikan hasil risetnya, ia bukan peneliti yang terlibat dalam proyek rahasia.\nPada premis kedua diketahui bahwa seorang peneliti telah memublikasikan hasil risetnya di jurnal internasional. Oleh sebab itu, peneliti tersebut tidak mungkin terlibat dalam proyek rahasia.\nJadi, kesimpulan yang paling tepat adalah peneliti tersebut tidak terlibat dalam proyek rahasia."
+        },
+        {
+          "teks": "Semua peneliti yang tidak terlibat proyek rahasia pasti memperoleh penghargaan.",
+          "bobot": 0,
+          "pembahasan": "Kesimpulan ini tidak didukung oleh informasi dalam premis."
+        },
+        {
+          "teks": "Tidak ada peneliti yang boleh memublikasikan hasil riset.",
+          "bobot": 0,
+          "pembahasan": "Kesimpulan ini tidak didukung oleh informasi dalam premis."
+        },
+        {
+          "teks": "Sebagian peneliti proyek rahasia memperoleh penghargaan internasional.",
+          "bobot": 0,
+          "pembahasan": "Kesimpulan ini tidak didukung oleh informasi dalam premis."
+        }
+      ]
+    },
+    // ----- No. 37 ----- (Part_39 no. 32)
+    {
+      "soal": "Semua perangkat yang menggunakan energi surya dapat mengubah energi matahari menjadi energi listrik. Sebagian perangkat yang digunakan di sekolah menggunakan energi surya. Sementara itu, beberapa perangkat di sekolah masih menggunakan sumber energi lain.\nBerdasarkan pernyataan tersebut, simpulan yang paling tepat adalah ...",
+      "opsi": [
+        {
+          "teks": "Semua perangkat di sekolah menggunakan energi surya.",
+          "bobot": 0,
+          "pembahasan": "Pernyataan ini terlalu luas atau tidak dapat disimpulkan dari informasi yang diberikan."
+        },
+        {
+          "teks": "Sebagian perangkat di sekolah dapat mengubah energi matahari menjadi energi listrik.",
+          "bobot": 5,
+          "pembahasan": "Berdasarkan pernyataan pertama, semua perangkat yang menggunakan energi surya dapat mengubah energi matahari menjadi energi listrik. Kemudian, diketahui bahwa sebagian perangkat yang digunakan di sekolah menggunakan energi surya.\nJadi, sebagian perangkat di sekolah dapat mengubah energi matahari menjadi energi listrik."
+        },
+        {
+          "teks": "Semua perangkat yang menggunakan energi surya digunakan di sekolah.",
+          "bobot": 0,
+          "pembahasan": "Pernyataan ini terlalu luas atau tidak dapat disimpulkan dari informasi yang diberikan."
+        },
+        {
+          "teks": "Sebagian perangkat di sekolah tidak dapat menggunakan energi listrik.",
+          "bobot": 0,
+          "pembahasan": "Pernyataan ini terlalu luas atau tidak dapat disimpulkan dari informasi yang diberikan."
+        },
+        {
+          "teks": "Semua perangkat di sekolah menggunakan sumber energi lain.",
+          "bobot": 0,
+          "pembahasan": "Pernyataan ini terlalu luas atau tidak dapat disimpulkan dari informasi yang diberikan."
+        }
+      ]
+    },
+    // ----- No. 38 ----- (Part_39 no. 33)
+    {
+      "soal": "Semua anggota tim seleksi beasiswa tidak diperbolehkan menjadi peserta seleksi beasiswa. Sebagian peserta seleksi beasiswa mengikuti program persiapan akademik. Sementara itu, di lembaga tersebut terdapat berbagai program pengembangan akademik.\nBerdasarkan pernyataan di atas, manakah simpulan yang paling tepat?",
+      "opsi": [
+        {
+          "teks": "Semua peserta program persiapan akademik merupakan anggota tim seleksi beasiswa.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Semua peserta seleksi beasiswa mengikuti program persiapan akademik.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Sebagian peserta program persiapan akademik bukan anggota tim seleksi beasiswa.",
+          "bobot": 5,
+          "pembahasan": "Anggota tim seleksi beasiswa tidak diperbolehkan menjadi peserta seleksi beasiswa. Artinya, peserta seleksi beasiswa bukan anggota tim seleksi beasiswa.\nSelanjutnya, diketahui bahwa sebagian peserta seleksi beasiswa mengikuti program persiapan akademik. Karena peserta tersebut bukan anggota tim seleksi beasiswa, sebagian peserta program persiapan akademik juga bukan anggota tim seleksi beasiswa.\nJadi, simpulan yang paling tepat adalah sebagian peserta program persiapan akademik bukan anggota tim seleksi beasiswa."
+        },
+        {
+          "teks": "Sebagian anggota tim seleksi beasiswa mengikuti program persiapan akademik.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Semua anggota tim seleksi beasiswa mengikuti program pengembangan akademik.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 39 ----- (Part_39 no. 34)
+    {
+      "soal": "GANDUM : ROTI = ...",
+      "opsi": [
+        {
+          "teks": "Padi : Petani",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Sapi : Susu",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Kapas : Pakaian",
+          "bobot": 5,
+          "pembahasan": "Gandum merupakan bahan baku utama untuk membuat roti. Hubungan yang sama terdapat pada kapas, yang merupakan bahan baku utama untuk membuat pakaian."
+        },
+        {
+          "teks": "Karet : Getah",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Kayu : Hutan",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 40 ----- (Part_39 no. 35)
+    {
+      "soal": "KEMARAU : KEKERINGAN = ...",
+      "opsi": [
+        {
+          "teks": "Hujan : Banjir",
+          "bobot": 5,
+          "pembahasan": "Kemarau merupakan kondisi cuaca yang dapat menyebabkan bencana kekeringan. Hubungan yang sama terdapat pada hujan, yang merupakan kondisi cuaca yang dapat menyebabkan bencana banjir."
+        },
+        {
+          "teks": "Api : Asap",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Angin : Badai",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Salju : Dingin",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Malam : Gelap",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 41 ----- (Part_39 no. 36)
+    {
+      "soal": "Gajah liar memiliki belalai panjang dan gading keras untuk mencari makan.\nHubungan pada kalimat tersebut sama dengan ...",
+      "opsi": [
+        {
+          "teks": "Singa jantan memiliki surai lebat dan taring tajam untuk menakuti musuh.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Lebah madu memiliki sayap tipis dan sengat beracun untuk melindungi sarang.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Burung pelatuk memiliki paruh runcing dan cakar kuat untuk mencari serangga.",
+          "bobot": 5,
+          "pembahasan": "Belalai panjang dan gading keras merupakan bagian tubuh gajah liar untuk mencari makanan di alam. Hubungan yang sama terdapat pada paruh runcing dan cakar kuat, yang merupakan bagian tubuh burung pelatuk untuk mencari makanan (serangga) di alam."
+        },
+        {
+          "teks": "Jerapah Afrika memiliki leher panjang dan kaki tinggi untuk berlari kencang.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Katak hijau memiliki kulit berlendir dan kaki berselaput untuk berenang cepat.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 42 ----- (Part_39 no. 37)
+    {
+      "soal": "Pelukis menggunakan kuas dan palet untuk membuat lukisan.\nHubungan logika pada kalimat tersebut sama dengan ...",
+      "opsi": [
+        {
+          "teks": "Petani menggunakan traktor dan cangkul untuk menggali tanah.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Nelayan menggunakan pancing dan jaring untuk menangkap ikan.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Dokter menggunakan stetoskop dan senter untuk memeriksa pasien.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Penjahit menggunakan jarum dan benang untuk membuat pakaian.",
+          "bobot": 5,
+          "pembahasan": "Kuas dan palet merupakan alat kerja pelukis untuk menciptakan karya atau barang baru. Hubungan yang sama terdapat pada jarum dan benang, yang merupakan alat kerja penjahit untuk menciptakan karya atau barang baru."
+        },
+        {
+          "teks": "Tukang menggunakan palu dan gergaji untuk memotong kayu.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 43 ----- (Part_39 no. 55)
+    {
+      "soal": "Terdapat 6 orang yaitu A, B, C, D, E, dan F yang duduk melingkar di sebuah meja. Mereka mengikuti aturan berikut:\n• A duduk berhadapan dengan D\n• B terpisah satu kursi dari A\n• C tidak duduk di sebelah F\n• E duduk tepat di sebelah kanan D\n• F duduk di sebelah B\nSiapakah yang kemungkinan duduk di sebelah kiri C?",
+      "opsi": [
+        {
+          "teks": "A",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "B",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "D",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "E",
+          "bobot": 5,
+          "pembahasan": "Pertama, gambar lingkaran dan beri enam tempat untuk mengisi nama-nama. Selanjutnya, susun pernyataan yang diketahui secara melingkar.\n[gambar:gambar/no43_pembahasan1]\nSehingga, berdasarkan gambar tersebut diketahui yang kemungkinan duduk di sebelah kiri C adalah E."
+        },
+        {
+          "teks": "F",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 44 ----- (Part_39 no. 56)
+    {
+      "soal": "Lima berkas, yaitu berkas P, Q, R, S, dan T, diperiksa secara berurutan. Setiap berkas memiliki salah satu dari tiga status, yaitu disetujui, perlu revisi, atau ditolak.\nDiketahui bahwa:\n(1) Berkas kelima memiliki status yang sama dengan berkas kedua.\n(2) Setidaknya satu berkas berstatus perlu revisi.\nManakah susunan status berkas yang memenuhi seluruh ketentuan tersebut?",
+      "opsi": [
+        {
+          "teks": "P (ditolak), Q (disetujui), R (perlu revisi), S (ditolak), T (disetujui)",
+          "bobot": 5,
+          "pembahasan": "Berkas kedua dan berkas kelima sama-sama berstatus disetujui, serta terdapat berkas yang berstatus perlu revisi.\nJadi, susunan ini memenuhi seluruh ketentuan."
+        },
+        {
+          "teks": "P (disetujui), Q (perlu revisi), R (ditolak), S (disetujui), T (disetujui)",
+          "bobot": 0,
+          "pembahasan": "Tidak sesuai ketentuan karena berkas kedua berstatus perlu revisi, sedangkan berkas kelima berstatus disetujui."
+        },
+        {
+          "teks": "P (perlu revisi), Q (disetujui), R (ditolak), S (perlu revisi), T (ditolak)",
+          "bobot": 0,
+          "pembahasan": "Tidak sesuai ketentuan karena berkas kedua berstatus disetujui, sedangkan berkas kelima berstatus ditolak."
+        },
+        {
+          "teks": "P (disetujui), Q (ditolak), R (perlu revisi), S (ditolak), T (disetujui)",
+          "bobot": 0,
+          "pembahasan": "Tidak sesuai ketentuan karena berkas kedua berstatus ditolak, sedangkan berkas kelima berstatus disetujui."
+        },
+        {
+          "teks": "P (ditolak), Q (perlu revisi), R (disetujui), S (disetujui), T (ditolak)",
+          "bobot": 0,
+          "pembahasan": "Tidak sesuai ketentuan karena berkas kedua berstatus perlu revisi, sedangkan berkas kelima berstatus ditolak."
         }
       ]
     }
