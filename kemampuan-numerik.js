@@ -1,5 +1,5 @@
-/* ===== BANK SOAL: KEMAMPUAN NUMERIK (33 soal) =====
-   Sumber: Try_Out_SKD_CASN_2027_Part_7.docx dan Part_39.docx (nomor soal dan gambar mengikuti urutan file js: verbal, numerik, figural).
+/* ===== BANK SOAL: KEMAMPUAN NUMERIK (48 soal) =====
+   Sumber: Try_Out_SKD_CASN_2027_Part_7.docx Part_39.docx, dan Part_40.docx (nomor soal dan gambar mengikuti urutan file js: verbal, numerik, figural).
    Gambar: [gambar:gambar/no<nomor>_soal], [gambar:gambar/no<nomor>_opsi<A-E>],
            [gambar:gambar/no<nomor>_pembahasan<urutan>]  (ekstensi dicari otomatis oleh index.html)
    Tabel: [tabel:Judul1|Judul2//a|b//c|d] atau [tabel0:...] tanpa baris judul.
@@ -1028,6 +1028,471 @@ window.BANK_SOAL['kemampuan-numerik'] = {
           "teks": "4 Bus A, 2 Bus B, dan 2 Bus C",
           "bobot": 0,
           "pembahasan": "4(40) + 2(60) + 2(80) = 160 + 120 + 160 = 440\nKapasitas tidak cukup untuk 480 pegawai."
+        }
+      ]
+    },
+    // ----- No. 82 ----- (Part_40 no. 38)
+    {
+      "soal": "Nilai 287/31 × 73 paling mendekati ....",
+      "opsi": [
+        {
+          "teks": "600",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "700",
+          "bobot": 5,
+          "pembahasan": "287/31 × 73 = …\nGunakan pendekatan.\nKarena 31 × 9 = 279, maka:\n287/31 ≈ 9\nJadi,\n9 × 73 = 657\nNilai sebenarnya:\n(287/31) × 73 ≈ 675,8\nNilai yang paling mendekati adalah 700."
+        },
+        {
+          "teks": "800",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "900",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "1000",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 83 ----- (Part_40 no. 39)
+    {
+      "soal": "Sebuah gudang akan membagikan barang secara merata ke dalam sejumlah kotak. Kombinasi pembagian yang menghasilkan jumlah barang per kotak yang sama adalah....",
+      "opsi": [
+        {
+          "teks": "740 ÷ 20 sama dengan 840 ÷ 21",
+          "bobot": 0,
+          "pembahasan": "740 ÷ 20 = 37 dan 840 ÷ 21 = 40 (tidak sama)"
+        },
+        {
+          "teks": "1.080 ÷ 30 sama dengan 1.260 ÷ 35",
+          "bobot": 5,
+          "pembahasan": "1.080 ÷ 30 = 36 dan 1.260 ÷ 35 = 36 (sama)\nJadi, kombinasi pembagian yang tepat adalah 1.080 ÷ 30 sama dengan 1.260 ÷ 35."
+        },
+        {
+          "teks": "980 ÷ 28 sama dengan 1.200 ÷ 30",
+          "bobot": 0,
+          "pembahasan": "980 ÷ 28 = 35 dan 1.200 ÷ 30 = 40 (tidak sama)"
+        },
+        {
+          "teks": "920 ÷ 23 sama dengan 1.100 ÷ 25",
+          "bobot": 0,
+          "pembahasan": "920 ÷ 23 = 40 dan 1.100 ÷ 25 = 44 (tidak sama)"
+        },
+        {
+          "teks": "1.240 ÷ 40 sama dengan 1.400 ÷ 35",
+          "bobot": 0,
+          "pembahasan": "1.240 ÷ 40 = 31 dan 1.400 ÷ 35 = 40 (tidak sama)"
+        }
+      ]
+    },
+    // ----- No. 84 ----- (Part_40 no. 40)
+    {
+      "soal": "Panitia lomba berhitung menyiapkan kartu tantangan yang masing-masing memuat operasi perkalian atau pembagian. Pasangan kartu yang menghasilkan nilai yang sama adalah....",
+      "opsi": [
+        {
+          "teks": "18 × 40 sama dengan 20 × 35",
+          "bobot": 0,
+          "pembahasan": "18 × 40 = 720 dan 20 × 35 = 700 (hasil tidak sama)."
+        },
+        {
+          "teks": "900 ÷ 25 sama dengan 1.080 ÷ 24",
+          "bobot": 0,
+          "pembahasan": "900 ÷ 25 = 36 dan 1.080 ÷ 24 = 45 (hasil tidak sama)."
+        },
+        {
+          "teks": "24 × 35 sama dengan 21 × 40",
+          "bobot": 5,
+          "pembahasan": "24 × 35 = 840 dan 21 × 40 = 840 (hasil sama).\nJadi, pasangan kartu yang tepat adalah 24 × 35 sama dengan 21 × 40."
+        },
+        {
+          "teks": "1.050 ÷ 30 sama dengan 1.260 ÷ 35",
+          "bobot": 0,
+          "pembahasan": "1.050 ÷ 30 = 35 dan 1.260 ÷ 35 = 36 (hasil tidak sama)."
+        },
+        {
+          "teks": "8 × 5 sama dengan 1.200 ÷ 25",
+          "bobot": 0,
+          "pembahasan": "8 × 5 = 40 dan 1.200 ÷ 25 = 48 (hasil tidak sama)."
+        }
+      ]
+    },
+    // ----- No. 85 ----- (Part_40 no. 41)
+    {
+      "soal": "Tentukan operasi bilangan yang hasilnya sama dengan 28 × 125.",
+      "opsi": [
+        {
+          "teks": "20 × 160",
+          "bobot": 0,
+          "pembahasan": "28 × 125 = 3.500\n20 × 160 = 3.200 (tidak sama)"
+        },
+        {
+          "teks": "24 × 150",
+          "bobot": 0,
+          "pembahasan": "28 × 125 = 3.500\n24 × 150 = 3.600 (tidak sama)"
+        },
+        {
+          "teks": "25 × 140",
+          "bobot": 5,
+          "pembahasan": "28 × 125 = 3.500\n25 × 140 = 3.500 (sama)\nJadi, operasi yang tepat adalah 25 × 140."
+        },
+        {
+          "teks": "30 × 130",
+          "bobot": 0,
+          "pembahasan": "28 × 125 = 3.500\n30 × 130 = 3.900 (tidak sama)"
+        },
+        {
+          "teks": "35 × 110",
+          "bobot": 0,
+          "pembahasan": "28 × 125 = 3.500\n35 × 110 = 3.850 (tidak sama)"
+        }
+      ]
+    },
+    // ----- No. 86 ----- (Part_40 no. 42)
+    {
+      "soal": "Berapakah nilai x?\n(1) x² = 49\n(2) x merupakan faktor prima dari 21 yang lebih besar dari 5",
+      "opsi": [
+        {
+          "teks": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) saja tidak cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) saja tidak cukup.",
+          "bobot": 5,
+          "pembahasan": "Pernyataan (1):\nx² = 49\nx = ±√49\nx = 7 atau x = −7\nTerdapat dua kemungkinan nilai x, sehingga pernyataan (1) saja tidak cukup.\nPernyataan (2):\nFaktor prima dari 21 adalah: 3 dan 7\nKarena x merupakan faktor prima yang lebih besar dari 5, maka x = 7\nNilai x dapat diketahui secara pasti, sehingga pernyataan (2) saja cukup."
+        },
+        {
+          "teks": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 87 ----- (Part_40 no. 43)
+    {
+      "soal": "Perhatikan tabel berikut.\nKelompok mesin A dan kelompok mesin B digunakan untuk menyelesaikan target pesanan masing-masing.[tabel:Kelompok Mesin|Jumlah Mesin|Waktu Produksi//Kelompok mesin A|6 mesin|18 jam//Kelompok mesin B|x mesin|t jam]Pertanyaan Utama\nJika laju produksi setiap mesin sama, apakah kelompok mesin B dapat menyelesaikan target pesanannya dalam waktu maksimal 9 jam?\nPilihlah informasi yang dapat digunakan untuk menjawab pertanyaan tersebut!\nPernyataan (1)\nKelompok mesin B terdiri dari 12 mesin\nPernyataan (2)\nKelompok mesin B terdiri dari 12 mesin dan target pesanannya sama dengan kelompok mesin A",
+      "opsi": [
+        {
+          "teks": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) saja tidak cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) saja tidak cukup.",
+          "bobot": 5,
+          "pembahasan": "Pernyataan (1):\nKelompok mesin B terdiri dari 12 mesin, tetapi jumlah pesanan tidak diketahui. Oleh karena itu, waktu yang diperlukan untuk menyelesaikan pesanan belum dapat ditentukan.\nJadi, pernyataan (1) saja tidak cukup.\nPernyataan (2):\nKelompok mesin B terdiri dari 12 mesin dan target pesanannya sama dengan kelompok mesin A\nDiketahui:[tabel:Kelompok Mesin|Jumlah Mesin|Waktu Produksi//Kelompok Mesin A|6 mesin|18 jam//Kelompok Mesin B|x = 12 mesin|t jam]Karena target pesanan sama, soal dapat diselesaikan dengan cara perbandingan berbalik nilai.\nt = (6 × 18)/12\nt = 18/2\nt = 9\nKarena 9 ≤ 9, maka kelompok mesin B dapat menyelesaikan pesanan dalam waktu maksimal 9 jam.\nJadi, pernyataan (2) saja cukup."
+        },
+        {
+          "teks": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 88 ----- (Part_40 no. 44)
+    {
+      "soal": "Diketahui dua bilangan positif A dan B. Tentukan apakah A lebih besar daripada B!\nPernyataan (1): A + B = 420\nPernyataan (2): A − B = 60",
+      "opsi": [
+        {
+          "teks": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) saja tidak cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) saja tidak cukup.",
+          "bobot": 5,
+          "pembahasan": "Diketahui A dan B merupakan bilangan positif.\nPernyataan (1):\nA + B = 420\nInformasi tersebut belum dapat menentukan hubungan A dan B.\nMisalnya: A = 220, B = 200, maka A > B.\nNamun, bisa juga: A = 200, B = 220, maka A < B.\nJadi, pernyataan (1) saja tidak cukup.\nPernyataan (2):\nA − B = 60\nKarena: 60 > 0, maka\nA − B > 0\nA > B\nHubungan A dan B dapat diketahui secara pasti. Jadi, pernyataan (2) saja cukup."
+        },
+        {
+          "teks": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 89 ----- (Part_40 no. 45)
+    {
+      "soal": "Sebuah pusat percetakan menyediakan dua jenis layanan cetak, yaitu Cetak Reguler dan Cetak Premium.[tabel:Jenis Layanan|Harga per pesanan|Jumlah Pesanan//Cetak Reguler|Rp15.000|x//Cetak Premium|Rp25.000|y]Berapakah total pendapatan pusat percetakan dari kedua jenis layanan tersebut?\nInformasi:\nPusat percetakan hanya menerima pesanan Cetak Reguler dan Cetak Premium.\nPERNYATAAN (1):\nJumlah seluruh pesanan yang diterima adalah 200 pesanan.\nPERNYATAAN (2):\nJumlah pesanan Cetak Reguler adalah 40 pesanan lebih banyak daripada jumlah pesanan Cetak Premium.",
+      "opsi": [
+        {
+          "teks": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) saja tidak cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) saja tidak cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+          "bobot": 5,
+          "pembahasan": "Misalkan:\nJumlah Cetak Reguler = x\nJumlah Cetak Premium = y\nTotal pendapatan: 15.000x + 25.000y\nPernyataan (1):\nJumlah seluruh pesanan adalah 200 pesanan.\nx + y = 200\nJika hanya diketahui:\nx + y = 200\nmaka terdapat banyak kemungkinan nilai x dan y.\nJumlah masing-masing cetak belum diketahui. Karena harga kedua layanan berbeda, total pendapatan belum dapat ditentukan.\nPernyataan (1) SAJA tidak cukup.\nPernyataan (2):\nJumlah Cetak Reguler 40 pesanan lebih banyak daripada Cetak Premium.\nx = y + 40\nJika hanya diketahui:\nx = y + 40\nmaka nilai x dan y masih belum diketahui secara pasti. Informasi ini hanya menunjukkan hubungan antara jumlah Cetak Reguler dan Cetak Premium, tetapi jumlah masing-masing layanan belum dapat ditentukan. Oleh karena itu, total pendapatan juga belum dapat diketahui.\nJadi, pernyataan (2) SAJA tidak cukup.\nPernyataan (1) dan (2) bersama-sama:\nDiketahui:\nx + y = 200\nx = y + 40\nSubstitusi:\n(y + 40) + y = 200\n2y + 40 = 200\n2y = 160\ny = 80\nJadi,\nx = 80 + 40 = 120\nMaka total pendapatan:\n= 15.000(120) + 25.000(80)\n= 1.800.000 + 2.000.000\n= 3.800.000\nJadi, dua pernyataan bersama-sama cukup, tetapi masing-masing pernyataan saja tidak cukup."
+        },
+        {
+          "teks": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 90 ----- (Part_40 no. 46)
+    {
+      "soal": "Sebuah pusat workshop menyediakan dua jenis layanan, yaitu Workshop Offline dan Akses Streaming. Setiap tiket hanya berlaku untuk satu peserta. Perhatikan tabel berikut.[tabel:Jenis Peserta|Harga/Tiket|Jumlah Tiket Terjual//Workshop Offline|Rp150.000|m//Akses Streaming|Rp75.000|n]PERTANYAAN:\nBerapakah total pendapatan yang diperoleh dari pendaftaran seluruh peserta workshop?\nPilihlah informasi yang dapat digunakan untuk menjawab pertanyaan tersebut!\n(1) Jumlah peserta workshop offline dan akses streaming adalah 180 peserta.\n(2) Jumlah peserta akses streaming 60 peserta lebih banyak daripada peserta workshop offline.",
+      "opsi": [
+        {
+          "teks": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+          "bobot": 5,
+          "pembahasan": "Diketahui:\nTotal pendapatan: 150.000m + 75.000n\nPernyataan (1):\nJumlah peserta workshop offline dan akses streaming adalah 180 peserta.\nm + n = 180\nPernyataan ini belum cukup karena terdapat banyak kemungkinan nilai m dan n.\nPernyataan (1) SAJA tidak cukup.\nPernyataan (2):\nJumlah peserta akses streaming 60 peserta lebih banyak daripada peserta workshop offline.\nn = m + 60\nPernyataan ini juga belum cukup karena nilai m dan n belum diketahui secara pasti.\nPernyataan (2) SAJA tidak cukup.\nPernyataan (1) dan (2) bersama-sama:\nDiketahui:\nm + n = 180\nn = m + 60\nSubstitusi:\nm + (m + 60) = 180\n2m + 60 = 180\n2m = 120\nm = 60\nMaka:\nn = m + 60\nn = 60 + 60 = 120\nPendapatan total:\n= (150.000)(60) + (75.000)(120)\n= 9.000.000 + 9.000.000\n= 18.000.000\nJadi, kedua pernyataan bersama-sama cukup untuk menentukan total pendapatan."
+        },
+        {
+          "teks": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 91 ----- (Part_40 no. 47)
+    {
+      "soal": "Sebuah aula berbentuk persegi akan dipasangi keramik. Berapakah luas lantai aula tersebut?\n(1) Panjang salah satu sisi aula adalah 15 meter.\n(2) Lebar aula tersebut adalah 15 meter.\nPilihlah informasi yang dapat digunakan untuk menjawab pertanyaan!",
+      "opsi": [
+        {
+          "teks": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+          "bobot": 5,
+          "pembahasan": "Diketahui aula berbentuk persegi. Luas persegi dapat dihitung dengan rumus\nL = s × s\ndengan s adalah panjang sisi persegi.\nPernyataan (1):\nPanjang salah satu sisi aula adalah 15 meter\ns = 15\nMaka luas aula:\nL = s × s\nL = 15 × 15\nL = 225 m²\nPernyataan (1) SAJA cukup.\nPernyataan (2):\nLebar aula tersebut adalah 15 meter\nPada bangun persegi, seluruh sisinya memiliki panjang yang sama, sehingga\ns = 15\nMaka luas aula:\nL = s × s\nL = 15 × 15\nL = 225 m²\nPernyataan (2) SAJA cukup."
+        },
+        {
+          "teks": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 92 ----- (Part_40 no. 48)
+    {
+      "soal": "Perhatikan tabel berikut![tabel:Jenis|Waktu|Kecepatan//Mobil X|p|70 km/jam//Mobil Y|q|50 km/jam]Berapa jarak yang ditempuh oleh Mobil Y?\nPilihlah informasi yang dapat digunakan untuk menjawab pertanyaan!\n(1) Mobil Y menempuh jarak yang sama dengan Mobil X.\n(2) Mobil Y menempuh perjalanan selama 5 jam.",
+      "opsi": [
+        {
+          "teks": "Pernyataan (1) SAJA cukup untuk menjawab, tetapi pernyataan (2) saja tidak cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (2) SAJA cukup untuk menjawab, tetapi pernyataan (1) saja tidak cukup.",
+          "bobot": 5,
+          "pembahasan": "Jarak tempuh diperoleh dengan mengalikan kecepatan dan waktu:\ns = v × t\nPernyataan (1): Mobil Y menempuh jarak yang sama dengan Mobil X.\ns_X = 70 × p\nKarena p tidak diketahui, jarak Mobil X juga belum dapat diketahui secara numerik. Maka, pernyataan (1) SAJA tidak cukup untuk menjawab pertanyaan.\nPernyataan (2): Mobil Y menempuh perjalanan selama 5 jam.\ns_Y = 50 × 5 = 250 km\nJadi, pernyataan (2) SAJA cukup."
+        },
+        {
+          "teks": "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 93 ----- (Part_40 no. 49)
+    {
+      "soal": "Berapa mililiter sirup yang diperlukan?\nPilihlah informasi yang dapat digunakan untuk menjawab pertanyaan!\n(1) Air yang digunakan untuk membuat minuman sebanyak 300 mL.\n(2) Air yang digunakan sebanyak 300 mL, sedangkan sirup yang digunakan 30% lebih banyak daripada air.",
+      "opsi": [
+        {
+          "teks": "Cukup (1)",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Cukup (2)",
+          "bobot": 5,
+          "pembahasan": "Pernyataan (1): Air yang digunakan = 300 mL.\nInformasi ini hanya memberi tahu banyak air yang digunakan, tetapi belum menunjukkan hubungan antara banyak air dan sirup.\nJadi, Pernyataan (1) saja tidak cukup.\nPernyataan (2): Air yang digunakan = 300 mL.\nSirup yang digunakan 30% lebih banyak daripada air.\nSirup = Air + 30% × Air = 300 + 30/100 × 300 = 300 + 90 = 390 mL\nJadi, banyak sirup yang diperlukan adalah 390 mL.\nDengan demikian, pernyataan (2) saja cukup."
+        },
+        {
+          "teks": "Informasi (1) dan (2)",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Menggunakan (1) saja atau (2) saja",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Kedua informasi tidak cukup",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 94 ----- (Part_40 no. 50)
+    {
+      "soal": "Perhatikan tabel berikut![tabel:Urutan Ke-|Nilai//22|99//23|88//24|77//25|66//...|...]Jika pada bilangan tersebut berlanjut dengan aturan yang sama, nilai pada urutan ke-41 adalah ...",
+      "opsi": [
+        {
+          "teks": "−88",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "−99",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "−110",
+          "bobot": 5,
+          "pembahasan": "Amati nilai-nilai pada tabel. Setiap kenaikan satu urutan, nilainya berkurang 11, yaitu:\n88 − 99 = −11, 77 − 88 = −11, 66 − 77 = −11\nKarena selisih antarsuku tetap, barisan tersebut merupakan barisan aritmetika dengan beda b = −11.\nRumus suku ke-n adalah: Un = a + (n − 1)b\nTentukan suku pertama:\nU22 = a + (21)b\n99 = a + 21(−11)\n99 = a − 231\na = 99 + 231\na = 330\nSelanjutnya, tentukan suku ke-41:\nU41 = a + (40)b\n= 330 + 40(−11)\n= 330 − 440\n= −110"
+        },
+        {
+          "teks": "−121",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "−132",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 95 ----- (Part_40 no. 51)
+    {
+      "soal": "Perhatikan tabel berikut.[tabel:Suku ke-|Nilai//1|15//2|21//3|27//4|?//5|39//6|?//7|51]Selisih nilai pada suku ke-6 dan suku ke-4 adalah...",
+      "opsi": [
+        {
+          "teks": "3",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "6",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "9",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "12",
+          "bobot": 5,
+          "pembahasan": "Perhatikan pola bilangannya: 15, 21, 27, ?, 39, ?, 51\nBeda antarsuku: 21 − 15 = 6, berarti polanya bertambah 6 setiap suku.\nMaka:\nU4 = 27 + 6 = 33\nU6 = 39 + 6 = 45\nU6 − U4 = 45 − 33 = 12"
+        },
+        {
+          "teks": "18",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 96 ----- (Part_40 no. 52)
+    {
+      "soal": "Diketahui:[tabel0:5|9//36|20]Kotak soal:[tabel0:12|7//?|48]\nBilangan yang tepat untuk mengganti tanda tanya adalah …",
+      "opsi": [
+        {
+          "teks": "20",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "28",
+          "bobot": 5,
+          "pembahasan": "Perhatikan kotak pertama:\n[gambar:gambar/no96_pembahasan1]\nNilai yang dilingkari biru diperoleh dari bilangan yang terletak di diagonal bilangan tersebut yang dikalikan 4.\n36 = 9 × 4 dan 20 = 5 × 4.\n[gambar:gambar/no96_pembahasan2]\nPola yang sama berlaku pada kotak soal: 48 = 12 × 4.\nMaka, bilangan yang tepat untuk melengkapi kotak soal adalah: ? = 7 × 4 = 28."
+        },
+        {
+          "teks": "30",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "38",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "40",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
         }
       ]
     }
