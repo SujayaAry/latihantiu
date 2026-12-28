@@ -666,7 +666,7 @@ window.BANK_SOAL['kemampuan-numerik'] = {
         {
           "teks": "117",
           "bobot": 5,
-          "pembahasan": "Diketahui:\nU4 = 12\nU5 = 22\nU6 = 35\n[gambar:gambar/no50_pembahasan1]\nJadi, nilai suku ke-10 adalah 117."
+          "pembahasan": "Diketahui:\nU4 = 12\nU5 = 22\nU6 = 35\n[gambar:gambar/no50_pembahasan1|angka]\nJadi, nilai suku ke-10 adalah 117."
         },
         {
           "teks": "122",
@@ -712,7 +712,7 @@ window.BANK_SOAL['kemampuan-numerik'] = {
         {
           "teks": "4",
           "bobot": 5,
-          "pembahasan": "Perhatikan bilangan pada tabel. Bilangan tersebut memiliki pola sebagai berikut.\n[gambar:gambar/no51_pembahasan1]\nMaka, diperoleh nilai x = 4."
+          "pembahasan": "Perhatikan bilangan pada tabel. Bilangan tersebut memiliki pola sebagai berikut.\n[gambar:gambar/no51_pembahasan1|angka]\nMaka, diperoleh nilai x = 4."
         },
         {
           "teks": "6",
@@ -955,7 +955,7 @@ window.BANK_SOAL['kemampuan-numerik'] = {
         {
           "teks": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
           "bobot": 5,
-          "pembahasan": "Yang ditanyakan: Apakah Tim B dapat menyelesaikan pekerjaan tersebut dalam waktu paling lama 12 hari?\nPernyataan (1): Setiap pekerja memiliki kecepatan kerja yang sama, dan Tim B terdiri atas 10 orang.\nDari pernyataan tersebut belum diketahui apakah target yang dihasilkan sama atau tidak, karena kecepatan kerja yang sama jika jumlah anggota tim atau waktunya yang berbeda, belum tentu menghasilkan jumlah produksi sama.\nPernyataan (1) tidak cukup\nPernyataan (2): Jumlah buku yang harus dicetak oleh Tim A dan Tim B sama.\nNamun, belum diketahui jumlah pekerja Tim B dan kecepatan kerja setiap pekerjanya.\nSehingga, waktu yang diperlukan Tim B belum dapat ditentukan.\nBelum bisa menjawab pertanyaan, maka Pernyataan (2) saja tidak cukup.\nPernyataan (1) dan (2)\nDiketahui,\n• Tim A = 6 pekerja\n• Waktu pengerjaan = 20 hari\n• Tim B = 10 pekerja\n• Kecepatan setiap pekerja sama\n• Jumlah buku yang harus dicetak oleh Tim A dan Tim B sama.\nUntuk menyelesaikannya dapat kita gunakan perbandingan berbalik nilai.\n[gambar:gambar/no59_pembahasan1]\n6/10 = x/20\nx = (20 × 6)/10\nx = 120/10\nx = 12 hari\nPertanyaannya adalah apakah pekerjaan dapat diselesaikan dalam paling lama 12 hari.\nKarena 12 ≤ 12, maka jawabannya iya.\nPernyataan (1) & (2) bersama-sama cukup."
+          "pembahasan": "Yang ditanyakan: Apakah Tim B dapat menyelesaikan pekerjaan tersebut dalam waktu paling lama 12 hari?\nPernyataan (1): Setiap pekerja memiliki kecepatan kerja yang sama, dan Tim B terdiri atas 10 orang.\nDari pernyataan tersebut belum diketahui apakah target yang dihasilkan sama atau tidak, karena kecepatan kerja yang sama jika jumlah anggota tim atau waktunya yang berbeda, belum tentu menghasilkan jumlah produksi sama.\nPernyataan (1) tidak cukup\nPernyataan (2): Jumlah buku yang harus dicetak oleh Tim A dan Tim B sama.\nNamun, belum diketahui jumlah pekerja Tim B dan kecepatan kerja setiap pekerjanya.\nSehingga, waktu yang diperlukan Tim B belum dapat ditentukan.\nBelum bisa menjawab pertanyaan, maka Pernyataan (2) saja tidak cukup.\nPernyataan (1) dan (2)\nDiketahui,\n• Tim A = 6 pekerja\n• Waktu pengerjaan = 20 hari\n• Tim B = 10 pekerja\n• Kecepatan setiap pekerja sama\n• Jumlah buku yang harus dicetak oleh Tim A dan Tim B sama.\nUntuk menyelesaikannya dapat kita gunakan perbandingan berbalik nilai.\n[gambar:gambar/no59_pembahasan1|rumus]\n6/10 = x/20\nx = (20 × 6)/10\nx = 120/10\nx = 12 hari\nPertanyaannya adalah apakah pekerjaan dapat diselesaikan dalam paling lama 12 hari.\nKarena 12 ≤ 12, maka jawabannya iya.\nPernyataan (1) & (2) bersama-sama cukup."
         },
         {
           "teks": "Pernyataan (1) SAJA cukup atau (2) SAJA cukup.",
@@ -1477,7 +1477,7 @@ window.BANK_SOAL['kemampuan-numerik'] = {
         {
           "teks": "28",
           "bobot": 5,
-          "pembahasan": "Perhatikan kotak pertama:\n[gambar:gambar/no96_pembahasan1]\nNilai yang dilingkari biru diperoleh dari bilangan yang terletak di diagonal bilangan tersebut yang dikalikan 4.\n36 = 9 × 4 dan 20 = 5 × 4.\n[gambar:gambar/no96_pembahasan2]\nPola yang sama berlaku pada kotak soal: 48 = 12 × 4.\nMaka, bilangan yang tepat untuk melengkapi kotak soal adalah: ? = 7 × 4 = 28."
+          "pembahasan": "Perhatikan kotak pertama:\n[gambar:gambar/no96_pembahasan1|angka]\nNilai yang dilingkari biru diperoleh dari bilangan yang terletak di diagonal bilangan tersebut yang dikalikan 4.\n36 = 9 × 4 dan 20 = 5 × 4.\n[gambar:gambar/no96_pembahasan2|angka]\nPola yang sama berlaku pada kotak soal: 48 = 12 × 4.\nMaka, bilangan yang tepat untuk melengkapi kotak soal adalah: ? = 7 × 4 = 28."
         },
         {
           "teks": "30",
