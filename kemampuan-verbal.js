@@ -1,5 +1,5 @@
-/* ===== BANK SOAL: KEMAMPUAN VERBAL (20 soal) =====
-   Sumber: Try_Out_SKD_CASN_2027_Part_7.docx dan Part_39.docx (nomor soal dan gambar mengikuti urutan file js: verbal, numerik, figural).
+/* ===== BANK SOAL: KEMAMPUAN VERBAL (31 soal) =====
+   Sumber: Try_Out_SKD_CASN_2027_Part_7.docx Part_39.docx, dan Part_40.docx (nomor soal dan gambar mengikuti urutan file js: verbal, numerik, figural).
    Gambar: [gambar:gambar/no<nomor>_soal], [gambar:gambar/no<nomor>_opsi<A-E>],
            [gambar:gambar/no<nomor>_pembahasan<urutan>]  (ekstensi dicari otomatis oleh index.html)
    Tabel: [tabel:Judul1|Judul2//a|b//c|d] atau [tabel0:...] tanpa baris judul.
@@ -625,6 +625,347 @@ window.BANK_SOAL['kemampuan-verbal'] = {
           "teks": "P (ditolak), Q (perlu revisi), R (disetujui), S (disetujui), T (ditolak)",
           "bobot": 0,
           "pembahasan": "Tidak sesuai ketentuan karena berkas kedua berstatus perlu revisi, sedangkan berkas kelima berstatus ditolak."
+        }
+      ]
+    },
+    // ----- No. 71 ----- (Part_40 no. 31)
+    {
+      "soal": "Penggunaan transportasi umum dapat mengurangi kemacetan karena mampu mengangkut banyak orang dalam satu kendaraan. Oleh karena itu, semakin banyak masyarakat beralih ke transportasi umum, semakin berkurang kemacetan di kota.\nManakah pernyataan berikut yang MEMPERLEMAH pernyataan di atas?",
+      "opsi": [
+        {
+          "teks": "Transportasi umum memiliki kapasitas penumpang yang lebih besar daripada kendaraan pribadi",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Banyak transportasi umum memiliki jadwal keberangkatan yang tidak menentu sehingga masyarakat tetap memilih kendaraan pribadi",
+          "bobot": 5,
+          "pembahasan": "Pernyataan pada soal menyatakan bahwa semakin banyak masyarakat beralih ke transportasi umum, maka kemacetan akan semakin berkurang. Pernyataan bahwa banyak transportasi umum memiliki jadwal keberangkatan yang tidak menentu sehingga masyarakat tetap memilih kendaraan pribadi jelas memperlemah pernyataan tersebut. Kendala itu membuat peralihan ke transportasi umum tidak terjadi secara optimal sehingga kemacetan belum tentu berkurang. Sementara itu, pernyataan lainnya tidak memperlemah, bahkan cenderung mendukung pernyataan pada soal."
+        },
+        {
+          "teks": "Sebagian besar masyarakat menggunakan transportasi umum untuk pergi bekerja",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pemerintah terus menambah jumlah armada transportasi umum di perkotaan",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Penggunaan transportasi umum dapat mengurangi jumlah kendaraan pribadi di jalan",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 72 ----- (Part_40 no. 32)
+    {
+      "soal": "Argumen 1: Upaya meningkatkan prestasi belajar siswa dapat dilakukan dengan menambah durasi belajar.\nArgumen 2: Upaya meningkatkan prestasi belajar siswa harus disertai dengan penggunaan metode pembelajaran yang efektif.\nFakta di lapangan: Siswa yang memiliki durasi belajar lebih lama tidak selalu memperoleh nilai yang lebih tinggi karena sebagian siswa justru mengalami kelelahan dan kesulitan berkonsentrasi.\nSimpulan mengenai fakta tersebut adalah...",
+      "opsi": [
+        {
+          "teks": "Memperkuat argumen 1",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Memperkuat argumen 2",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Memperlemah argumen 1",
+          "bobot": 5,
+          "pembahasan": "Fakta bahwa siswa yang memiliki durasi belajar lebih lama tidak selalu memperoleh nilai yang lebih tinggi menunjukkan bahwa menambah durasi belajar tidak selalu meningkatkan prestasi belajar. Bahkan, durasi belajar yang terlalu lama dapat menyebabkan kelelahan dan menurunkan konsentrasi. Hal tersebut bertentangan dengan argumen 1 yang menyatakan bahwa peningkatan durasi belajar dapat dilakukan untuk meningkatkan prestasi siswa. Oleh karena itu, fakta tersebut memperlemah argumen 1."
+        },
+        {
+          "teks": "Memperlemah argumen 2",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Fakta tersebut tidak relevan dengan argumen 1 maupun argumen 2",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 73 ----- (Part_40 no. 33)
+    {
+      "soal": "Dalam program pelatihan digital sekolah, semua guru yang mengikuti pelatihan pemanfaatan teknologi pembelajaran merupakan guru yang telah memiliki akun platform pembelajaran sekolah.\nSemua guru yang memiliki akun platform pembelajaran sekolah merupakan guru yang telah mendapatkan akses ke jaringan internet sekolah.\nKesimpulan:\n1. Semua guru yang mendapatkan akses ke jaringan internet sekolah merupakan guru yang mengikuti pelatihan pemanfaatan teknologi pembelajaran.\n2. Semua guru yang mengikuti pelatihan pemanfaatan teknologi pembelajaran tidak mendapatkan akses ke jaringan internet sekolah.",
+      "opsi": [
+        {
+          "teks": "Hanya kesimpulan (1) yang tepat",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Hanya kesimpulan (2) yang tepat",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Kesimpulan (1) dan (2) tidak relevan",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Kesimpulan (1) atau (2) tepat",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Baik kesimpulan (1) maupun (2) tidak ada yang tepat",
+          "bobot": 5,
+          "pembahasan": "Premis menyatakan bahwa guru yang mengikuti pelatihan memiliki akun platform pembelajaran dan guru yang memiliki akun tersebut mendapatkan akses ke jaringan internet sekolah. Jadi, hubungan yang dapat disimpulkan adalah guru yang mengikuti pelatihan pemanfaatan teknologi pembelajaran mendapatkan akses ke jaringan internet sekolah. Kesimpulan (1) tidak tepat karena membalik hubungan tersebut, yaitu menganggap semua guru yang mendapatkan akses internet pasti mengikuti pelatihan. Kesimpulan (2) juga tidak tepat karena justru bertentangan dengan hubungan yang terdapat dalam premis. Dengan demikian, baik kesimpulan (1) maupun (2) tidak ada yang tepat."
+        }
+      ]
+    },
+    // ----- No. 74 ----- (Part_40 no. 34)
+    {
+      "soal": "DIVERSIFIKASI : KERUGIAN = …",
+      "opsi": [
+        {
+          "teks": "Spekulasi : Keuntungan",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Reboisasi : Hutan",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Konservasi : Kepunahan",
+          "bobot": 5,
+          "pembahasan": "Diversifikasi adalah tindakan menyebar jenis investasi atau unit usaha untuk mencegah kerugian (agar terhindar dari kebangkrutan total saat satu sektor gagal). Hal yang sama berlaku pada konservasi, yaitu tindakan melindungi kawasan atau satwa alam untuk mencegah kepunahan (agar terhindar dari hilangnya spesies di masa depan)."
+        },
+        {
+          "teks": "Investigasi : Tersangka",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Klarifikasi : Fakta",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 75 ----- (Part_40 no. 35)
+    {
+      "soal": "AKREDITASI : KUALITAS = …",
+      "opsi": [
+        {
+          "teks": "Regulasi : Pelanggaran",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Lisensi : Izin",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Evaluasi : Keputusan",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Nominasi : Penghargaan",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Validasi : Kebenaran",
+          "bobot": 5,
+          "pembahasan": "Akreditasi adalah proses penilaian kelayakan suatu lembaga untuk menjamin standar kualitas (agar layak dan terpercaya untuk beroperasi). Hal yang sama berlaku pada validasi, yaitu proses pengujian kelayakan suatu instrumen atau data untuk menjamin kebenaran (agar hasil penelitian akurat dan tidak bias)."
+        }
+      ]
+    },
+    // ----- No. 76 ----- (Part_40 no. 36)
+    {
+      "soal": "Komputer memiliki prosesor dan memori internal untuk memproses data.\nHubungan ini sama dengan...",
+      "opsi": [
+        {
+          "teks": "Kipas angin memiliki baling-baling dan kerangka besi untuk menghasilkan angin.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Televisi tabung menggunakan antena luar dan kabel listrik untuk menangkap sinyal.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Ponsel pintar memiliki motherboard dan baterai tanam untuk menjalankan aplikasi.",
+          "bobot": 5,
+          "pembahasan": "Prosesor dan memori internal merupakan komponen di dalam perangkat yang dibutuhkan komputer untuk memproses data. Hal yang sama terdapat pada motherboard dan baterai tanam yang merupakan komponen di dalam perangkat yang dibutuhkan ponsel pintar untuk menjalankan aplikasi."
+        },
+        {
+          "teks": "Sepeda gunung memiliki pedal kayuh dan rantai besi untuk menggerakkan roda.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Mesin tik memiliki tombol huruf dan pita tinta untuk mencetak tulisan.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 77 ----- (Part_40 no. 37)
+    {
+      "soal": "Koki mencampur tepung terigu dan ragi.\nHubungan ini sama dengan...",
+      "opsi": [
+        {
+          "teks": "Penjahit memotong kain sutra dan benang.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pekerja bangunan mencampur semen dan pasir.",
+          "bobot": 5,
+          "pembahasan": "Tepung terigu dan ragi merupakan bahan dasar yang dicampur koki untuk membuat adonan roti. Hal yang sama terdapat pada semen dan pasir yang merupakan bahan dasar yang dicampur pekerja bangunan untuk membuat adukan semen."
+        },
+        {
+          "teks": "Tukang kayu memaku papan jati dan triplek tebal.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Petani menaburkan pupuk kompos dan bibit unggul.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Montir memasang busi baru dan kampas rem.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 78 ----- (Part_40 no. 53)
+    {
+      "soal": "Dalam sebuah acara terdapat lima peserta, yaitu Radit, Lili, Ayu, Raden, dan Dodi yang akan tampil secara berurutan. Radit tampil setelah Lili dan sebelum Ayu. Selain itu, Dodi tampil sebelum Raden, sedangkan Raden tampil sebelum Ayu.\nSiapakah peserta yang tampil terakhir?",
+      "opsi": [
+        {
+          "teks": "Radit",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Lili",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Raden",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Ayu",
+          "bobot": 5,
+          "pembahasan": "Susun urutan penampilan berdasarkan informasi yang diketahui.\nLili < Radit < Ayu\ndan\nDodi < Raden < Ayu\nKarena Ayu harus berada setelah Radit dan Raden, Ayu pasti berada pada posisi terakhir.\nContoh susunan:\nLili - Radit - Dodi - Raden - Ayu\nJadi, peserta yang tampil paling akhir adalah Ayu."
+        },
+        {
+          "teks": "Dodi",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 79 ----- (Part_40 no. 54)
+    {
+      "soal": "Sebuah toko buah akan menyusun 7 buah ke dalam tiga keranjang berbeda. Keranjang 1 dan 2 berisi maksimal 2 buah, sedangkan keranjang 3 berisi maksimal 3 buah. Buah yang tersedia terdiri atas 2 mangga (M), 2 apel (A), 1 jeruk (J), 1 pisang (P), dan 1 melon (L).\nPenyusunan buah memenuhi ketentuan:\n(1) Dua buah mangga harus berada pada keranjang yang berbeda.\n(2) Buah yang ditempatkan bersama melon tidak boleh memiliki jenis yang sama dengan buah pada keranjang lain.\nPasangan buah yang mungkin berada dalam keranjang 1 adalah...",
+      "opsi": [
+        {
+          "teks": "A dan J",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "M dan A",
+          "bobot": 5,
+          "pembahasan": "Penyusunan buah memenuhi ketentuan:\n(1) Dua buah mangga harus berada pada keranjang yang berbeda.\n(2) Buah yang ditempatkan bersama melon di keranjang 3 tidak boleh memiliki jenis yang sama dengan buah pada keranjang lain.\nSalah satu susunan yang memenuhi ketentuan:\nKeranjang 3: Melon, Jeruk, dan Pisang\nKeranjang 2: Mangga dan Apel\nKeranjang 1: Mangga dan Apel"
+        },
+        {
+          "teks": "M dan M",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "A dan A",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "J dan P",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 80 ----- (Part_40 no. 55)
+    {
+      "soal": "Sebuah paket data dikirim dari Server S menuju Server Z melalui beberapa node. Dari S, paket dapat menuju node A atau B. Dari node A, paket dapat diteruskan ke node C atau D, sedangkan dari node B dapat diteruskan ke node E atau D. Selanjutnya, node C meneruskan paket ke F, node D dapat meneruskan paket ke F atau langsung ke Z, sedangkan node E dan F meneruskan paket langsung ke Z.\nJika paket harus melewati minimal 3 node perantara, berapa banyak rute yang dapat digunakan?",
+      "opsi": [
+        {
+          "teks": "2",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "3",
+          "bobot": 5,
+          "pembahasan": "Jalur rutenya sebagai berikut.\n[gambar:gambar/no80_pembahasan1]\nRute yang memiliki minimal 3 node perantara adalah:\n• S → A → C → F → Z\n• S → A → D → F → Z\n• S → B → D → F → Z\nSementara rute S → A → D → Z, S → B → D → Z, dan S → B → E → Z hanya melewati 2 node perantara sehingga tidak memenuhi syarat.\nJadi, banyak rute yang dapat digunakan adalah 3 rute."
+        },
+        {
+          "teks": "4",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "5",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "6",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 81 ----- (Part_40 no. 56)
+    {
+      "soal": "Enam peserta mengikuti dua tahap simulasi kendali lalu lintas udara. Nilai mereka ditunjukkan pada tabel berikut.[tabel:Peserta|Tahap I|Tahap II//Adit|72|82//Bima|78|84//Celine|80|83//Dito|69|81//Elma|76|85//Faris|74|80]Peserta dapat mengikuti tahap berikutnya apabila nilai Tahap II minimal 80 dan mengalami peningkatan nilai minimal 5 poin dari Tahap I. Peserta yang lolos kemudian diprioritaskan berdasarkan besar peningkatan nilainya, dari yang tertinggi hingga terendah. Tiga peserta dengan prioritas tertinggi adalah ...",
+      "opsi": [
+        {
+          "teks": "Dito – Adit – Elma",
+          "bobot": 5,
+          "pembahasan": "Syarat kelolosan:\n• Tahap II ≥ 80\n• Peningkatan ≥ 5 poin[tabel:Peserta|Tahap I|Tahap II|Peningkatan|Lolos/ Tidak Lolos//Adit|72|82|+10|Lolos//Bima|78|84|+6|Lolos//Celine|80|83|+3|Peningkatan < 5, Tidak Lolos//Dito|69|81|+12|Lolos//Elma|76|85|+9|Lolos//Faris|74|80|+6|Lolos]Urutkan peserta yang lolos berdasarkan peningkatan terbesar:\n1. Dito → +12\n2. Adit → +10\n3. Elma → +9\n4. Bima → +6\n5. Faris → +6\nJadi, tiga peserta dengan prioritas tertinggi adalah Dito, Adit, dan Elma."
+        },
+        {
+          "teks": "Adit – Elma – Bima",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Dito – Elma – Adit",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Elma – Bima – Faris",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Adit – Dito – Bima",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
         }
       ]
     }
