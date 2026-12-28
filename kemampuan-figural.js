@@ -1,5 +1,5 @@
-/* ===== BANK SOAL: KEMAMPUAN FIGURAL (17 soal) =====
-   Sumber: Try_Out_SKD_CASN_2027_Part_7.docx dan Part_39.docx (nomor soal dan gambar mengikuti urutan file js: verbal, numerik, figural).
+/* ===== BANK SOAL: KEMAMPUAN FIGURAL (26 soal) =====
+   Sumber: Try_Out_SKD_CASN_2027_Part_7.docx Part_39.docx, dan Part_40.docx (nomor soal dan gambar mengikuti urutan file js: verbal, numerik, figural).
    Gambar: [gambar:gambar/no<nomor>_soal], [gambar:gambar/no<nomor>_opsi<A-E>],
            [gambar:gambar/no<nomor>_pembahasan<urutan>]  (ekstensi dicari otomatis oleh index.html)
    Tabel: [tabel:Judul1|Judul2//a|b//c|d] atau [tabel0:...] tanpa baris judul.
@@ -532,6 +532,285 @@ window.BANK_SOAL['kemampuan-figural'] = {
           "teks": "[gambar:gambar/no70_opsiE]",
           "bobot": 5,
           "pembahasan": "[gambar:gambar/no70_pembahasan1]\nGambar tersebut memiliki pola per baris untuk masing-masing objek.\n• Objek tengah atau besar (gambar burung): dari kolom 1 ke kolom 2 dirotasi 90° berlawanan arah jarum jam, kemudian dicerminkan.\n• Objek kecil yang ditandai lingkaran putus-putus hitam bergeser satu langkah searah jarum jam.\n• Objek kecil yang ditandai lingkaran putus-putus merah bergeser satu langkah searah jarum jam, kemudian dirotasi 180°.\nJadi, gambar yang tepat untuk mengisi tempat yang kosong adalah\n[gambar:gambar/no70_pembahasan2]"
+        }
+      ]
+    },
+    // ----- No. 97 ----- (Part_40 no. 57)
+    {
+      "soal": "Perhatikan gambar berikut!\n[gambar:gambar/no97_soal]",
+      "opsi": [
+        {
+          "teks": "[gambar:gambar/no97_opsiA]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no97_opsiB]",
+          "bobot": 5,
+          "pembahasan": "[gambar:gambar/no97_pembahasan1]\nObjek kecil yang berada di bagian atas berpindah posisi berlawanan arah jarum jam. Selama perpindahan tersebut, objek yang dilingkari merah tetap mempertahankan arahnya, sedangkan objek yang dilingkari biru mengubah arah dengan berputar 90° searah jarum jam.\n[gambar:gambar/no97_pembahasan2]\nObjek kecil yang berada di bagian bawah berpindah posisi searah jarum jam. Selama perpindahan tersebut, objek yang dilingkari hijau tetap mempertahankan arahnya, sedangkan objek yang dilingkari kuning mengubah arah dengan berputar 90° berlawanan arah jarum jam.\nJadi, gambar yang tepat untuk mengisi posisi selanjutnya adalah gambar yang sesuai dengan kedua pola tersebut."
+        },
+        {
+          "teks": "[gambar:gambar/no97_opsiC]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no97_opsiD]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no97_opsiE]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 98 ----- (Part_40 no. 58)
+    {
+      "soal": "Perhatikan gambar berikut!\n[gambar:gambar/no98_soal]",
+      "opsi": [
+        {
+          "teks": "[gambar:gambar/no98_opsiA]",
+          "bobot": 5,
+          "pembahasan": "[gambar:gambar/no98_pembahasan1]\n1. Objek yang dilingkari merah berputar 180°\n2. Objek yang dilingkari kuning berputar 180°\n3. Objek yang dilingkari hijau tidak mengalami perubahan posisi maupun arah\n4. Objek yang dilingkari biru tidak mengalami perubahan posisi maupun arah\n5. Objek yang dilingkari cokelat dan berada di tengah berputar 90° searah jarum jam.\nJadi, gambar yang tepat untuk mengisi posisi nomor (2) adalah gambar yang sesuai dengan aturan di atas."
+        },
+        {
+          "teks": "[gambar:gambar/no98_opsiB]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no98_opsiC]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no98_opsiD]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no98_opsiE]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 99 ----- (Part_40 no. 59)
+    {
+      "soal": "Perhatikan gambar berikut!\n[gambar:gambar/no99_soal]",
+      "opsi": [
+        {
+          "teks": "[gambar:gambar/no99_opsiA]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no99_opsiB]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no99_opsiC]",
+          "bobot": 5,
+          "pembahasan": "[gambar:gambar/no99_pembahasan1]\nPola gambar (1) ke (2) mengikuti pola gambar (3) dan (4).\nPola dari gambar (3) dan (4), untuk objek besarnya yang dilingkari kuning mengalami pencerminan secara vertikal serta segitiga yang dilingkari merah arahnya berubah dengan berputar 180°. Jadi, gambar yang tepat untuk mengisi posisi nomor (2) adalah gambar yang sesuai dengan pola tersebut."
+        },
+        {
+          "teks": "[gambar:gambar/no99_opsiD]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no99_opsiE]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 100 ----- (Part_40 no. 60)
+    {
+      "soal": "Perhatikan gambar berikut!\n[gambar:gambar/no100_soal]",
+      "opsi": [
+        {
+          "teks": "[gambar:gambar/no100_opsiA]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no100_opsiB]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no100_opsiC]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no100_opsiD]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no100_opsiE]",
+          "bobot": 5,
+          "pembahasan": "Perhatikan pola dari gambar (1) ke gambar (2), gambar (1) dicerminkan secara horizontal sehingga menghasilkan gambar (2). Jadi, gambar yang tepat untuk mengisi gambar (3) adalah:\n[gambar:gambar/no100_pembahasan1]"
+        }
+      ]
+    },
+    // ----- No. 101 ----- (Part_40 no. 61)
+    {
+      "soal": "Perhatikan gambar berikut!",
+      "opsi": [
+        {
+          "teks": "[gambar:gambar/no101_opsiA]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no101_opsiB]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no101_opsiC]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no101_opsiD]",
+          "bobot": 5,
+          "pembahasan": "Empat gambar memiliki pola yang sama, yaitu terdapat 1 segitiga hitam dan 1 segitiga berarsir yang saling berseberangan. Selain itu, lingkaran hitam berada di depan segitiga putih dan lingkaran putih berada di depan segitiga hitam.\nJadi, gambar pada kunci jawaban adalah gambar yang memiliki pola berbeda."
+        },
+        {
+          "teks": "[gambar:gambar/no101_opsiE]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 102 ----- (Part_40 no. 62)
+    {
+      "soal": "Perhatikan gambar berikut!",
+      "opsi": [
+        {
+          "teks": "[gambar:gambar/no102_opsiA]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no102_opsiB]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no102_opsiC]",
+          "bobot": 5,
+          "pembahasan": "Empat gambar memiliki pola yang sama, yaitu terdapat gambar yang sama di setiap ujung garis. Hanya gambar pada kunci jawaban yang memiliki gambar berbeda di setiap ujung garis.\nJadi, gambar pada kunci jawaban adalah gambar yang paling berbeda."
+        },
+        {
+          "teks": "[gambar:gambar/no102_opsiD]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no102_opsiE]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 103 ----- (Part_40 no. 63)
+    {
+      "soal": "Perhatikan gambar berikut!\n[gambar:gambar/no103_soal]",
+      "opsi": [
+        {
+          "teks": "[gambar:gambar/no103_opsiA]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no103_opsiB]",
+          "bobot": 5,
+          "pembahasan": "Gambar tersebut memiliki pola per baris, dimulai dari paling kiri ke kanan.\n[gambar:gambar/no103_pembahasan1]\nJadi, gambar yang tepat untuk melengkapi adalah\n[gambar:gambar/no103_pembahasan2]"
+        },
+        {
+          "teks": "[gambar:gambar/no103_opsiC]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no103_opsiD]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no103_opsiE]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 104 ----- (Part_40 no. 64)
+    {
+      "soal": "Perhatikan gambar berikut!\n[gambar:gambar/no104_soal]",
+      "opsi": [
+        {
+          "teks": "[gambar:gambar/no104_opsiA]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no104_opsiB]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no104_opsiC]",
+          "bobot": 5,
+          "pembahasan": "Gambar tersebut memiliki pola per kolom, di mana setiap kolom memiliki 2 gambar sama yang terletak di baris pertama dan ketiga. Jadi, gambar yang tepat untuk melengkapi adalah\n[gambar:gambar/no104_pembahasan1]"
+        },
+        {
+          "teks": "[gambar:gambar/no104_opsiD]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no104_opsiE]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 105 ----- (Part_40 no. 65)
+    {
+      "soal": "Perhatikan gambar berikut!\n[gambar:gambar/no105_soal]",
+      "opsi": [
+        {
+          "teks": "[gambar:gambar/no105_opsiA]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no105_opsiB]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no105_opsiC]",
+          "bobot": 5,
+          "pembahasan": "Gambar di atas memiliki pola per kolom, dimulai dari baris bawah ke atas.\n[gambar:gambar/no105_pembahasan1]\nJadi, gambar yang tepat untuk melengkapi adalah\n[gambar:gambar/no105_pembahasan2]"
+        },
+        {
+          "teks": "[gambar:gambar/no105_opsiD]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no105_opsiE]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
         }
       ]
     }
