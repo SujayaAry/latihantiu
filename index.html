@@ -435,7 +435,7 @@
   // Menampilkan teks dengan:
   //   <i>...</i>        -> huruf miring
   //   <br>              -> baris baru
-  //   [gambar:alamat]   -> gambar (alamat: data:image/..., file relatif, atau https://...)
+  //   [gambar:alamat] atau [gambar:alamat|label] -> gambar (alamat: data:image/..., file relatif, atau https://...)
   //   [tabel:H1|H2//a|b//c|d]   -> tabel dengan baris judul (baris dipisah //, kolom dipisah |)
   //   [tabel0:a|b//c|d]         -> tabel tanpa baris judul
   // Semua dibuat lewat DOM (tanpa innerHTML), jadi aman dari injeksi.
@@ -448,23 +448,24 @@
   // ===== UKURAN GAMBAR =====
   // Satuannya "kotak": 1 = setinggi gambar opsi jawaban. Gambar opsi selalu 1.
   var TINGGI_KOTAK = 110;            // piksel; ubah untuk memperbesar/memperkecil semuanya
-  var UKURAN = {                     // pengecualian per gambar: ubah angkanya jika perlu
-    no9_pembahasan1: 2,  no10_pembahasan1: 2,  no11_pembahasan1: 2.5,
-    no28_pembahasan1: 2, no28_pembahasan2: 1.2,
-    no33_pembahasan1: 1.4, no33_pembahasan2: 1.4,
-    no43_pembahasan1: 2.5, no50_pembahasan1: 1.5, no51_pembahasan1: 2, no59_pembahasan1: 1.2,
-    no80_pembahasan1: 2.5, no96_pembahasan1: 2, no96_pembahasan2: 2,
-    no97_pembahasan1: 2, no97_pembahasan2: 2, no100_pembahasan1: 1.2, no104_pembahasan1: 1.2
+  var UKURAN = {      // ukuran per kategori. Label ditulis di bank soal: [gambar:alamat|label]
+    jawaban: 1,       // satu gambar jawaban, setinggi opsi
+    rumus:   0.75,    // hitungan atau perbandingan berupa gambar
+    angka:   1.2,     // kotak atau barisan angka
+    diagram: 1.4,     // denah duduk, rute, susunan melingkar
+    panel:   1.5,     // gambar beranotasi, satu baris panel
+    baris2:  2,       // grid dua baris
+    baris3:  3        // grid tiga baris
   };
-  function aturUkuran(im, u, lebar = im.naturalWidth, tinggi = im.naturalHeight){
+  function aturUkuran(im, u, label, lebar = im.naturalWidth, tinggi = im.naturalHeight){
     const m = u.match(/(no\d+)_(soal|opsi|pembahasan)([A-E]|\d*)/i);
     if (!m || !tinggi) return;
     const rasio = lebar / tinggi;
     let kotak = 1;
     if (m[2] !== 'opsi'){
-      const nama = m[1] + '_' + m[2] + m[3];
-      // bawaan: pola (soal, pembahasan1) = 3 baris; hasil (pembahasan2 dst.) atau deret 1 baris = 1,2
-      kotak = UKURAN[nama] || (rasio >= 2.5 || Number(m[3]) > 1 ? 1.2 : 3);
+      // label boleh berupa nama kategori atau angka; tanpa label: deret 1 baris = 1,2;
+      // soal = 3; pembahasan1 = 2; pembahasan2 dst. = 1
+      kotak = UKURAN[label] || Number(label) || (rasio >= 2.5 ? 1.2 : m[2] === 'soal' ? 3 : Number(m[3]) > 1 ? 1 : 2);
     }
     im.style.width = Math.round(kotak * TINGGI_KOTAK * rasio) + 'px';
     im.style.maxWidth = '100%';
@@ -472,11 +473,11 @@
     im.style.maxHeight = 'none';
   }
   var GAMBAR = {};   // gambar yang sudah ditemukan: nama -> {src, lebar, tinggi}
-  function pasangGambar(im, u){
+  function pasangGambar(im, u, label){
     const ada = GAMBAR[u];
-    if (ada){ aturUkuran(im, u, ada.lebar, ada.tinggi); im.src = ada.src; return; }
+    if (ada){ aturUkuran(im, u, label, ada.lebar, ada.tinggi); im.src = ada.src; return; }
     im.addEventListener('load', () => { GAMBAR[u] = { src: im.getAttribute('src'), lebar: im.naturalWidth, tinggi: im.naturalHeight }; });
-    im.addEventListener('load', () => aturUkuran(im, u));
+    im.addEventListener('load', () => aturUkuran(im, u, label));
     if (/^(data:|https?:)/i.test(u) || /\.(png|jpe?g|gif|webp|svg)$/i.test(u)){ im.src = u; return; }
     let n = 0;
     im.onerror = () => {
@@ -509,8 +510,9 @@
         cur.appendChild(tb);
       }
       else if (/^\[gambar:/i.test(p)){
-        const u = alamatGambarAman(p.slice(8, -1));
-        if (u){ const im = document.createElement('img'); im.alt = 'Gambar soal'; cur.appendChild(im); pasangGambar(im, u); }
+        const [alamat, label] = p.slice(8, -1).split('|').map(x => x.trim());
+        const u = alamatGambarAman(alamat);
+        if (u){ const im = document.createElement('img'); im.alt = 'Gambar soal'; cur.appendChild(im); pasangGambar(im, u, label); }
         else cur.appendChild(document.createTextNode('[gambar tidak valid]'));
       }
       else { cur.appendChild(document.createTextNode(p)); }
@@ -521,10 +523,11 @@
     praMuat = [];
     const teks = bankSoal.map(q => [q.soal, ...q.opsi.map(o => o.teks)].join(' ')).join(' ');
     new Set([...teks.matchAll(/\[gambar:([^\]]+)\]/gi)].map(m => m[1].trim())).forEach(nama => {
-      const u = alamatGambarAman(nama);
+      const [alamat, label] = nama.split('|').map(x => x.trim());
+      const u = alamatGambarAman(alamat);
       if (!u) return;
       const im = new Image(), wadah = document.createElement('div');
-      wadah.appendChild(im); pasangGambar(im, u); praMuat.push(im);
+      wadah.appendChild(im); pasangGambar(im, u, label); praMuat.push(im);
     });
   }
   function pad(n){ return String(n).padStart(2,'0'); }
