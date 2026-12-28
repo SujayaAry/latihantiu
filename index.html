@@ -374,13 +374,28 @@
 <script src="kemampuan-figural.js"></script>
 
 <script>
-  // ===== Kuota soal per kelompok (total 35) =====
+  // ===== Kuota soal per kelompok: otomatis mengikuti proporsi isi bank soal =====
+  var TOTAL_UJIAN = 35;   // jumlah soal per ujian
   // URUTAN ARRAY INI = URUTAN SOAL PADA UJIAN: Verbal -> Numerik -> Figural
-  var KUOTA = [
-    ['kemampuan-verbal', 11],
-    ['kemampuan-numerik', 16],
-    ['kemampuan-figural', 8]
-  ];
+  var KELOMPOK = ['kemampuan-verbal', 'kemampuan-numerik', 'kemampuan-figural'];
+
+  // Metode sisa terbesar: dibulatkan ke bawah dulu, lalu sisa kursi diberikan
+  // ke kelompok dengan pecahan terbesar, sehingga jumlahnya tepat TOTAL_UJIAN.
+  function hitungKuota(){
+    const isi = KELOMPOK.map(k => ((window.BANK_SOAL || {})[k] || {soal: []}).soal.length);
+    const semua = isi.reduce((a, b) => a + b, 0);
+    const target = Math.min(TOTAL_UJIAN, semua);
+    const bagian = isi.map((n, i) => ({
+      i: i,
+      jumlah: semua ? Math.floor(n * target / semua) : 0,
+      sisa: semua ? (n * target) % semua : 0
+    }));
+    let kurang = target - bagian.reduce((a, b) => a + b.jumlah, 0);
+    bagian.slice().sort((a, b) => b.sisa - a.sisa || a.i - b.i)
+      .forEach(b => { if (kurang > 0){ b.jumlah++; kurang--; } });
+    return KELOMPOK.map((k, i) => [k, bagian[i].jumlah]);
+  }
+  var KUOTA = hitungKuota();
 
   var bankSoal = [], TOTAL = 0, answers = [], current = 0, tempAnswer = null;
   var durasiDetik = 0, endTime = 0, timerId = null, finished = false;
