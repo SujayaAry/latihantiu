@@ -1,5 +1,5 @@
-/* ===== BANK SOAL: KEMAMPUAN VERBAL (40 soal) =====
-   Sumber: Try_Out_SKD_CASN_2027_Part_7.docx Part_39.docx, Part_40.docx, dan Part_41.docx (nomor soal dan gambar mengikuti urutan file js: verbal, numerik, figural).
+/* ===== BANK SOAL: KEMAMPUAN VERBAL (51 soal) =====
+   Sumber: Try_Out_SKD_CASN_2027_Part_7.docx Part_39.docx, Part_40.docx, dan Part_41.docx, Soal_Tryout_SKD_2026.docx (nomor soal dan gambar mengikuti urutan file js: verbal, numerik, figural).
    Gambar: [gambar:gambar/no<nomor>_soal], [gambar:gambar/no<nomor>_opsi<A-E>],
            [gambar:gambar/no<nomor>_pembahasan<urutan>]  (ekstensi dicari otomatis oleh index.html)
    Tabel: [tabel:Judul1|Judul2//a|b//c|d] atau [tabel0:...] tanpa baris judul.
@@ -1243,6 +1243,347 @@ window.BANK_SOAL['kemampuan-verbal'] = {
         },
         {
           "teks": "Konglomerat",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 141 ----- (Tryout SKD 2026 no. 31)
+    {
+      "soal": "Berdasarkan catatan petugas gedung, sebagian kendaraan yang diparkir di area parkir atap merupakan kendaraan dinas. Seluruh kendaraan dinas yang diparkir di gedung tersebut menggunakan tarif langganan bulanan.\nManakah simpulan yang paling tepat berdasarkan premis-premis di atas?",
+      "opsi": [
+        {
+          "teks": "Seluruh kendaraan yang diparkir di area parkir atap menggunakan tarif langganan bulanan.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Sebagian kendaraan yang menggunakan tarif langganan bulanan di gedung tersebut bukan kendaraan dinas.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Sebagian kendaraan yang diparkir di area parkir atap menggunakan tarif langganan bulanan.",
+          "bobot": 5,
+          "pembahasan": "Ada kendaraan dinas yang diparkir di area parkir atap. Setiap kendaraan dinas yang diparkir di gedung tersebut menggunakan tarif langganan bulanan. Jadi, sebagian kendaraan yang diparkir di area parkir atap menggunakan tarif langganan bulanan."
+        },
+        {
+          "teks": "Seluruh kendaraan yang menggunakan tarif langganan bulanan diparkir di area parkir atap.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Sebagian kendaraan di area parkir atap menggunakan tarif parkir harian.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 142 ----- (Tryout SKD 2026 no. 32)
+    {
+      "soal": "Tidak semua pengurus dewan kesenian daerah di Kabupaten Giri telah mengikuti sertifikasi pelaku seni tradisi. Hanya orang yang telah mengikuti sertifikasi tersebut yang memperoleh rekomendasi dinas kebudayaan. Seluruh penerima hibah peralatan pentas tahun ini telah memperoleh rekomendasi dinas kebudayaan.\nManakah simpulan yang paling tepat berdasarkan premis-premis di atas?",
+      "opsi": [
+        {
+          "teks": "Seluruh pengurus dewan kesenian Kabupaten Giri bukan penerima hibah peralatan pentas tahun ini.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Sebagian pengurus dewan kesenian Kabupaten Giri bukan penerima hibah peralatan pentas tahun ini.",
+          "bobot": 5,
+          "pembahasan": "Ada pengurus dewan kesenian di Kabupaten Giri yang belum mengikuti sertifikasi. Pengurus tersebut tidak memperoleh rekomendasi karena rekomendasi hanya diberikan kepada orang yang sudah mengikuti sertifikasi. Karena semua penerima hibah tahun ini memperoleh rekomendasi, pengurus tersebut bukan penerima hibah."
+        },
+        {
+          "teks": "Seluruh peserta sertifikasi pelaku seni tradisi merupakan penerima hibah peralatan pentas tahun ini.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Sebagian pengurus dewan kesenian Kabupaten Giri menerima hibah peralatan pentas tahun ini.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Setiap orang yang bukan penerima hibah peralatan pentas belum mengikuti sertifikasi pelaku seni tradisi.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 143 ----- (Tryout SKD 2026 no. 33)
+    {
+      "soal": "Seluruh layanan pengaduan berbasis aplikasi pada suatu pemerintah daerah menerapkan prinsip keterbukaan informasi. Setiap layanan yang menerapkan keterbukaan informasi memungkinkan warga memantau tindak lanjut pengaduan. Layanan yang menerapkan keterbukaan informasi sekaligus memungkinkan pemantauan tindak lanjut pengaduan memperkuat partisipasi warga. Manakah simpulan yang paling tepat berdasarkan premis-premis di atas?",
+      "opsi": [
+        {
+          "teks": "Hanya layanan pengaduan berbasis aplikasi yang menerapkan keterbukaan informasi kepada warga.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Seluruh layanan yang memperkuat partisipasi warga merupakan layanan pengaduan berbasis aplikasi.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Seluruh layanan yang memungkinkan pemantauan pengaduan pasti merupakan layanan pengaduan berbasis aplikasi.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Setiap layanan yang tidak memungkinkan pemantauan pengaduan tidak memperkuat partisipasi warga.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Seluruh layanan pengaduan berbasis aplikasi pada pemerintah daerah tersebut memperkuat partisipasi warga.",
+          "bobot": 5,
+          "pembahasan": "Layanan pengaduan berbasis aplikasi tersebut menerapkan keterbukaan informasi, sehingga juga memungkinkan warga memantau tindak lanjut pengaduan. Kedua karakteristik ini memenuhi kondisi yang dinyatakan pada premis terakhir. Jadi, seluruh layanan pengaduan berbasis aplikasi tersebut memperkuat partisipasi warga."
+        }
+      ]
+    },
+    // ----- No. 144 ----- (Tryout SKD 2026 no. 34)
+    {
+      "soal": "Sejumlah peserta seminar di Sidoarum mengalami mual dan muntah setelah makan siang. Uji laboratorium menunjukkan jumlah bakteri pada sisa nasi kotak melebihi batas aman. Panitia yang menyantap hidangan yang sama juga mengeluh, meski sudah sarapan sebelum acara, berbeda dari sebagian peserta yang berangkat sejak subuh.\nApa penyebab paling tepat dari keluhan para peserta seminar tersebut?",
+      "opsi": [
+        {
+          "teks": "Peserta yang berangkat sejak subuh tanpa sarapan terlebih dahulu.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Udara di dalam aula yang terlalu panas dan pengap.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Kontaminasi bakteri pada nasi kotak yang disajikan panitia.",
+          "bobot": 5,
+          "pembahasan": "Keluhan terjadi pada peserta maupun panitia yang menyantap hidangan yang sama meskipun kebiasaan sarapan mereka berbeda. Jumlah bakteri yang melampaui batas aman pada sisa nasi kotak menguatkan dugaan bahwa makanan tersebut merupakan sumber keluhan bersama."
+        },
+        {
+          "teks": "Jenis lauk yang terlalu pedas bagi sebagian peserta seminar.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Daya tahan tubuh peserta yang menurun akibat perjalanan jauh.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 145 ----- (Tryout SKD 2026 no. 35)
+    {
+      "soal": "Pelibatan warga dalam musyawarah perencanaan pembangunan membuat warga ikut menentukan fasilitas yang dibangun di desanya. Fasilitas yang dipilih sendiri menumbuhkan rasa memiliki sehingga warga terdorong untuk ikut merawatnya. Camat Wanareja menyatakan bahwa pelibatan warga dalam perencanaan pembangunan dapat membuat fasilitas desa lebih terawat. Manakah pernyataan yang paling memperkuat argumen tersebut?",
+      "opsi": [
+        {
+          "teks": "Dengan dana perawatan setara, fasilitas usulan warga lebih sering dimanfaatkan daripada fasilitas pilihan aparat desa.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Fasilitas sejenis lebih terawat setelah warga ikut merencanakannya, tanpa penambahan dana perawatan.",
+          "bobot": 5,
+          "pembahasan": "Fasilitas sejenis menjadi lebih terawat setelah pelibatan warga tanpa penambahan dana perawatan. Temuan itu langsung menguatkan hasil yang diklaim camat. Pemanfaatan fasilitas atau pelaporan kerusakan dapat mendukung mekanisme, tetapi belum menunjukkan fasilitas lebih terawat."
+        },
+        {
+          "teks": "Warga lebih aktif menghadiri musyawarah setelah desa memperbaiki fasilitas yang rusak.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Desa dengan tingkat kehadiran musyawarah tertinggi memiliki fasilitas yang paling baru.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pada fasilitas sejenis, warga yang terlibat perencanaan lebih sering melaporkan kerusakan kepada aparat desa.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 146 ----- (Tryout SKD 2026 no. 36)
+    {
+      "soal": "Apotek RSUD Kartini telah mencantumkan jadwal penggunaan pada etiket setiap obat. Saat diminta menjelaskan kembali, sebagian pasien dapat membaca jadwal dengan benar, tetapi keliru memasangkan obat dengan jadwalnya. Mereka biasa mengeluarkan semua strip dari kantong beretiket agar mudah dibawa. Beberapa strip memiliki warna dan ukuran hampir sama. Tindakan mana yang paling tepat untuk mengatasi permasalahan tersebut?",
+      "opsi": [
+        {
+          "teks": "Mencetak jadwal seluruh obat dengan huruf besar pada satu lembar terpisah.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Memberi warna berbeda pada setiap kantong sesuai waktu penggunaan obat.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Meminta pasien mengulang jadwal setiap obat sebelum meninggalkan apotek.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Menempelkan penanda jadwal pada masing-masing strip tanpa menutupi informasi obat.",
+          "bobot": 5,
+          "pembahasan": "Pasien memahami jadwal ketika membacanya, tetapi kehilangan kaitan antara jadwal dan obat setelah kantong dilepas. Penanda yang tetap melekat pada strip mempertahankan kaitan itu meski kemasannya mirip."
+        },
+        {
+          "teks": "Menambahkan gambar setiap obat pada lembar petunjuk yang dibawa pulang.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 147 ----- (Tryout SKD 2026 no. 37)
+    {
+      "soal": "Perpustakaan Kota Sentana menyediakan loker pengambilan buku khusus anggota di stasiun, kampus, dan pusat perbelanjaan. Setiap hari rata-rata 75 anggota menggunakan loker di stasiun, 60 di kampus, dan 20 di pusat perbelanjaan. Survei menunjukkan bahwa dari setiap 100 anggota yang melintas, 15 menggunakan loker di stasiun, 20 di kampus, dan 20 di pusat perbelanjaan. Manakah pernyataan yang paling tepat berdasarkan informasi tersebut?",
+      "opsi": [
+        {
+          "teks": "Stasiun memiliki proporsi pengguna tertinggi di antara anggota yang melintas.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Anggota yang melintas di kampus lebih sering menggunakan loker daripada yang melintas di pusat perbelanjaan.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Jumlah pengunjung umum cukup untuk memperkirakan pemakaian loker di setiap lokasi.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Sedikitnya pengambilan di pusat perbelanjaan menunjukkan rendahnya minat anggota di sana.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Proporsi pengguna loker di antara anggota yang melintas sama di kampus dan pusat perbelanjaan.",
+          "bobot": 5,
+          "pembahasan": "Dari setiap 100 anggota yang melintas, masing-masing 20 menggunakan loker di kampus dan pusat perbelanjaan. Jumlah pengambilan hariannya berbeda, tetapi proporsinya sama."
+        }
+      ]
+    },
+    // ----- No. 148 ----- (Tryout SKD 2026 no. 38)
+    {
+      "soal": "Enam pendonor darah, yaitu Aldi, Bunga, Citra, Danu, Erna, dan Fajar, dijadwalkan pada sesi pagi dan sesi siang. Setiap sesi menggunakan tiga ranjang yang sama, yaitu ranjang 1, ranjang 2, dan ranjang 3, dan setiap ranjang dipakai oleh satu orang pada setiap sesi. Danu dijadwalkan pada sesi siang di ranjang 2. Bunga menggunakan nomor ranjang yang sama dengan Danu, tetapi pada sesi yang berbeda. Erna menggunakan ranjang 3 pada sesi yang sama dengan Bunga. Aldi dan Citra dijadwalkan pada sesi yang sama dengan Danu, dan nomor ranjang Citra lebih besar daripada nomor ranjang Aldi. Siapakah yang menggunakan ranjang 3 pada sesi siang?",
+      "opsi": [
+        {
+          "teks": "Aldi",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Fajar",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Citra",
+          "bobot": 5,
+          "pembahasan": "Danu berada di ranjang 2 sesi siang. Aldi dan Citra satu sesi dengan Danu, sehingga keduanya mengisi ranjang 1 dan 3 pada sesi siang. Nomor ranjang Citra lebih besar, sehingga Citra di ranjang 3 dan Aldi di ranjang 1.\nErna juga menggunakan ranjang 3, tetapi pada sesi pagi bersama Bunga. Fajar mengisi tempat terakhir, yaitu ranjang 1 sesi pagi.\n[tabel:Sesi|Ranjang 1|Ranjang 2|Ranjang 3//Pagi|Fajar|Bunga|Erna//Siang|Aldi|Danu|Citra]"
+        },
+        {
+          "teks": "Erna",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Bunga",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 149 ----- (Tryout SKD 2026 no. 39)
+    {
+      "soal": "Pada sebuah festival dongeng, enam pendongeng, yaitu Gita, Hilman, Intan, Jaya, Kartika, dan Laras, akan membawakan enam cerita rakyat dari daerah yang berbeda, yaitu Aceh, Bali, Jambi, Maluku, Papua, dan Riau, secara bergiliran. Diketahui bahwa:\n(1) cerita dari Papua dibawakan tepat sebelum cerita dari Bali;\n(2) Hilman tampil di urutan ketiga dengan membawakan cerita dari Bali;\n(3) Kartika tampil tepat setelah Hilman dengan membawakan cerita dari Maluku;\n(4) Gita tampil di urutan terakhir dengan membawakan cerita dari Riau;\n(5) Intan membawakan cerita dari Aceh;\n(6) Jaya tampil setelah Intan, tetapi sebelum Kartika.\nSiapakah yang membawakan cerita dari Papua?",
+      "opsi": [
+        {
+          "teks": "Jaya",
+          "bobot": 5,
+          "pembahasan": "Hilman berada di urutan 3, Kartika di urutan 4, dan Gita di urutan 6. Cerita dari Papua dibawakan tepat sebelum cerita dari Bali, sehingga berada di urutan 2.\nJaya tampil setelah Intan dan sebelum Kartika, sedangkan urutan 3 sudah diisi Hilman. Jadi, Intan di urutan 1 dan Jaya di urutan 2. Yang membawakan cerita dari Papua adalah Jaya.\n[tabel:Urutan|1|2|3|4|5|6//Nama|Intan|Jaya|Hilman|Kartika|Laras|Gita//Asal|Aceh|Papua|Bali|Maluku|Jambi|Riau]"
+        },
+        {
+          "teks": "Laras",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Intan",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Hilman",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Kartika",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 150 ----- (Tryout SKD 2026 no. 40)
+    {
+      "soal": "Enam atlet dayung, yaitu Mario, Nadia, Oscar, Prita, Rendi, dan Silvi, lolos ke babak final kejuaraan tingkat provinsi. Keenam atlet tersebut berasal dari tiga klub yang berbeda, yaitu Klub Camar, Klub Lumba, dan Klub Pari. Setiap klub diwakili oleh dua atlet. Asal klub para atlet diketahui sebagai berikut.\n(1) Mario dan Prita berasal dari klub yang sama.\n(2) Oscar berasal dari Klub Lumba.\n(3) Nadia bukan atlet dari Klub Camar.\n(4) Rendi bukan atlet dari Klub Pari.\n(5) Rendi dan Silvi berasal dari klub yang berbeda.\nBerdasarkan informasi di atas, manakah pasangan nama atlet dan klub yang paling tepat?",
+      "opsi": [
+        {
+          "teks": "Mario - Pari; Nadia - Lumba; Rendi - Camar",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Nadia - Lumba; Prita - Camar; Silvi - Pari",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Nadia - Pari; Prita - Camar; Silvi - Lumba",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Mario - Pari; Rendi - Lumba; Silvi - Camar",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Mario - Camar; Rendi - Lumba; Silvi - Pari",
+          "bobot": 5,
+          "pembahasan": "Mario dan Prita mengisi penuh satu klub. Klub tersebut bukan Klub Lumba karena sudah ada Oscar, sehingga pilihannya Klub Pari atau Klub Camar.\nJika Mario dan Prita berasal dari Klub Pari, Nadia harus di Klub Lumba, sehingga Rendi dan Silvi sama-sama di Klub Camar. Hal ini melanggar ketentuan (5).\nJadi, Mario dan Prita berasal dari Klub Camar. Rendi bukan dari Klub Pari, sehingga ia di Klub Lumba, sedangkan Nadia dan Silvi di Klub Pari.\n[tabel:Klub Camar|Klub Lumba|Klub Pari//Mario, Prita|Oscar, Rendi|Nadia, Silvi]"
+        }
+      ]
+    },
+    // ----- No. 151 ----- (Tryout SKD 2026 no. 41)
+    {
+      "soal": "Seorang kurir akan mengantar lima kiriman milik Umar, Vera, Wildan, Yasmin, dan Zidan satu per satu sesuai urutan. Setiap kiriman hanya menggunakan satu jenis layanan, yaitu reguler, kilat, atau kargo.\nUntuk menjawab pertanyaan berikut, gunakan informasi di bawah ini.\n(1) Kiriman milik Wildan merupakan satu-satunya kiriman yang menggunakan layanan kargo.\n(2) Tepat dua kiriman menggunakan layanan kilat, dan keduanya tidak diantar berurutan.\n(3) Kiriman milik Umar diantar setelah kiriman milik Zidan, tetapi sebelum kiriman milik Wildan.\n(4) Kiriman milik Yasmin diantar tepat setelah kiriman yang menggunakan layanan kargo.\n(5) Kiriman milik Vera dan kiriman yang diantar tepat sebelum kiriman milik Vera sama-sama menggunakan layanan reguler.\nManakah pernyataan berikut yang pasti benar?",
+      "opsi": [
+        {
+          "teks": "Kiriman milik Umar diantar pada urutan kedua dengan layanan reguler.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Kiriman milik Yasmin diantar pada urutan terakhir dengan layanan kilat.",
+          "bobot": 5,
+          "pembahasan": "Urutannya adalah Zidan, Umar, Wildan, lalu Yasmin tepat setelah Wildan. Wildan memakai kargo dan dua kiriman memakai kilat, sehingga dua kiriman lainnya reguler, yaitu milik Vera dan kiriman tepat sebelum Vera.\nVera tidak diantar pertama karena ada kiriman sebelumnya. Jika Vera diantar terakhir setelah Yasmin, layanan kilat dipakai Zidan dan Umar yang berurutan, padahal hal itu dilarang. Jadi, Vera diantar tepat setelah Zidan atau tepat setelah Umar.\n[tabel:Susunan|1|2|3|4|5//Pertama|Zidan (reguler)|Vera (reguler)|Umar (kilat)|Wildan (kargo)|Yasmin (kilat)//Kedua|Zidan (kilat)|Umar (reguler)|Vera (reguler)|Wildan (kargo)|Yasmin (kilat)]\nPada kedua susunan, kiriman milik Yasmin selalu diantar terakhir dengan layanan kilat. Pernyataan lain hanya benar pada salah satu susunan."
+        },
+        {
+          "teks": "Kiriman milik Zidan diantar pada urutan pertama dengan layanan kilat.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Kiriman milik Vera diantar pada urutan kedua dengan layanan reguler.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Kiriman milik Umar diantar pada urutan ketiga dengan layanan kilat.",
           "bobot": 0,
           "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
         }
