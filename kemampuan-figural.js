@@ -25,7 +25,7 @@ window.BANK_SOAL['kemampuan-figural'] = {
         {
           "teks": "[gambar:gambar/no28_opsiC]",
           "bobot": 5,
-          "pembahasan": "[gambar:gambar/no28_pembahasan1|panel]\n• Terdapat objek lingkaran yang ditandai warna merah dan biru, kemudian kotak hitam bertambah 1 dengan posisi berjarak satu kotak dari kotak sebelumnya.\n• Objek memiliki pola melingkar: Lingkaran Putih > Kotak Hitam > Lingkaran Hitam > Lingkaran Putih > dan seterusnya.\n• Objek bisa tersembunyi di balik kotak hitam, dan kotak hitam tidak hilang setelah perpindahan pola.\nSehingga gambar selanjutnya adalah\n[gambar:gambar/no28_pembahasan2|jawaban]"
+          "pembahasan": "[gambar:gambar/no28_pembahasan1]\n• Terdapat objek lingkaran yang ditandai warna merah dan biru, kemudian kotak hitam bertambah 1 dengan posisi berjarak satu kotak dari kotak sebelumnya.\n• Objek memiliki pola melingkar: Lingkaran Putih > Kotak Hitam > Lingkaran Hitam > Lingkaran Putih > dan seterusnya.\n• Objek bisa tersembunyi di balik kotak hitam, dan kotak hitam tidak hilang setelah perpindahan pola.\nSehingga gambar selanjutnya adalah\n[gambar:gambar/no28_pembahasan2]"
         },
         {
           "teks": "[gambar:gambar/no28_opsiD]",
@@ -154,7 +154,7 @@ window.BANK_SOAL['kemampuan-figural'] = {
         {
           "teks": "[gambar:gambar/no32_opsiD]",
           "bobot": 5,
-          "pembahasan": "[gambar:gambar/no32_pembahasan1|baris2]\n• Baris ke-1 dan ke-2: objek persegi berotasi 90° searah jarum jam dan berganti warna pada setiap kolom.\n• Objek lingkaran pada setiap baris memiliki pola ¼, ½, dan ¾ bagian, lalu berganti warna pada setiap kolom.\nSehingga gambar pada baris ke-3 kolom ke-3 adalah\n[gambar:gambar/no32_pembahasan2]"
+          "pembahasan": "[gambar:gambar/no32_pembahasan1]\n• Baris ke-1 dan ke-2: objek persegi berotasi 90° searah jarum jam dan berganti warna pada setiap kolom.\n• Objek lingkaran pada setiap baris memiliki pola ¼, ½, dan ¾ bagian, lalu berganti warna pada setiap kolom.\nSehingga gambar pada baris ke-3 kolom ke-3 adalah\n[gambar:gambar/no32_pembahasan2]"
         },
         {
           "teks": "[gambar:gambar/no32_opsiE]",
@@ -175,7 +175,7 @@ window.BANK_SOAL['kemampuan-figural'] = {
         {
           "teks": "[gambar:gambar/no33_opsiB]",
           "bobot": 5,
-          "pembahasan": "Gambar 1 dicerminkan secara horizontal sehingga menjadi gambar 2.\n[gambar:gambar/no33_pembahasan1|panel]\nGambar 3 dicerminkan secara horizontal sehingga menjadi gambar 4.\n[gambar:gambar/no33_pembahasan2|panel]"
+          "pembahasan": "Gambar 1 dicerminkan secara horizontal sehingga menjadi gambar 2.\n[gambar:gambar/no33_pembahasan1]\nGambar 3 dicerminkan secara horizontal sehingga menjadi gambar 4.\n[gambar:gambar/no33_pembahasan2]"
         },
         {
           "teks": "[gambar:gambar/no33_opsiC]",
@@ -547,7 +547,7 @@ window.BANK_SOAL['kemampuan-figural'] = {
         {
           "teks": "[gambar:gambar/no97_opsiB]",
           "bobot": 5,
-          "pembahasan": "[gambar:gambar/no97_pembahasan1|panel]\nObjek kecil yang berada di bagian atas berpindah posisi berlawanan arah jarum jam. Selama perpindahan tersebut, objek yang dilingkari merah tetap mempertahankan arahnya, sedangkan objek yang dilingkari biru mengubah arah dengan berputar 90° searah jarum jam.\n[gambar:gambar/no97_pembahasan2|panel]\nObjek kecil yang berada di bagian bawah berpindah posisi searah jarum jam. Selama perpindahan tersebut, objek yang dilingkari hijau tetap mempertahankan arahnya, sedangkan objek yang dilingkari kuning mengubah arah dengan berputar 90° berlawanan arah jarum jam.\nJadi, gambar yang tepat untuk mengisi posisi selanjutnya adalah gambar yang sesuai dengan kedua pola tersebut."
+          "pembahasan": "[gambar:gambar/no97_pembahasan1]\nObjek kecil yang berada di bagian atas berpindah posisi berlawanan arah jarum jam. Selama perpindahan tersebut, objek yang dilingkari merah tetap mempertahankan arahnya, sedangkan objek yang dilingkari biru mengubah arah dengan berputar 90° searah jarum jam.\n[gambar:gambar/no97_pembahasan2]\nObjek kecil yang berada di bagian bawah berpindah posisi searah jarum jam. Selama perpindahan tersebut, objek yang dilingkari hijau tetap mempertahankan arahnya, sedangkan objek yang dilingkari kuning mengubah arah dengan berputar 90° berlawanan arah jarum jam.\nJadi, gambar yang tepat untuk mengisi posisi selanjutnya adalah gambar yang sesuai dengan kedua pola tersebut."
         },
         {
           "teks": "[gambar:gambar/no97_opsiC]",
@@ -573,7 +573,7 @@ window.BANK_SOAL['kemampuan-figural'] = {
         {
           "teks": "[gambar:gambar/no98_opsiA]",
           "bobot": 5,
-          "pembahasan": "[gambar:gambar/no98_pembahasan1|panel]\n1. Objek yang dilingkari merah berputar 180°\n2. Objek yang dilingkari kuning berputar 180°\n3. Objek yang dilingkari hijau tidak mengalami perubahan posisi maupun arah\n4. Objek yang dilingkari biru tidak mengalami perubahan posisi maupun arah\n5. Objek yang dilingkari cokelat dan berada di tengah berputar 90° searah jarum jam.\nJadi, gambar yang tepat untuk mengisi posisi nomor (2) adalah gambar yang sesuai dengan aturan di atas."
+          "pembahasan": "[gambar:gambar/no98_pembahasan1]\n1. Objek yang dilingkari merah berputar 180°\n2. Objek yang dilingkari kuning berputar 180°\n3. Objek yang dilingkari hijau tidak mengalami perubahan posisi maupun arah\n4. Objek yang dilingkari biru tidak mengalami perubahan posisi maupun arah\n5. Objek yang dilingkari cokelat dan berada di tengah berputar 90° searah jarum jam.\nJadi, gambar yang tepat untuk mengisi posisi nomor (2) adalah gambar yang sesuai dengan aturan di atas."
         },
         {
           "teks": "[gambar:gambar/no98_opsiB]",
@@ -614,7 +614,7 @@ window.BANK_SOAL['kemampuan-figural'] = {
         {
           "teks": "[gambar:gambar/no99_opsiC]",
           "bobot": 5,
-          "pembahasan": "[gambar:gambar/no99_pembahasan1|panel]\nPola gambar (1) ke (2) mengikuti pola gambar (3) dan (4).\nPola dari gambar (3) dan (4), untuk objek besarnya yang dilingkari kuning mengalami pencerminan secara vertikal serta segitiga yang dilingkari merah arahnya berubah dengan berputar 180°. Jadi, gambar yang tepat untuk mengisi posisi nomor (2) adalah gambar yang sesuai dengan pola tersebut."
+          "pembahasan": "[gambar:gambar/no99_pembahasan1]\nPola gambar (1) ke (2) mengikuti pola gambar (3) dan (4).\nPola dari gambar (3) dan (4), untuk objek besarnya yang dilingkari kuning mengalami pencerminan secara vertikal serta segitiga yang dilingkari merah arahnya berubah dengan berputar 180°. Jadi, gambar yang tepat untuk mengisi posisi nomor (2) adalah gambar yang sesuai dengan pola tersebut."
         },
         {
           "teks": "[gambar:gambar/no99_opsiD]",
@@ -655,7 +655,7 @@ window.BANK_SOAL['kemampuan-figural'] = {
         {
           "teks": "[gambar:gambar/no100_opsiE]",
           "bobot": 5,
-          "pembahasan": "Perhatikan pola dari gambar (1) ke gambar (2), gambar (1) dicerminkan secara horizontal sehingga menghasilkan gambar (2). Jadi, gambar yang tepat untuk mengisi gambar (3) adalah:\n[gambar:gambar/no100_pembahasan1|jawaban]"
+          "pembahasan": "Perhatikan pola dari gambar (1) ke gambar (2), gambar (1) dicerminkan secara horizontal sehingga menghasilkan gambar (2). Jadi, gambar yang tepat untuk mengisi gambar (3) adalah:\n[gambar:gambar/no100_pembahasan1]"
         }
       ]
     },
@@ -769,7 +769,7 @@ window.BANK_SOAL['kemampuan-figural'] = {
         {
           "teks": "[gambar:gambar/no104_opsiC]",
           "bobot": 5,
-          "pembahasan": "Gambar tersebut memiliki pola per kolom, di mana setiap kolom memiliki 2 gambar sama yang terletak di baris pertama dan ketiga. Jadi, gambar yang tepat untuk melengkapi adalah\n[gambar:gambar/no104_pembahasan1|jawaban]"
+          "pembahasan": "Gambar tersebut memiliki pola per kolom, di mana setiap kolom memiliki 2 gambar sama yang terletak di baris pertama dan ketiga. Jadi, gambar yang tepat untuk melengkapi adalah\n[gambar:gambar/no104_pembahasan1]"
         },
         {
           "teks": "[gambar:gambar/no104_opsiD]",
@@ -872,7 +872,7 @@ window.BANK_SOAL['kemampuan-figural'] = {
         {
           "teks": "[gambar:gambar/no133_opsiE]",
           "bobot": 5,
-          "pembahasan": "[gambar:gambar/no133_pembahasan1|panel]\n• Pola yang dilingkari merah berpindah posisi searah jarum jam sehingga untuk gambar selanjutnya posisinya berada di kiri atas\n• Pola yang dilingkari hijau memiliki pola yang tetap setiap 2 langkah. Setelah 2 langkah mengalami pencerminan horizontal\n• Pola yang dilingkari kuning mengalami pencerminan vertikal\n• Pola yang dilingkari biru, untuk 3 gambar pertama polanya berada di kanan bawah maka untuk 3 gambar berikutnya polanya akan berada di kanan atas. Jadi, jawaban yang paling tepat adalah gambar pada kunci jawaban."
+          "pembahasan": "[gambar:gambar/no133_pembahasan1]\n• Pola yang dilingkari merah berpindah posisi searah jarum jam sehingga untuk gambar selanjutnya posisinya berada di kiri atas\n• Pola yang dilingkari hijau memiliki pola yang tetap setiap 2 langkah. Setelah 2 langkah mengalami pencerminan horizontal\n• Pola yang dilingkari kuning mengalami pencerminan vertikal\n• Pola yang dilingkari biru, untuk 3 gambar pertama polanya berada di kanan bawah maka untuk 3 gambar berikutnya polanya akan berada di kanan atas. Jadi, jawaban yang paling tepat adalah gambar pada kunci jawaban."
         }
       ]
     },
@@ -919,7 +919,7 @@ window.BANK_SOAL['kemampuan-figural'] = {
         {
           "teks": "[gambar:gambar/no135_opsiB]",
           "bobot": 5,
-          "pembahasan": "Perhatikan pola yang terbentuk pada gambar (3) dan gambar (4).\n[gambar:gambar/no135_pembahasan1|panel]\n• Objek yang dilingkari warna kuning pada gambar (3) mengalami pencerminan secara vertikal dan hasilnya diletakkan pada gambar (4), tanpa perpindahan tempat.\n• Objek yang dilingkari warna hijau pada gambar (3) mengalami pencerminan secara horizontal dan hasilnya diletakkan pada gambar (4), tanpa perpindahan tempat.\n• Objek yang dilingkari warna merah tidak mengalami perubahan apa pun (tetap).\nJadi, jawaban yang tepat untuk gambar (2) adalah:\n[gambar:gambar/no135_pembahasan2|jawaban]"
+          "pembahasan": "Perhatikan pola yang terbentuk pada gambar (3) dan gambar (4).\n[gambar:gambar/no135_pembahasan1]\n• Objek yang dilingkari warna kuning pada gambar (3) mengalami pencerminan secara vertikal dan hasilnya diletakkan pada gambar (4), tanpa perpindahan tempat.\n• Objek yang dilingkari warna hijau pada gambar (3) mengalami pencerminan secara horizontal dan hasilnya diletakkan pada gambar (4), tanpa perpindahan tempat.\n• Objek yang dilingkari warna merah tidak mengalami perubahan apa pun (tetap).\nJadi, jawaban yang tepat untuk gambar (2) adalah:\n[gambar:gambar/no135_pembahasan2]"
         },
         {
           "teks": "[gambar:gambar/no135_opsiC]",
@@ -945,7 +945,7 @@ window.BANK_SOAL['kemampuan-figural'] = {
         {
           "teks": "[gambar:gambar/no136_opsiA]",
           "bobot": 5,
-          "pembahasan": "[gambar:gambar/no136_pembahasan1|panel]\nEmpat gambar lainnya memiliki 4 bola bercorak hitam dengan letak yang sama dan 5 bola bertitik hitam dengan letak yang sama juga. Hanya gambar pada kunci jawaban yang memiliki 4 bola bercorak hitam dengan letak yang sama, namun hanya memiliki 3 bola bertitik hitam."
+          "pembahasan": "[gambar:gambar/no136_pembahasan1]\nEmpat gambar lainnya memiliki 4 bola bercorak hitam dengan letak yang sama dan 5 bola bertitik hitam dengan letak yang sama juga. Hanya gambar pada kunci jawaban yang memiliki 4 bola bercorak hitam dengan letak yang sama, namun hanya memiliki 3 bola bertitik hitam."
         },
         {
           "teks": "[gambar:gambar/no136_opsiB]",
@@ -991,7 +991,7 @@ window.BANK_SOAL['kemampuan-figural'] = {
         {
           "teks": "[gambar:gambar/no137_opsiD]",
           "bobot": 5,
-          "pembahasan": "[gambar:gambar/no137_pembahasan1|panel]\nEmpat gambar lainnya memiliki 2 objek yang dilingkari merah dengan ukuran yang berbeda dan memiliki 2 objek dengan bentuk sama di tengah namun ukuran dan warna yang berbeda (ukuran kecil dengan warna hitam berada di belakang gambar yang ukurannya lebih besar berwarna putih). Hanya gambar pada kunci jawaban yang memiliki 2 objek yang dilingkari merah dengan ukuran yang sama dan memiliki 2 objek dengan bentuk sama di tengah namun ukuran dan warna yang berbeda (ukuran kecil dengan warna hitam berada di depan gambar yang ukurannya lebih besar berwarna putih)."
+          "pembahasan": "[gambar:gambar/no137_pembahasan1]\nEmpat gambar lainnya memiliki 2 objek yang dilingkari merah dengan ukuran yang berbeda dan memiliki 2 objek dengan bentuk sama di tengah namun ukuran dan warna yang berbeda (ukuran kecil dengan warna hitam berada di belakang gambar yang ukurannya lebih besar berwarna putih). Hanya gambar pada kunci jawaban yang memiliki 2 objek yang dilingkari merah dengan ukuran yang sama dan memiliki 2 objek dengan bentuk sama di tengah namun ukuran dan warna yang berbeda (ukuran kecil dengan warna hitam berada di depan gambar yang ukurannya lebih besar berwarna putih)."
         },
         {
           "teks": "[gambar:gambar/no137_opsiE]",
@@ -1017,7 +1017,7 @@ window.BANK_SOAL['kemampuan-figural'] = {
         {
           "teks": "[gambar:gambar/no138_opsiC]",
           "bobot": 5,
-          "pembahasan": "[gambar:gambar/no138_pembahasan1|baris3]\nSetiap baris harus memiliki masing-masing objek yang dilingkari merah, kuning, dan hijau.\n• Objek yang dilingkari hijau selalu tetap dari baris pertama sampai baris ketiga\n• Objek yang dilingkari kuning mengalami pencerminan vertikal (dari baris pertama ke baris kedua, serta dari baris kedua ke baris ketiga)\n• Objek merah dari baris pertama ke baris kedua berputar 90° searah jarum jam, sehingga untuk ke baris ketiga, objek tersebut berputar 90° searah jarum jam juga.\nJadi, jawaban yang tepat untuk melengkapi adalah:\n[gambar:gambar/no138_pembahasan2|jawaban]"
+          "pembahasan": "[gambar:gambar/no138_pembahasan1]\nSetiap baris harus memiliki masing-masing objek yang dilingkari merah, kuning, dan hijau.\n• Objek yang dilingkari hijau selalu tetap dari baris pertama sampai baris ketiga\n• Objek yang dilingkari kuning mengalami pencerminan vertikal (dari baris pertama ke baris kedua, serta dari baris kedua ke baris ketiga)\n• Objek merah dari baris pertama ke baris kedua berputar 90° searah jarum jam, sehingga untuk ke baris ketiga, objek tersebut berputar 90° searah jarum jam juga.\nJadi, jawaban yang tepat untuk melengkapi adalah:\n[gambar:gambar/no138_pembahasan2]"
         },
         {
           "teks": "[gambar:gambar/no138_opsiD]",
@@ -1043,7 +1043,7 @@ window.BANK_SOAL['kemampuan-figural'] = {
         {
           "teks": "[gambar:gambar/no139_opsiB]",
           "bobot": 5,
-          "pembahasan": "• Setiap baris harus memiliki cabang bergelombang (gambar tengah) yang selalu bertambah satu dari kolom pertama sampai kolom ketiga\n• Setiap gambar pada kotak harus memiliki objek kecil di pinggir, yang selalu bertambah satu dari kolom pertama sampai kolom ketiga. Objek kecil yang ada di pinggir masing-masing kotak tidak memperhitungkan bentuk dan tempat.\nJadi, jawaban yang tepat memiliki 7 cabang gelombang pada gambar tengah dan 8 objek kecil di pinggirnya:\n[gambar:gambar/no139_pembahasan1|jawaban]"
+          "pembahasan": "• Setiap baris harus memiliki cabang bergelombang (gambar tengah) yang selalu bertambah satu dari kolom pertama sampai kolom ketiga\n• Setiap gambar pada kotak harus memiliki objek kecil di pinggir, yang selalu bertambah satu dari kolom pertama sampai kolom ketiga. Objek kecil yang ada di pinggir masing-masing kotak tidak memperhitungkan bentuk dan tempat.\nJadi, jawaban yang tepat memiliki 7 cabang gelombang pada gambar tengah dan 8 objek kecil di pinggirnya:\n[gambar:gambar/no139_pembahasan1]"
         },
         {
           "teks": "[gambar:gambar/no139_opsiC]",
@@ -1069,7 +1069,7 @@ window.BANK_SOAL['kemampuan-figural'] = {
         {
           "teks": "[gambar:gambar/no140_opsiA]",
           "bobot": 5,
-          "pembahasan": "[gambar:gambar/no140_pembahasan1|baris3]\nSetiap baris harus memiliki masing-masing objek yang dilingkari merah, kuning, dan hijau.\n• Dari 3 baris, harus ada 2 baris yang memiliki setiap objek dengan bentuk tetap tanpa perubahan apapun.\n• Dari 3 baris, harus ada 1 baris yang memiliki setiap objek dengan beberapa perubahan, yaitu: objek yang dilingkari biru di bawah ini mengalami pencerminan horizontal dan objek yang sebelah kiri pindah ke kanan kemudian dicerminkan secara vertikal (pola ini dimiliki semua objek).\n[gambar:gambar/no140_pembahasan2|panel]\nJadi, jawaban yang tepat untuk melengkapi adalah:\n[gambar:gambar/no140_pembahasan3|jawaban]"
+          "pembahasan": "[gambar:gambar/no140_pembahasan1]\nSetiap baris harus memiliki masing-masing objek yang dilingkari merah, kuning, dan hijau.\n• Dari 3 baris, harus ada 2 baris yang memiliki setiap objek dengan bentuk tetap tanpa perubahan apapun.\n• Dari 3 baris, harus ada 1 baris yang memiliki setiap objek dengan beberapa perubahan, yaitu: objek yang dilingkari biru di bawah ini mengalami pencerminan horizontal dan objek yang sebelah kiri pindah ke kanan kemudian dicerminkan secara vertikal (pola ini dimiliki semua objek).\n[gambar:gambar/no140_pembahasan2]\nJadi, jawaban yang tepat untuk melengkapi adalah:\n[gambar:gambar/no140_pembahasan3]"
         },
         {
           "teks": "[gambar:gambar/no140_opsiB]",
