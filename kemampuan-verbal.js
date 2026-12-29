@@ -273,7 +273,7 @@ window.BANK_SOAL['kemampuan-verbal'] = {
         {
           "teks": "Natasya pandai kimia",
           "bobot": 5,
-          "pembahasan": "Dari pernyataan yang ada, tidak terdapat petunjuk apakah Abel berada di kanan atau di kiri Dominica, sehingga terdapat dua kemungkinan:\n[gambar:gambar/no9_pembahasan1|diagram]\nPada kedua kemungkinan tersebut, Natasya pandai kimia. Jadi, pernyataan ini pasti benar."
+          "pembahasan": "Dari pernyataan yang ada, tidak terdapat petunjuk apakah Abel berada di kanan atau di kiri Dominica, sehingga terdapat dua kemungkinan:\n[gambar:gambar/no9_pembahasan1]\nPada kedua kemungkinan tersebut, Natasya pandai kimia. Jadi, pernyataan ini pasti benar."
         },
         {
           "teks": "Natasya duduk di kiri Shalza",
@@ -294,7 +294,7 @@ window.BANK_SOAL['kemampuan-verbal'] = {
         {
           "teks": "Kamila duduk di belakang Nurul",
           "bobot": 5,
-          "pembahasan": "Misalkan:\nM = Maharatu\nJ = Josh\nL = Lion\nK = Kamila\nR = Raja\nN = Nurul\nP = Pingkan\nSusunannya (dengan Pingkan di pojok kiri belakang):\n1) Pingkan duduk di pojok belakang dan Josh tepat di depannya.\n2) Maharatu dan Josh duduk bersebelahan, sehingga Maharatu berada di sebelah kanan Josh.\n3) Lion dan Maharatu berada di lajur yang sama, sehingga Lion duduk di belakang Maharatu, yaitu di sebelah kanan Pingkan.\n4) Kamila duduk bersebelahan dengan Lion di baris belakang, yaitu di sebelah kanan Lion.\n5) Raja duduk di depan kursi kosong, sehingga kursi di sebelah Kamila pasti kosong dan Nurul berada di antara Maharatu dan Raja.\nSehingga terbentuk:\n[gambar:gambar/no10_pembahasan1|diagram]\nJadi, pernyataan yang benar adalah Kamila duduk di belakang Nurul."
+          "pembahasan": "Misalkan:\nM = Maharatu\nJ = Josh\nL = Lion\nK = Kamila\nR = Raja\nN = Nurul\nP = Pingkan\nSusunannya (dengan Pingkan di pojok kiri belakang):\n1) Pingkan duduk di pojok belakang dan Josh tepat di depannya.\n2) Maharatu dan Josh duduk bersebelahan, sehingga Maharatu berada di sebelah kanan Josh.\n3) Lion dan Maharatu berada di lajur yang sama, sehingga Lion duduk di belakang Maharatu, yaitu di sebelah kanan Pingkan.\n4) Kamila duduk bersebelahan dengan Lion di baris belakang, yaitu di sebelah kanan Lion.\n5) Raja duduk di depan kursi kosong, sehingga kursi di sebelah Kamila pasti kosong dan Nurul berada di antara Maharatu dan Raja.\nSehingga terbentuk:\n[gambar:gambar/no10_pembahasan1]\nJadi, pernyataan yang benar adalah Kamila duduk di belakang Nurul."
         },
         {
           "teks": "Lion di sebelah kursi kosong",
@@ -345,7 +345,7 @@ window.BANK_SOAL['kemampuan-verbal'] = {
         {
           "teks": "Kursi kosong ada di antara Bu Lili dan Bagus",
           "bobot": 5,
-          "pembahasan": "Misalkan:\nBL = Bu Lili\nA = Amanda\nB = Bagus\nC = Calista\nD = Daniel\nE = Eksanti\nF = Faiz\nGambar lingkaran dengan delapan tempat duduk, lalu susun pernyataan yang diketahui secara melingkar sehingga terbentuk:\n[gambar:gambar/no11_pembahasan1|diagram]\nJadi, pernyataan yang benar adalah kursi kosong ada di antara Bu Lili dan Bagus."
+          "pembahasan": "Misalkan:\nBL = Bu Lili\nA = Amanda\nB = Bagus\nC = Calista\nD = Daniel\nE = Eksanti\nF = Faiz\nGambar lingkaran dengan delapan tempat duduk, lalu susun pernyataan yang diketahui secara melingkar sehingga terbentuk:\n[gambar:gambar/no11_pembahasan1]\nJadi, pernyataan yang benar adalah kursi kosong ada di antara Bu Lili dan Bagus."
         }
       ]
     },
@@ -588,7 +588,7 @@ window.BANK_SOAL['kemampuan-verbal'] = {
         {
           "teks": "E",
           "bobot": 5,
-          "pembahasan": "Pertama, gambar lingkaran dan beri enam tempat untuk mengisi nama-nama. Selanjutnya, susun pernyataan yang diketahui secara melingkar.\n[gambar:gambar/no43_pembahasan1|diagram]\nSehingga, berdasarkan gambar tersebut diketahui yang kemungkinan duduk di sebelah kiri C adalah E."
+          "pembahasan": "Pertama, gambar lingkaran dan beri enam tempat untuk mengisi nama-nama. Selanjutnya, susun pernyataan yang diketahui secara melingkar.\n[gambar:gambar/no43_pembahasan1]\nSehingga, berdasarkan gambar tersebut diketahui yang kemungkinan duduk di sebelah kiri C adalah E."
         },
         {
           "teks": "F",
@@ -919,7 +919,7 @@ window.BANK_SOAL['kemampuan-verbal'] = {
         {
           "teks": "3",
           "bobot": 5,
-          "pembahasan": "Jalur rutenya sebagai berikut.\n[gambar:gambar/no80_pembahasan1|diagram]\nRute yang memiliki minimal 3 node perantara adalah:\n• S → A → C → F → Z\n• S → A → D → F → Z\n• S → B → D → F → Z\nSementara rute S → A → D → Z, S → B → D → Z, dan S → B → E → Z hanya melewati 2 node perantara sehingga tidak memenuhi syarat.\nJadi, banyak rute yang dapat digunakan adalah 3 rute."
+          "pembahasan": "Jalur rutenya sebagai berikut.\n[gambar:gambar/no80_pembahasan1]\nRute yang memiliki minimal 3 node perantara adalah:\n• S → A → C → F → Z\n• S → A → D → F → Z\n• S → B → D → F → Z\nSementara rute S → A → D → Z, S → B → D → Z, dan S → B → E → Z hanya melewati 2 node perantara sehingga tidak memenuhi syarat.\nJadi, banyak rute yang dapat digunakan adalah 3 rute."
         },
         {
           "teks": "4",
@@ -1208,7 +1208,7 @@ window.BANK_SOAL['kemampuan-verbal'] = {
         {
           "teks": "Kinan duduk berseberangan dengan Sunu.",
           "bobot": 5,
-          "pembahasan": "Informasi yang diberikan:\n(1) Laut duduk berhadapan dengan Daniel.\n(2) Sunu duduk tepat di antara Daniel dan Alex.\n(3) Kinan duduk tepat di sebelah kanan Laut.\nSusunannya menjadi:\n[gambar:gambar/no113_pembahasan1|diagram]\nKemudian sesuaikan dengan tiap pernyataan.\n• Naratama duduk berhadapan dengan Daniel. (Salah)\n• Alex duduk tepat di sebelah kanan Daniel. (Salah)\n• Laut duduk bersebelahan dengan Sunu. (Salah)\n• Kinan duduk berseberangan dengan Sunu. (Benar)\n• Naratama duduk bersebelahan dengan Alex. (Salah)"
+          "pembahasan": "Informasi yang diberikan:\n(1) Laut duduk berhadapan dengan Daniel.\n(2) Sunu duduk tepat di antara Daniel dan Alex.\n(3) Kinan duduk tepat di sebelah kanan Laut.\nSusunannya menjadi:\n[gambar:gambar/no113_pembahasan1]\nKemudian sesuaikan dengan tiap pernyataan.\n• Naratama duduk berhadapan dengan Daniel. (Salah)\n• Alex duduk tepat di sebelah kanan Daniel. (Salah)\n• Laut duduk bersebelahan dengan Sunu. (Salah)\n• Kinan duduk berseberangan dengan Sunu. (Benar)\n• Naratama duduk bersebelahan dengan Alex. (Salah)"
         },
         {
           "teks": "Naratama duduk bersebelahan dengan Alex.",
@@ -1239,7 +1239,7 @@ window.BANK_SOAL['kemampuan-verbal'] = {
         {
           "teks": "Serpih",
           "bobot": 5,
-          "pembahasan": "Informasi yang diberikan:\n(1) Lapisan Breksi terbentuk lebih dahulu daripada lapisan Kapur.\n(2) Lapisan Kapur terbentuk lebih dahulu daripada lapisan Serpih.\n(3) Lapisan Andesit terbentuk lebih dahulu daripada lapisan Konglomerat.\n(4) Lapisan Konglomerat terbentuk lebih dahulu daripada lapisan Serpih.\nDari ketentuan diperoleh:\nBreksi < Kapur < Serpih\ndan\nAndesit < Konglomerat < Serpih\nLapisan Serpih terbentuk setelah Kapur dan Konglomerat.\nSementara itu, Kapur terbentuk setelah Breksi dan Konglomerat terbentuk setelah Andesit.\nDengan demikian, seluruh lapisan lainnya terbentuk sebelum Serpih, sehingga Serpih pasti terbentuk paling akhir.\n[gambar:gambar/no114_pembahasan1|diagram]\nJadi, lapisan batuan yang terbentuk paling akhir adalah Serpih."
+          "pembahasan": "Informasi yang diberikan:\n(1) Lapisan Breksi terbentuk lebih dahulu daripada lapisan Kapur.\n(2) Lapisan Kapur terbentuk lebih dahulu daripada lapisan Serpih.\n(3) Lapisan Andesit terbentuk lebih dahulu daripada lapisan Konglomerat.\n(4) Lapisan Konglomerat terbentuk lebih dahulu daripada lapisan Serpih.\nDari ketentuan diperoleh:\nBreksi < Kapur < Serpih\ndan\nAndesit < Konglomerat < Serpih\nLapisan Serpih terbentuk setelah Kapur dan Konglomerat.\nSementara itu, Kapur terbentuk setelah Breksi dan Konglomerat terbentuk setelah Andesit.\nDengan demikian, seluruh lapisan lainnya terbentuk sebelum Serpih, sehingga Serpih pasti terbentuk paling akhir.\n[gambar:gambar/no114_pembahasan1]\nJadi, lapisan batuan yang terbentuk paling akhir adalah Serpih."
         },
         {
           "teks": "Konglomerat",
