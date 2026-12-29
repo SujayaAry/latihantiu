@@ -1,5 +1,5 @@
-/* ===== BANK SOAL: KEMAMPUAN FIGURAL (26 soal) =====
-   Sumber: Try_Out_SKD_CASN_2027_Part_7.docx Part_39.docx, dan Part_40.docx (nomor soal dan gambar mengikuti urutan file js: verbal, numerik, figural).
+/* ===== BANK SOAL: KEMAMPUAN FIGURAL (35 soal) =====
+   Sumber: Try_Out_SKD_CASN_2027_Part_7.docx Part_39.docx, Part_40.docx, dan Part_41.docx (nomor soal dan gambar mengikuti urutan file js: verbal, numerik, figural).
    Gambar: [gambar:gambar/no<nomor>_soal], [gambar:gambar/no<nomor>_opsi<A-E>],
            [gambar:gambar/no<nomor>_pembahasan<urutan>]  (ekstensi dicari otomatis oleh index.html)
    Tabel: [tabel:Judul1|Judul2//a|b//c|d] atau [tabel0:...] tanpa baris judul.
@@ -809,6 +809,285 @@ window.BANK_SOAL['kemampuan-figural'] = {
         },
         {
           "teks": "[gambar:gambar/no105_opsiE]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 132 ----- (Part_41 no. 57)
+    {
+      "soal": "Perhatikan gambar berikut!\n[gambar:gambar/no132_soal]",
+      "opsi": [
+        {
+          "teks": "[gambar:gambar/no132_opsiA]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no132_opsiB]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no132_opsiC]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no132_opsiD]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no132_opsiE]",
+          "bobot": 5,
+          "pembahasan": "Perhatikan pola warna pada gambar. Warna latar dan objek di tengah saling bergantian, yaitu:\n(latar hitam – objek putih) → (latar putih – objek hitam)→ …\nJadi, gambar selanjutnya harus memiliki latar putih dengan objek berwarna hitam.\nSelanjutnya, perhatikan pola bentuknya. Setiap gambar memiliki empat lengkungan yang tersusun simetris.\nGambar yang memenuhi kedua pola tersebut adalah gambar pada kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 133 ----- (Part_41 no. 58)
+    {
+      "soal": "Perhatikan gambar berikut!\n[gambar:gambar/no133_soal]",
+      "opsi": [
+        {
+          "teks": "[gambar:gambar/no133_opsiA]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no133_opsiB]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no133_opsiC]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no133_opsiD]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no133_opsiE]",
+          "bobot": 5,
+          "pembahasan": "[gambar:gambar/no133_pembahasan1|panel]\n• Pola yang dilingkari merah berpindah posisi searah jarum jam sehingga untuk gambar selanjutnya posisinya berada di kiri atas\n• Pola yang dilingkari hijau memiliki pola yang tetap setiap 2 langkah. Setelah 2 langkah mengalami pencerminan horizontal\n• Pola yang dilingkari kuning mengalami pencerminan vertikal\n• Pola yang dilingkari biru, untuk 3 gambar pertama polanya berada di kanan bawah maka untuk 3 gambar berikutnya polanya akan berada di kanan atas. Jadi, jawaban yang paling tepat adalah gambar pada kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 134 ----- (Part_41 no. 59)
+    {
+      "soal": "Perhatikan gambar berikut!\n[gambar:gambar/no134_soal]",
+      "opsi": [
+        {
+          "teks": "[gambar:gambar/no134_opsiA]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no134_opsiB]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no134_opsiC]",
+          "bobot": 5,
+          "pembahasan": "Perhatikan perubahan gambar pada pasangan pertama.\nTerdapat dua pola perubahan:\n1. Pola bagian atas\n• Warna pada sisi kanan dan kiri bagian atas berubah menjadi kebalikannya, yaitu hitam menjadi putih dan putih menjadi hitam.\n• Bentuk yang berada di tengah atas mengalami pencerminan horizontal.\n2. Pola bagian bawah\n• Bentuk dan warna pada bagian bawah tetap atau tidak mengalami perubahan.\nPola yang sama diterapkan pada pasangan gambar berikutnya.\nPada bagian atas, warna di sisi kanan dan kiri harus dibalik dari gambar sebelumnya, sedangkan bentuk di tengah atas mengalami pencerminan horizontal. Sementara itu, seluruh pola pada bagian bawah tetap.\nGambar yang memenuhi seluruh perubahan tersebut adalah gambar pada kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no134_opsiD]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no134_opsiE]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 135 ----- (Part_41 no. 60)
+    {
+      "soal": "Perhatikan gambar berikut!\n[gambar:gambar/no135_soal]",
+      "opsi": [
+        {
+          "teks": "[gambar:gambar/no135_opsiA]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no135_opsiB]",
+          "bobot": 5,
+          "pembahasan": "Perhatikan pola yang terbentuk pada gambar (3) dan gambar (4).\n[gambar:gambar/no135_pembahasan1|panel]\n• Objek yang dilingkari warna kuning pada gambar (3) mengalami pencerminan secara vertikal dan hasilnya diletakkan pada gambar (4), tanpa perpindahan tempat.\n• Objek yang dilingkari warna hijau pada gambar (3) mengalami pencerminan secara horizontal dan hasilnya diletakkan pada gambar (4), tanpa perpindahan tempat.\n• Objek yang dilingkari warna merah tidak mengalami perubahan apa pun (tetap).\nJadi, jawaban yang tepat untuk gambar (2) adalah:\n[gambar:gambar/no135_pembahasan2|jawaban]"
+        },
+        {
+          "teks": "[gambar:gambar/no135_opsiC]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no135_opsiD]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no135_opsiE]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 136 ----- (Part_41 no. 61)
+    {
+      "soal": "Perhatikan gambar berikut!",
+      "opsi": [
+        {
+          "teks": "[gambar:gambar/no136_opsiA]",
+          "bobot": 5,
+          "pembahasan": "[gambar:gambar/no136_pembahasan1|panel]\nEmpat gambar lainnya memiliki 4 bola bercorak hitam dengan letak yang sama dan 5 bola bertitik hitam dengan letak yang sama juga. Hanya gambar pada kunci jawaban yang memiliki 4 bola bercorak hitam dengan letak yang sama, namun hanya memiliki 3 bola bertitik hitam."
+        },
+        {
+          "teks": "[gambar:gambar/no136_opsiB]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no136_opsiC]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no136_opsiD]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no136_opsiE]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 137 ----- (Part_41 no. 62)
+    {
+      "soal": "Perhatikan gambar berikut!",
+      "opsi": [
+        {
+          "teks": "[gambar:gambar/no137_opsiA]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no137_opsiB]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no137_opsiC]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no137_opsiD]",
+          "bobot": 5,
+          "pembahasan": "[gambar:gambar/no137_pembahasan1|panel]\nEmpat gambar lainnya memiliki 2 objek yang dilingkari merah dengan ukuran yang berbeda dan memiliki 2 objek dengan bentuk sama di tengah namun ukuran dan warna yang berbeda (ukuran kecil dengan warna hitam berada di belakang gambar yang ukurannya lebih besar berwarna putih). Hanya gambar pada kunci jawaban yang memiliki 2 objek yang dilingkari merah dengan ukuran yang sama dan memiliki 2 objek dengan bentuk sama di tengah namun ukuran dan warna yang berbeda (ukuran kecil dengan warna hitam berada di depan gambar yang ukurannya lebih besar berwarna putih)."
+        },
+        {
+          "teks": "[gambar:gambar/no137_opsiE]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 138 ----- (Part_41 no. 63)
+    {
+      "soal": "Perhatikan gambar berikut!\n[gambar:gambar/no138_soal]",
+      "opsi": [
+        {
+          "teks": "[gambar:gambar/no138_opsiA]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no138_opsiB]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no138_opsiC]",
+          "bobot": 5,
+          "pembahasan": "[gambar:gambar/no138_pembahasan1|baris3]\nSetiap baris harus memiliki masing-masing objek yang dilingkari merah, kuning, dan hijau.\n• Objek yang dilingkari hijau selalu tetap dari baris pertama sampai baris ketiga\n• Objek yang dilingkari kuning mengalami pencerminan vertikal (dari baris pertama ke baris kedua, serta dari baris kedua ke baris ketiga)\n• Objek merah dari baris pertama ke baris kedua berputar 90° searah jarum jam, sehingga untuk ke baris ketiga, objek tersebut berputar 90° searah jarum jam juga.\nJadi, jawaban yang tepat untuk melengkapi adalah:\n[gambar:gambar/no138_pembahasan2|jawaban]"
+        },
+        {
+          "teks": "[gambar:gambar/no138_opsiD]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no138_opsiE]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 139 ----- (Part_41 no. 64)
+    {
+      "soal": "Perhatikan gambar berikut!\n[gambar:gambar/no139_soal]",
+      "opsi": [
+        {
+          "teks": "[gambar:gambar/no139_opsiA]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no139_opsiB]",
+          "bobot": 5,
+          "pembahasan": "• Setiap baris harus memiliki cabang bergelombang (gambar tengah) yang selalu bertambah satu dari kolom pertama sampai kolom ketiga\n• Setiap gambar pada kotak harus memiliki objek kecil di pinggir, yang selalu bertambah satu dari kolom pertama sampai kolom ketiga. Objek kecil yang ada di pinggir masing-masing kotak tidak memperhitungkan bentuk dan tempat.\nJadi, jawaban yang tepat memiliki 7 cabang gelombang pada gambar tengah dan 8 objek kecil di pinggirnya:\n[gambar:gambar/no139_pembahasan1|jawaban]"
+        },
+        {
+          "teks": "[gambar:gambar/no139_opsiC]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no139_opsiD]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no139_opsiE]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 140 ----- (Part_41 no. 65)
+    {
+      "soal": "Perhatikan gambar berikut!\n[gambar:gambar/no140_soal]",
+      "opsi": [
+        {
+          "teks": "[gambar:gambar/no140_opsiA]",
+          "bobot": 5,
+          "pembahasan": "[gambar:gambar/no140_pembahasan1|baris3]\nSetiap baris harus memiliki masing-masing objek yang dilingkari merah, kuning, dan hijau.\n• Dari 3 baris, harus ada 2 baris yang memiliki setiap objek dengan bentuk tetap tanpa perubahan apapun.\n• Dari 3 baris, harus ada 1 baris yang memiliki setiap objek dengan beberapa perubahan, yaitu: objek yang dilingkari biru di bawah ini mengalami pencerminan horizontal dan objek yang sebelah kiri pindah ke kanan kemudian dicerminkan secara vertikal (pola ini dimiliki semua objek).\n[gambar:gambar/no140_pembahasan2|panel]\nJadi, jawaban yang tepat untuk melengkapi adalah:\n[gambar:gambar/no140_pembahasan3|jawaban]"
+        },
+        {
+          "teks": "[gambar:gambar/no140_opsiB]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no140_opsiC]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no140_opsiD]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no140_opsiE]",
           "bobot": 0,
           "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
         }
