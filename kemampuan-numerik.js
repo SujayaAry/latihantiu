@@ -1,5 +1,5 @@
-/* ===== BANK SOAL: KEMAMPUAN NUMERIK (65 soal) =====
-   Sumber: Try_Out_SKD_CASN_2027_Part_7.docx Part_39.docx, Part_40.docx, dan Part_41.docx (nomor soal dan gambar mengikuti urutan file js: verbal, numerik, figural).
+/* ===== BANK SOAL: KEMAMPUAN NUMERIK (80 soal) =====
+   Sumber: Try_Out_SKD_CASN_2027_Part_7.docx Part_39.docx, Part_40.docx, dan Part_41.docx, Soal_Tryout_SKD_2026.docx (nomor soal dan gambar mengikuti urutan file js: verbal, numerik, figural).
    Gambar: [gambar:gambar/no<nomor>_soal], [gambar:gambar/no<nomor>_opsi<A-E>],
            [gambar:gambar/no<nomor>_pembahasan<urutan>]  (ekstensi dicari otomatis oleh index.html)
    Tabel: [tabel:Judul1|Judul2//a|b//c|d] atau [tabel0:...] tanpa baris judul.
@@ -2018,6 +2018,471 @@ window.BANK_SOAL['kemampuan-numerik'] = {
         },
         {
           "teks": "2 paket A, 2 paket C, dan 3 paket D",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 152 ----- (Tryout SKD 2026 no. 42)
+    {
+      "soal": "Nilai yang paling dekat dengan hasil (439 × 83)/21 adalah ....",
+      "opsi": [
+        {
+          "teks": "1.460",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "1.530",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "1.600",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "1.680",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "1.760",
+          "bobot": 5,
+          "pembahasan": "Langkah 1 - Bulatkan setiap angka\n439 ≈ 440\n83 ≈ 80\n21 ≈ 20\nLangkah 2 - Hitung versi bulat\n(440 × 80)/20 = 440 × 4 = 1.760\nLangkah 3 - Cocokkan dengan pilihan\nNilai eksaknya sekitar 1.735,1, dan pilihan yang paling dekat adalah 1.760. Pilihan 1.680 berjarak sekitar 55."
+        }
+      ]
+    },
+    // ----- No. 153 ----- (Tryout SKD 2026 no. 43)
+    {
+      "soal": "Nilai yang paling mendekati hasil dari (12,3% × 1.612)/0,253 adalah ....",
+      "opsi": [
+        {
+          "teks": "200",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "400",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "760",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "800",
+          "bobot": 5,
+          "pembahasan": "Langkah 1 - Bulatkan setiap angka\n12,3% ≈ 12,5% = 1/8\n1.612 ≈ 1.600\n0,253 ≈ 0,25 = 1/4\nLangkah 2 - Hitung versi bulat\n(1/8 × 1.600)/(1/4) = 200/(1/4) = 200 × 4 = 800\nLangkah 3 - Cocokkan dengan pilihan\nNilai eksaknya sekitar 783,7. Selisihnya ke 800 adalah 16,3, sedangkan ke 760 adalah 23,7, sehingga jawabannya 800.\nTips cepat: Hafalkan 12,5% = 1/8. Membagi dengan 0,25 sama dengan mengalikan 4."
+        },
+        {
+          "teks": "1.600",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 154 ----- (Tryout SKD 2026 no. 44)
+    {
+      "soal": "Pasangan bentuk perkalian yang mempunyai hasil sama adalah ....",
+      "opsi": [
+        {
+          "teks": "2,8 × 30 dan 4,2 × 21",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "1,2 × 60 dan 0,18 × 40",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "1,4 × 55 dan 2,5 × 30",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "1,6 × 45 dan 2,4 × 30",
+          "bobot": 5,
+          "pembahasan": "1,6 × 45 = 72 dan 2,4 × 30 = 72. Hasilnya sama.\nTrik cepat: 1,6 dikali 3/2 menjadi 2,4, sedangkan 45 dikali 2/3 menjadi 30.\nKedua pengalinya saling berkebalikan, jadi hasil kalinya tetap.\nJika dihitung langsung: 1,6 × 45 = 16 × 4,5 = 72."
+        },
+        {
+          "teks": "1,2 × 50 dan 1,8 × 75",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 155 ----- (Tryout SKD 2026 no. 45)
+    {
+      "soal": "Pasangan bentuk pembagian yang mempunyai hasil sama adalah ....",
+      "opsi": [
+        {
+          "teks": "351 ÷ 27 dan 702 ÷ 36",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "448 ÷ 14 dan 896 ÷ 28",
+          "bobot": 5,
+          "pembahasan": "448 ÷ 14 = 32 dan 896 ÷ 28 = 32.\nPembilang dan penyebut sama-sama dikali 2, jadi hasil baginya tetap."
+        },
+        {
+          "teks": "576 ÷ 18 dan 288 ÷ 36",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "405 ÷ 15 dan 810 ÷ 45",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "465 ÷ 15 dan 512 ÷ 16",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 156 ----- (Tryout SKD 2026 no. 46)
+    {
+      "soal": "Perhatikan tabel berikut.\n[tabel:Urutan ke-|Nilai//8|−41//9|−49//10|−57]\nNilai untuk urutan ke-17 adalah ....",
+      "opsi": [
+        {
+          "teks": "−121",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "−113",
+          "bobot": 5,
+          "pembahasan": "Nilainya turun tetap −8 per urutan (−41 → −49 → −57).\nDari urutan ke-10 ke urutan ke-17 ada 17 − 10 = 7 langkah.\nNilai ke-17 = −57 − 7 × 8 = −57 − 56 = −113"
+        },
+        {
+          "teks": "−105",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "−97",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "113",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 157 ----- (Tryout SKD 2026 no. 47)
+    {
+      "soal": "Perhatikan tabel berikut.\n[tabel:Urutan ke-|Nilai//4|30//9|50//19|90]\nNilai untuk urutan ke-31 adalah ....",
+      "opsi": [
+        {
+          "teks": "130",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "134",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "138",
+          "bobot": 5,
+          "pembahasan": "Jarak urutannya tidak sama (5, lalu 10), jadi beda per urutan dihitung dari setiap pasangan baris:\n(50 − 30) ÷ (9 − 4) = 20 ÷ 5 = 4\n(90 − 50) ÷ (19 − 9) = 40 ÷ 10 = 4\nBeda per urutan tetap 4.\nDari urutan ke-19 ke urutan ke-31 ada 12 langkah.\nNilai ke-31 = 90 + 12 × 4 = 90 + 48 = 138"
+        },
+        {
+          "teks": "142",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "170",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 158 ----- (Tryout SKD 2026 no. 48)
+    {
+      "soal": "Perhatikan tabel berikut.\n[tabel:Urutan ke-|Nilai//6|41//14|73//22|105]\nJumlah nilai urutan ke-17 dan urutan ke-27 adalah ....",
+      "opsi": [
+        {
+          "teks": "202",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "206",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "210",
+          "bobot": 5,
+          "pembahasan": "Urutan melompat 8, nilai naik 32, sehingga beda per urutan = 32 ÷ 8 = 4.\n• Nilai ke-17 = 73 + 3 × 4 = 85\n• Nilai ke-27 = 105 + 5 × 4 = 125\n• Jumlah = 85 + 125 = 210"
+        },
+        {
+          "teks": "214",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "218",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 159 ----- (Tryout SKD 2026 no. 49)
+    {
+      "soal": "Perhatikan tabel berikut.\n[tabel:Urutan ke-|Nilai//3|14//4|20//5|30//6|44]\nNilai 254 terletak pada urutan ke- ....",
+      "opsi": [
+        {
+          "teks": "13",
+          "bobot": 5,
+          "pembahasan": "Selisih tingkat satu adalah 6, 10, 14. Selisih ini sendiri naik +4 setiap kali (selisih tingkat dua).\nLanjutkan deretnya sampai nilainya 254:\nUrutan ke-7 = 44 + 18 = 62\nUrutan ke-8 = 62 + 22 = 84\nUrutan ke-9 = 84 + 26 = 110\nUrutan ke-10 = 110 + 30 = 140\nUrutan ke-11 = 140 + 34 = 174\nUrutan ke-12 = 174 + 38 = 212\nUrutan ke-13 = 212 + 42 = 254\nJadi, nilai 254 ada di urutan ke-13."
+        },
+        {
+          "teks": "14",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "15",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "16",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "21",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 160 ----- (Tryout SKD 2026 no. 50)
+    {
+      "soal": "Sebuah usaha katering menyimpan minyak goreng di dalam drum X dan drum Y. Berapa perbandingan volume minyak goreng di drum X terhadap drum Y?\nPerhatikan informasi tambahan berikut.\n(1) Jika 20 liter minyak goreng dari drum X dipindahkan ke drum Y, volume minyak goreng di kedua drum menjadi sama.\n(2) Jika 10 liter minyak goreng dari drum Y dipindahkan ke drum X, volume minyak goreng di drum X menjadi tiga kali volume minyak goreng di drum Y.\nInformasi mana saja yang bisa digunakan untuk menjawab pertanyaan?",
+      "opsi": [
+        {
+          "teks": "Cukup informasi (1)",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Cukup informasi (2)",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Informasi (1) atau informasi (2)",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Gabungan informasi (1) dan informasi (2)",
+          "bobot": 5,
+          "pembahasan": "Misalkan X dan Y adalah volume minyak goreng (liter) di drum X dan drum Y.\nInfo (1) saja: X − 20 = Y + 20, sehingga X − Y = 40. Rasionya belum tunggal:\nX = 80 dan Y = 40 memberi 2 : 1.\nX = 60 dan Y = 20 memberi 3 : 1.\nTidak cukup.\nInfo (2) saja: X + 10 = 3(Y − 10), sehingga X = 3Y − 40. Rasionya juga belum tunggal:\nY = 40 dan X = 80 memberi 2 : 1.\nY = 30 dan X = 50 memberi 5 : 3.\nTidak cukup.\nGabungan: substitusikan info (2) ke info (1): (3Y − 40) − Y = 40, sehingga 2Y = 80. Jadi, Y = 40 dan X = 80, dan perbandingannya X : Y = 2 : 1. Cukup."
+        },
+        {
+          "teks": "Gabungan informasi (1) dan informasi (2) tidak cukup untuk menjawab pertanyaan",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 161 ----- (Tryout SKD 2026 no. 51)
+    {
+      "soal": "Sebuah kelompok tani menanam bibit mangrove di kawasan pesisir. Setiap bibit yang ditanam hanya memiliki dua kemungkinan: tumbuh atau mati. Apakah jumlah bibit mangrove yang tumbuh lebih dari 300 batang?\nPerhatikan informasi tambahan berikut.\n(1) Sebanyak 85% dari bibit yang ditanam tumbuh dengan baik.\n(2) Bibit yang ditanam lebih dari 380 batang, dan persentase bibit yang mati tidak lebih dari 20%.\nInformasi mana saja yang bisa digunakan untuk menjawab pertanyaan tersebut?",
+      "opsi": [
+        {
+          "teks": "Cukup informasi (1)",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Cukup informasi (2)",
+          "bobot": 5,
+          "pembahasan": "Info (1) saja: jumlah bibit yang ditanam tidak diketahui.\nJika ditanam 100 bibit, yang tumbuh 85 (tidak lebih dari 300).\nJika ditanam 400 bibit, yang tumbuh 340 (lebih dari 300). Tidak cukup.\nInfo (2) saja: bibit yang ditanam paling sedikit 381 batang, dan yang tumbuh paling sedikit 80%.\nPada kondisi terburuk, yang tumbuh 0,80 × 381 = 304,8, artinya minimal 305 batang.\nKondisi terburuk pun sudah lebih dari 300, sehingga jawabannya pasti “ya”. Cukup."
+        },
+        {
+          "teks": "Informasi (1) atau informasi (2)",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Gabungan informasi (1) dan informasi (2)",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Gabungan informasi (1) dan informasi (2) tidak cukup untuk menjawab pertanyaan",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 162 ----- (Tryout SKD 2026 no. 52)
+    {
+      "soal": "Pengunjung sebuah museum pada akhir pekan terdiri atas pelajar, pengunjung umum, dan wisatawan asing. Berapa perbandingan jumlah pelajar terhadap jumlah wisatawan asing?\nPerhatikan informasi tambahan berikut.\n(1) Pelajar mencakup 60% dari seluruh pengunjung, dan jumlah pengunjung umum tiga kali jumlah wisatawan asing.\n(2) Seluruh pengunjung berjumlah 600 orang, dan jumlah pelajar 180 orang lebih banyak daripada pengunjung umum.\nInformasi mana saja yang bisa digunakan untuk menjawab pertanyaan?",
+      "opsi": [
+        {
+          "teks": "Cukup informasi (1)",
+          "bobot": 5,
+          "pembahasan": "Info (1) saja: pelajar 60%, jadi pengunjung umum dan wisatawan asing bersama-sama 40%.\nUmum tiga kali wisatawan asing, jadi 40% itu terbagi menjadi 30% dan 10%.\nPelajar : wisatawan asing = 60 : 10 = 6 : 1. Cukup.\nInfo (2) saja: total dan selisihnya diketahui, tetapi pembagiannya belum pasti.\nJika pelajar 360, umum 180, dan wisatawan asing 60, perbandingannya 6 : 1.\nJika pelajar 380, umum 200, dan wisatawan asing 20, perbandingannya 19 : 1. Tidak cukup."
+        },
+        {
+          "teks": "Cukup informasi (2)",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Informasi (1) atau informasi (2)",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Gabungan informasi (1) dan informasi (2)",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Gabungan informasi (1) dan informasi (2) tidak cukup untuk menjawab pertanyaan",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 163 ----- (Tryout SKD 2026 no. 53)
+    {
+      "soal": "Sebuah bengkel las menerima pesanan pagar dan kanopi. Setiap pagar membutuhkan 3 batang besi hollow, sedangkan setiap kanopi membutuhkan 2 batang. Jumlah pesanan empat bulan terakhir tercatat sebagai berikut.\n[tabel:Bulan|Pesanan Pagar (unit)|Pesanan Kanopi (unit)//Mei|10|3//Juni|12|6//Juli|14|12//Agustus|16|24]\nPemilik bengkel memperkirakan pesanan kedua produk pada September dan Oktober masih mengikuti pola masing-masing. Toko besi langganan baru membuka pengiriman lagi pada November. Saat ini bengkel menyimpan 410 batang besi hollow. Kesimpulan yang tepat adalah ....",
+      "opsi": [
+        {
+          "teks": "Persediaan cukup dan masih tersisa 8 batang",
+          "bobot": 5,
+          "pembahasan": "• Pesanan pagar naik tetap 2 unit per bulan: September 18 dan Oktober 20, total 38 unit.\nBesi yang dibutuhkan = 38 × 3 = 114 batang.\n• Pesanan kanopi berlipat dua setiap bulan: September 48 dan Oktober 96, total 144 unit.\nBesi yang dibutuhkan = 144 × 2 = 288 batang.\n• Total kebutuhan = 114 + 288 = 402 batang. Sisa = 410 − 402 = 8 batang.\n[tabel:Bulan|Besi untuk Pagar|Besi untuk Kanopi|Total Batang//September|18 × 3 = 54|48 × 2 = 96|150//Oktober|20 × 3 = 60|96 × 2 = 192|252//Jumlah|114|288|402]"
+        },
+        {
+          "teks": "Persediaan cukup dan masih tersisa 128 batang",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Persediaan cukup dan masih tersisa 228 batang",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Perlu menambah 88 batang",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Perlu menambah 98 batang",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 164 ----- (Tryout SKD 2026 no. 54)
+    {
+      "soal": "Satuan Penyelenggara Administrasi SIM di sebuah polres menjadwalkan ujian praktik bagi 432 pemohon dalam satu hari. Ujian semula akan dibagi rata ke 12 lintasan uji, tetapi 3 lintasan ditutup karena aspalnya diperbaiki. Seluruh pemohon tetap diuji hari itu dengan membagi rata ke lintasan yang masih dapat dipakai. Ujian satu pemohon membutuhkan 10 menit, dan setiap lintasan hanya boleh beroperasi paling lama 8 jam per hari. Penilaian yang tepat terhadap keputusan tersebut adalah ....",
+      "opsi": [
+        {
+          "teks": "Tidak dapat dilaksanakan karena setiap lintasan harus beroperasi lebih dari 8 jam",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Dapat dilaksanakan karena setiap lintasan cukup beroperasi 6 jam",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Dapat dilaksanakan karena setiap lintasan menguji 36 pemohon",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Tidak dapat dilaksanakan karena setiap lintasan harus menguji 48 pemohon, lebih banyak dari rencana awal",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Dapat dilaksanakan karena setiap lintasan menguji 48 pemohon dalam waktu tepat 8 jam",
+          "bobot": 5,
+          "pembahasan": "Lintasan yang dapat dipakai = 12 − 3 = 9 lintasan. Pemohon per lintasan = 432 ÷ 9 = 48 orang.\nWaktu per lintasan = 48 × 10 menit = 480 menit = 8 jam. Angka ini tepat sama dengan batas operasional, jadi keputusan dapat dilaksanakan."
+        }
+      ]
+    },
+    // ----- No. 165 ----- (Tryout SKD 2026 no. 55)
+    {
+      "soal": "Dinas Pendidikan provinsi menyiapkan server sewaan untuk Sistem Penerimaan Murid Baru (SPMB) daring. Sistem membutuhkan daya olah paling sedikit 48 vCPU dan memori paling sedikit 176 GB. Pilihan server yang ditawarkan penyedia layanan cloud adalah sebagai berikut.\n[tabel:Tipe Server|vCPU|Memori (GB)|Biaya Sewa per Bulan//S-Alpha|4|16|Rp800.000,00//S-Beta|8|24|Rp1.200.000,00//S-Gamma|12|48|Rp2.000.000,00//S-Delta|16|64|Rp2.600.000,00]\nSetiap tipe dapat disewa lebih dari satu unit. Ketentuan yang berlaku adalah sebagai berikut.\n1. Total vCPU paling sedikit 48, dengan kelebihan tidak lebih dari 4 vCPU agar biaya lisensi perangkat lunak tidak membengkak.\n2. Total memori paling sedikit 176 GB.\n3. Jumlah server paling banyak 5 unit.\n4. Dipilih kombinasi dengan biaya sewa per bulan paling murah.\nKombinasi server yang sebaiknya disewa adalah ....",
+      "opsi": [
+        {
+          "teks": "4 unit S-Beta dan 1 unit S-Delta",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "2 unit S-Beta dan 2 unit S-Delta",
+          "bobot": 5,
+          "pembahasan": "[tabel:Kombinasi|vCPU|Memori (GB)|Unit|Biaya per Bulan|Keterangan//4 S-Beta + 1 S-Delta|48|160|5|Rp7.400.000,00|Memori kurang 16 GB//2 S-Beta + 2 S-Delta|48|176|4|Rp7.600.000,00|Memenuhi dan termurah//3 S-Delta|48|192|3|Rp7.800.000,00|Memenuhi, tetapi lebih mahal//3 S-Beta + 2 S-Gamma|48|168|5|Rp7.600.000,00|Memori kurang 8 GB//4 S-Alpha + 2 S-Delta|48|192|6|Rp8.400.000,00|Unit melebihi 5]"
+        },
+        {
+          "teks": "3 unit S-Delta",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "3 unit S-Beta dan 2 unit S-Gamma",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "4 unit S-Alpha dan 2 unit S-Delta",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 166 ----- (Tryout SKD 2026 no. 56)
+    {
+      "soal": "Pemerintah kabupaten harus menyediakan air bersih paling sedikit 900 m³ per bulan bagi warga sebuah pulau kecil selama 12 bulan ke depan. Anggaran yang tersedia untuk 12 bulan paling banyak Rp180.000.000,00. Tiga strategi diajukan sebagai berikut.\n[tabel:Strategi|Uraian|Pasokan per Bulan|Biaya//1|Membeli mesin desalinasi (pengolah air laut)|960 m³|Investasi Rp120.000.000,00 dan operasional Rp5.000.000,00 per bulan//2|Mengontrak kapal tangki air dengan paket penuh|900 m³|Rp15.000.000,00 per bulan//3|Membeli mesin desalinasi kecil dan mengontrak kapal tangki paket kecil|600 m³ + 270 m³|Investasi Rp60.000.000,00; operasional mesin Rp3.000.000,00 dan kapal Rp4.500.000,00 per bulan]\nKetentuan:\n1. Pasokan minimal 900 m³ per bulan.\n2. Total biaya 12 bulan tidak melebihi anggaran.\n3. Jika lebih dari satu strategi memenuhi, dipilih yang total biayanya paling rendah.\nStrategi yang paling tepat adalah ....",
+      "opsi": [
+        {
+          "teks": "Strategi 1",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Strategi 2",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Strategi 3",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Strategi 1 dan Strategi 2 sama baik",
+          "bobot": 5,
+          "pembahasan": "[tabel:Strategi|Pasokan|Perhitungan Biaya 12 Bulan|Total|Keterangan//1|960 m³|120 juta + 12 × 5 juta|Rp180.000.000,00|Memenuhi (tepat anggaran)//2|900 m³|12 × 15 juta|Rp180.000.000,00|Memenuhi (tepat anggaran)//3|870 m³|60 juta + 12 × (3 juta + 4,5 juta)|Rp150.000.000,00|Pasokan kurang 30 m³]\nStrategi 1 dan 2 sama-sama memenuhi pasokan dengan total biaya yang sama, tepat sebesar anggaran. Karena itu keduanya sama baik."
+        },
+        {
+          "teks": "Tidak ada strategi yang memenuhi ketentuan",
           "bobot": 0,
           "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
         }
