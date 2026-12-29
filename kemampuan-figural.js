@@ -1,5 +1,5 @@
-/* ===== BANK SOAL: KEMAMPUAN FIGURAL (35 soal) =====
-   Sumber: Try_Out_SKD_CASN_2027_Part_7.docx Part_39.docx, Part_40.docx, dan Part_41.docx (nomor soal dan gambar mengikuti urutan file js: verbal, numerik, figural).
+/* ===== BANK SOAL: KEMAMPUAN FIGURAL (44 soal) =====
+   Sumber: Try_Out_SKD_CASN_2027_Part_7.docx Part_39.docx, Part_40.docx, dan Part_41.docx, Soal_Tryout_SKD_2026.docx (nomor soal dan gambar mengikuti urutan file js: verbal, numerik, figural).
    Gambar: [gambar:gambar/no<nomor>_soal], [gambar:gambar/no<nomor>_opsi<A-E>],
            [gambar:gambar/no<nomor>_pembahasan<urutan>]  (ekstensi dicari otomatis oleh index.html)
    Tabel: [tabel:Judul1|Judul2//a|b//c|d] atau [tabel0:...] tanpa baris judul.
@@ -1088,6 +1088,285 @@ window.BANK_SOAL['kemampuan-figural'] = {
         },
         {
           "teks": "[gambar:gambar/no140_opsiE]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 167 ----- (Tryout SKD 2026 no. 57)
+    {
+      "soal": "Perhatikan gambar berikut!\n[gambar:gambar/no167_soal]",
+      "opsi": [
+        {
+          "teks": "[gambar:gambar/no167_opsiA]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no167_opsiB]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no167_opsiC]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no167_opsiD]",
+          "bobot": 5,
+          "pembahasan": "• Dari (1) ke (2), objek besar berubah dari hitam menjadi putih, objek kecil pindah ke pojok yang kosong, dan panah berputar 90° searah jarum jam.\n• Pada (3) berlaku hal yang sama. Persegi bergerigi yang putih menjadi hitam, kincir pindah ke kiri bawah, dan siku hitam berputar 90° searah jarum jam.\nJadi, jawabannya adalah gambar yang memenuhi ketiga perubahan tersebut."
+        },
+        {
+          "teks": "[gambar:gambar/no167_opsiE]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 168 ----- (Tryout SKD 2026 no. 58)
+    {
+      "soal": "Perhatikan gambar berikut!\n[gambar:gambar/no168_soal]",
+      "opsi": [
+        {
+          "teks": "[gambar:gambar/no168_opsiA]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no168_opsiB]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no168_opsiC]",
+          "bobot": 5,
+          "pembahasan": "Dari gambar (1) ke (2) ada tiga perubahan:\n• Bangun segi empat menjadi segi enam.\n• Objek hitam kecil masuk ke dalam bangun itu.\n• Objek putih berputar 90° berlawanan arah jarum jam dan menjadi hitam.\nTerapkan pada gambar (3). Segi empat menjadi segi enam dengan objek hitam kecil di dalamnya. Objek putih menjadi hitam, dan ujung terpanjangnya yang semula di kiri atas berpindah ke kiri bawah.\nGugurkan gambar yang objek kecilnya masih di luar, yang wadahnya masih bersisi empat atau lima, dan yang objek besarnya berputar searah jarum jam."
+        },
+        {
+          "teks": "[gambar:gambar/no168_opsiD]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no168_opsiE]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 169 ----- (Tryout SKD 2026 no. 59)
+    {
+      "soal": "Perhatikan gambar berikut!\n[gambar:gambar/no169_soal]",
+      "opsi": [
+        {
+          "teks": "[gambar:gambar/no169_opsiA]",
+          "bobot": 5,
+          "pembahasan": "• Dari (1) ke (2), objek mirip daun dicerminkan ke kiri-kanan. Objek mirip kilatan bertukar tempat dengan gumpalan sambil berputar 90° searah jarum jam, dan gumpalan itu berubah dari putih menjadi hitam. Segi empat bertambah satu sisi menjadi segi lima.\n• Pada (3) berlaku hal yang sama. Sirip dicerminkan ke kiri-kanan. Balok bertangga bertukar tempat dengan kristal sambil berputar 90° searah jarum jam, dan kristal berubah dari hitam menjadi putih. Segi lima menjadi segi enam. Hanya satu gambar yang memenuhi keempat perubahan itu."
+        },
+        {
+          "teks": "[gambar:gambar/no169_opsiB]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no169_opsiC]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no169_opsiD]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no169_opsiE]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 170 ----- (Tryout SKD 2026 no. 60)
+    {
+      "soal": "Perhatikan gambar berikut!\n[gambar:gambar/no170_soal]",
+      "opsi": [
+        {
+          "teks": "[gambar:gambar/no170_opsiA]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no170_opsiB]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no170_opsiC]",
+          "bobot": 5,
+          "pembahasan": "Pola perubahan gambar dapat diamati pada ketiga bagian berikut.\n• Kiri atas: Gambar hitam berputar 45° searah jarum jam setiap kotak. Oleh karena itu, kotak 5 berisi gambar hitam yang terbalik dari kotak 1, dengan bulatan di kanan atas.\n• Kanan atas: Ukuran bintang berpola besar, kecil, sedang, lalu berulang. Oleh karena itu, kotak 5 berisi bintang kecil.\n• Bawah: Bentuk putih berpola normal, normal, cermin, cermin, lalu berulang. Oleh karena itu, kotak 5 berisi bentuk putih dalam posisi normal, dengan lengkung bulat di kanan bawah seperti kotak 1.\nDengan menggabungkan ketiga pola tersebut, diperoleh gambar yang tepat untuk mengisi kotak 5."
+        },
+        {
+          "teks": "[gambar:gambar/no170_opsiD]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no170_opsiE]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 171 ----- (Tryout SKD 2026 no. 61)
+    {
+      "soal": "Perhatikan gambar berikut!\n[gambar:gambar/no171_soal]",
+      "opsi": [
+        {
+          "teks": "[gambar:gambar/no171_opsiA]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no171_opsiB]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no171_opsiC]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no171_opsiD]",
+          "bobot": 5,
+          "pembahasan": "Pola perubahan gambar dapat diamati pada keempat bagian berikut.\n• Kiri atas: Lempeng hitam berputar 90° searah jarum jam setiap dua kotak. Kotak 3 dan 4 sama, lalu kotak 5 berputar lagi, sehingga kotak 1 dan 2 merupakan satu pasangan. Oleh karena itu, kotak 1 berisi lempeng mendatar dengan takik di atas, sama seperti kotak 2.\n• Kanan atas: Sudut bingkai yang tidak bertonjolan berpindah searah jarum jam setiap kotak. Oleh karena itu, kotak 1 berisi bingkai dengan sudut kiri atas yang tidak bertonjolan.\n• Kiri bawah: Bentuk cevron berpola normal, normal, cermin, lalu berulang. Oleh karena itu, kotak 1 berisi cevron dalam posisi normal, sama seperti kotak 4.\n• Kanan bawah: Gumpalan berlekuk terbalik atas-bawah setiap kotak, dan warnanya berpola putih, hitam, hitam, lalu berulang. Oleh karena itu, kotak 1 berisi gumpalan putih dengan lekukan di bawah, sama seperti kotak 3 tetapi berwarna putih.\nDengan menggabungkan keempat pola tersebut, diperoleh gambar yang tepat untuk mengisi kotak 1."
+        },
+        {
+          "teks": "[gambar:gambar/no171_opsiE]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 172 ----- (Tryout SKD 2026 no. 62)
+    {
+      "soal": "Perhatikan gambar berikut!\n[gambar:gambar/no172_soal]",
+      "opsi": [
+        {
+          "teks": "[gambar:gambar/no172_opsiA]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no172_opsiB]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no172_opsiC]",
+          "bobot": 5,
+          "pembahasan": "Pola perubahan gambar dapat diamati pada keempat bagian berikut.\n• Kiri atas: Gumpalan hitam berputar 90° searah jarum jam setiap kotak. Oleh karena itu, kotak 2 berisi gumpalan dengan ujung ramping mengarah ke bawah.\n• Kanan atas: Jumlah tonjolan gumpalan putih berpola 1, 2, 3, lalu berulang. Oleh karena itu, kotak 2 berisi gumpalan dengan 2 tonjolan.\n• Kiri bawah: Gumpalan putih berada di atas pada dua kotak, lalu gumpalan hitam naik ke atas pada kotak 3. Oleh karena itu, pada kotak 2 gumpalan putih masih di atas.\n• Kanan bawah: Ukuran serpihan bersudut berpola besar, kecil, sedang, lalu berulang. Oleh karena itu, kotak 2 berisi serpihan kecil.\nDengan menggabungkan keempat pola tersebut, diperoleh gambar yang tepat untuk mengisi kotak 2."
+        },
+        {
+          "teks": "[gambar:gambar/no172_opsiD]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no172_opsiE]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 173 ----- (Tryout SKD 2026 no. 63)
+    {
+      "soal": "Perhatikan gambar berikut!\n[gambar:gambar/no173_soal]",
+      "opsi": [
+        {
+          "teks": "[gambar:gambar/no173_opsiA]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no173_opsiB]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no173_opsiC]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no173_opsiD]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no173_opsiE]",
+          "bobot": 5,
+          "pembahasan": "• Setiap baris memakai jenis bunga kelopak dan bentuk acak yang sama, jadi kotak tanda tanya berisi bunga enam kelopak dan bentuk bergerigi milik baris ketiga. Ukuran bunga (kecil, sedang, besar) muncul sekali di setiap baris dan kolom. Kolom tengah sudah punya bunga sedang dan kecil, jadi bunganya besar. Bunga berputar 90° searah jarum jam setiap pindah kolom, sehingga di kolom tengah kelopak terpanjangnya mengarah ke kiri bawah, sama seperti dua bunga lain di kolom itu.\n• Sekarang bagian yang menjebak. Titik hitam selalu menempel di ujung kelopak yang paling panjang, jadi titiknya berada di kiri bawah. Bentuk bergerigi di pojok kanan atas berwarna hitam tepat satu kali di setiap baris dan kolom. Baris ketiga dan kolom tengah belum punya yang hitam, jadi bentuk bergeriginya hitam.\nPengecoh yang paling menjebak sudah benar putarannya, tetapi bentuk bergeriginya tetap putih."
+        }
+      ]
+    },
+    // ----- No. 174 ----- (Tryout SKD 2026 no. 64)
+    {
+      "soal": "Perhatikan gambar berikut!\n[gambar:gambar/no174_soal]",
+      "opsi": [
+        {
+          "teks": "[gambar:gambar/no174_opsiA]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no174_opsiB]",
+          "bobot": 5,
+          "pembahasan": "• Setiap baris memakai jenis objek yang sama, jadi kotak tanda tanya berisi bola hitam bertiang, cincin bertangkai, dan tumpukan layang-layang. Bola hitam turun satu tingkat setiap pindah kolom: di tengah, lalu di bawah, lalu kembali ke atas.\nUkuran cincin (kecil, sedang, besar) muncul sekali di setiap baris, dan baris kedua sudah punya yang kecil dan besar, jadi cincinnya sedang.\n• Sekarang bagian yang menjebak. Jumlah layang-layang (dua, tiga, empat) muncul sekali di setiap baris dan kolom. Baris kedua sudah punya empat dan dua, jadi jumlahnya tiga. Objek bawah versi ramping juga muncul tepat sekali di setiap baris dan kolom.\nBaris kedua dan kolom ketiga belum punya versi ramping, jadi objek bawahnya ramping. Pengecoh yang paling menjebak memakai alas lebar seperti sel tetangganya, walaupun jumlah layang-layangnya benar."
+        },
+        {
+          "teks": "[gambar:gambar/no174_opsiC]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no174_opsiD]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no174_opsiE]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 175 ----- (Tryout SKD 2026 no. 65)
+    {
+      "soal": "Perhatikan gambar berikut!\n[gambar:gambar/no175_soal]",
+      "opsi": [
+        {
+          "teks": "[gambar:gambar/no175_opsiA]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no175_opsiB]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no175_opsiC]",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "[gambar:gambar/no175_opsiD]",
+          "bobot": 5,
+          "pembahasan": "• Setiap kolom memakai empat objek yang sama, jadi kotak tanda tanya berisi lengkung, cincin, bintang, dan tetes hitam. Ukuran objek kiri atas (kecil, sedang, besar) muncul sekali di setiap baris dan kolom. Di kolom ketiga sudah ada lengkung besar dan kecil, jadi lengkungnya berukuran sedang. Bintang empat ujung juga muncul sekali di setiap baris dan kolom.\nBaris kedua dan kolom ketiga belum punya bintang empat ujung, jadi bintangnya empat ujung.\n• Objek hitam berputar 45° berlawanan arah jarum jam setiap turun baris.\nContohnya terlihat di kolom tengah: panahnya tegak, lalu miring, lalu mendatar. Di kolom ketiga, ujung tetes menghadap ke atas lalu ke kiri, jadi di tengahnya ujung tetes menghadap serong kiri atas. Pengecoh yang paling menjebak memutar tetes ke serong kanan atas, yaitu searah jarum jam."
+        },
+        {
+          "teks": "[gambar:gambar/no175_opsiE]",
           "bobot": 0,
           "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
         }
