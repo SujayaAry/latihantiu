@@ -1,5 +1,5 @@
-/* ===== BANK SOAL: KEMAMPUAN VERBAL (31 soal) =====
-   Sumber: Try_Out_SKD_CASN_2027_Part_7.docx Part_39.docx, dan Part_40.docx (nomor soal dan gambar mengikuti urutan file js: verbal, numerik, figural).
+/* ===== BANK SOAL: KEMAMPUAN VERBAL (40 soal) =====
+   Sumber: Try_Out_SKD_CASN_2027_Part_7.docx Part_39.docx, Part_40.docx, dan Part_41.docx (nomor soal dan gambar mengikuti urutan file js: verbal, numerik, figural).
    Gambar: [gambar:gambar/no<nomor>_soal], [gambar:gambar/no<nomor>_opsi<A-E>],
            [gambar:gambar/no<nomor>_pembahasan<urutan>]  (ekstensi dicari otomatis oleh index.html)
    Tabel: [tabel:Judul1|Judul2//a|b//c|d] atau [tabel0:...] tanpa baris judul.
@@ -964,6 +964,285 @@ window.BANK_SOAL['kemampuan-verbal'] = {
         },
         {
           "teks": "Adit – Dito – Bima",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 106 ----- (Part_41 no. 31)
+    {
+      "soal": "Argumen 1: Perluasan area ruang terbuka hijau menjadi salah satu cara untuk meningkatkan kualitas udara di perkotaan.\nArgumen 2: Pengendalian pencemaran udara di perkotaan perlu didukung oleh penggunaan teknologi ramah lingkungan.\nFakta di lapangan: Sejumlah industri yang menerapkan teknologi penyaring emisi mampu mengurangi jumlah polutan yang dilepaskan ke udara, sehingga kualitas udara di lingkungan sekitarnya menjadi lebih baik.\nSimpulan mengenai fakta tersebut adalah...",
+      "opsi": [
+        {
+          "teks": "Memperkuat argumen 1",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Memperkuat argumen 2",
+          "bobot": 5,
+          "pembahasan": "Fakta tersebut menunjukkan bahwa penggunaan teknologi ramah lingkungan, khususnya penyaring emisi, berperan dalam mengurangi pencemaran udara. Hal ini memperkuat argumen 2 bahwa pengendalian pencemaran udara perlu disertai penerapan teknologi ramah lingkungan."
+        },
+        {
+          "teks": "Memperlemah argumen 1",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Memperlemah argumen 2",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Argumen tidak relevan dengan argumen 1 atau 2",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 107 ----- (Part_41 no. 32)
+    {
+      "soal": "Dalam pengelolaan kantin sekolah, semua makanan yang memenuhi standar gizi sekolah merupakan makanan yang telah melalui pemeriksaan kandungan bahan.\nSemua makanan yang telah melalui pemeriksaan kandungan bahan diperbolehkan untuk dijual di kantin sekolah.\nKesimpulan:\n1. Semua makanan yang memenuhi standar gizi sekolah diperbolehkan untuk dijual di kantin sekolah.\n2. Semua makanan yang diperbolehkan untuk dijual di kantin sekolah memenuhi standar gizi sekolah.",
+      "opsi": [
+        {
+          "teks": "Hanya kesimpulan (1) yang tepat",
+          "bobot": 5,
+          "pembahasan": "Diketahui bahwa semua makanan yang memenuhi standar gizi telah melalui pemeriksaan kandungan bahan. Selanjutnya, semua makanan yang telah melalui pemeriksaan kandungan bahan tersebut diperbolehkan dijual di kantin. Jadi, semua makanan yang memenuhi standar gizi pasti diperbolehkan dijual, sehingga kesimpulan (1) tepat. Namun, makanan yang diperbolehkan dijual belum tentu semuanya memenuhi standar gizi karena tidak ada informasi yang menyatakan bahwa hubungan tersebut berlaku sebaliknya. Jadi, kesimpulan (2) tidak tepat."
+        },
+        {
+          "teks": "Hanya kesimpulan (2) yang tepat",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Kesimpulan (1) dan (2) tidak relevan",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Kesimpulan (1) dan (2) tepat",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Baik kesimpulan (1) maupun (2) tidak ada yang tepat",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 108 ----- (Part_41 no. 33)
+    {
+      "soal": "Olahraga secara rutin dapat membantu menjaga kebugaran tubuh karena aktivitas fisik dapat meningkatkan daya tahan tubuh. Oleh karena itu, semakin sering seseorang berolahraga, semakin baik tingkat kebugarannya.\nManakah pernyataan berikut yang MEMPERLEMAH pernyataan di atas?",
+      "opsi": [
+        {
+          "teks": "Olahraga secara rutin dapat membantu meningkatkan kekuatan dan daya tahan tubuh.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Orang yang berolahraga secara rutin memiliki tingkat kebugaran yang tidak lebih baik dibandingkan orang yang jarang berolahraga.",
+          "bobot": 5,
+          "pembahasan": "Pernyataan pada soal menyebutkan bahwa semakin sering seseorang berolahraga, semakin baik tingkat kebugarannya. Jawaban yang tepat menunjukkan bahwa orang yang berolahraga secara rutin tidak memiliki tingkat kebugaran yang lebih baik dibandingkan orang yang jarang berolahraga. Hal ini bertentangan dengan teks pada soal, sehingga memperlemah pernyataan tersebut. Sementara itu, pernyataan lainnya justru mendukung manfaat olahraga terhadap kebugaran dan kesehatan."
+        },
+        {
+          "teks": "Aktivitas fisik secara teratur dapat membantu menjaga kesehatan tubuh.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Berbagai jenis olahraga dapat dilakukan untuk meningkatkan kebugaran.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Menjaga pola hidup aktif merupakan salah satu cara untuk mempertahankan kebugaran tubuh.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 109 ----- (Part_41 no. 34)
+    {
+      "soal": "Semua pelanggan yang memesan kopi di Kafe Senja mendapatkan nomor antrean. Semua pelanggan yang mendapatkan nomor antrean menunggu pesanan di area tunggu.\nKesimpulan dari kedua premis di atas adalah...",
+      "opsi": [
+        {
+          "teks": "Sebagian pelanggan yang memesan kopi di Kafe Senja tidak menunggu di area tunggu.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Semua pelanggan yang menunggu di area tunggu tidak memesan kopi.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Semua pelanggan yang memesan kopi di Kafe Senja menunggu pesanan di area tunggu.",
+          "bobot": 5,
+          "pembahasan": "Diketahui bahwa semua pelanggan yang memesan kopi mendapatkan nomor antrean. Premis kedua menyebutkan, semua pelanggan yang mendapatkan nomor antrean menunggu pesanan di area tunggu. Jadi, pelanggan yang memesan kopi di Kafe Senja juga pasti menunggu pesanan di area tunggu."
+        },
+        {
+          "teks": "Sebagian pelanggan yang mendapatkan nomor antrean tidak memesan kopi.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Semua pelanggan yang menunggu di area tunggu memesan kopi di Kafe Senja.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 110 ----- (Part_41 no. 35)
+    {
+      "soal": "MEDIASI : KONFLIK =...",
+      "opsi": [
+        {
+          "teks": "Konsultasi : Masalah",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Somasi : Hukum",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Negosiasi : Kesepakatan",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Klarifikasi : Kesalahpahaman",
+          "bobot": 5,
+          "pembahasan": "Mediasi adalah tindakan menghadirkan pihak ketiga sebagai penengah untuk menyelesaikan konflik (agar tercipta perdamaian tanpa kekerasan). Begitu pula, klarifikasi merupakan tindakan memberikan penjelasan secara terbuka untuk menyelesaikan kesalahpahaman (agar tercipta informasi yang terang dan tidak simpang siur)."
+        },
+        {
+          "teks": "Provokasi : Kemarahan",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 111 ----- (Part_41 no. 36)
+    {
+      "soal": "Fotografer mengatur intensitas cahaya gelap dan terang untuk menyeimbangkan kontras foto.\nHubungan ini sama dengan...",
+      "opsi": [
+        {
+          "teks": "Pelukis mencampur cat merah dan kuning untuk menghasilkan warna oranye.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Sopir menginjak pedal gas dan rem untuk mengendalikan laju kendaraan.",
+          "bobot": 5,
+          "pembahasan": "Cahaya gelap dan terang merupakan dua komponen yang sifatnya saling berbeda atau berlawanan yang diatur fotografer untuk menyeimbangkan kontras foto. Hal yang sama terdapat pada pedal gas dan rem, yaitu dua komponen yang sifatnya saling berbeda atau berlawanan yang diinjak sopir untuk mengendalikan laju kendaraan."
+        },
+        {
+          "teks": "Pekerja menyusun batu bata dan semen untuk mendirikan tembok rumah.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Penjahit menggabungkan kain katun dan sutra untuk membuat gaun pesta.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Guru memberikan soal ujian dan kuis untuk mengevaluasi kemampuan siswa.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 112 ----- (Part_41 no. 53)
+    {
+      "soal": "Dalam sebuah festival, lima film pendek akan diputar. Setiap film memiliki genre sebagai berikut.\n[tabel:Film|Genre//Senja|Drama//Ruang|Drama//Aksara|Komedi//Jejak|Komedi//Langit|Dokumenter]\nUrutan pemutaran film mengikuti ketentuan berikut.\n(1) Film pada urutan kedua dan keempat memiliki genre yang sama.\n(2) Film Aksara diputar pada urutan kedua.\n(3) Film Jejak diputar tepat setelah Senja dan sebelum Langit.\nUrutan pemutaran film yang tepat adalah ....",
+      "opsi": [
+        {
+          "teks": "Senja – Aksara – Ruang – Jejak – Langit",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Ruang – Aksara – Senja – Jejak – Langit",
+          "bobot": 5,
+          "pembahasan": "Aksara berada pada urutan kedua dan bergenre komedi. Karena film pada urutan kedua dan keempat harus memiliki genre yang sama, urutan keempat juga harus ditempati film bergenre komedi.\nFilm komedi selain Aksara adalah Jejak, sehingga Jejak berada pada urutan keempat.\nJejak diputar tepat setelah Senja, maka Senja berada pada urutan ketiga. Jejak juga diputar sebelum Langit, sehingga Langit berada pada urutan kelima. Film yang tersisa, yaitu Ruang, berada pada urutan pertama.\nJadi urutannya adalah:\n[tabel:Urutan|Film|Genre//1|Ruang|Drama//2|Aksara|Komedi//3|Senja|Drama//4|Jejak|Komedi//5|Langit|Dokumenter]\nRuang – Aksara – Senja – Jejak – Langit"
+        },
+        {
+          "teks": "Ruang – Aksara – Jejak – Senja – Langit",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Senja – Aksara – Jejak – Ruang – Langit",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Langit – Aksara – Senja – Jejak – Ruang",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 113 ----- (Part_41 no. 54)
+    {
+      "soal": "Enam anggota komunitas, yaitu Laut, Kinan, Sunu, Daniel, Alex, dan Naratama, duduk mengelilingi sebuah meja bundar dengan posisi menghadap ke tengah.\nDiketahui bahwa:\n(1) Laut duduk berhadapan dengan Daniel.\n(2) Sunu duduk tepat di antara Daniel dan Alex.\nJika Kinan duduk tepat di sebelah kanan Laut, pernyataan berikut yang benar adalah ....",
+      "opsi": [
+        {
+          "teks": "Naratama duduk berhadapan dengan Daniel.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Alex duduk tepat di sebelah kanan Daniel.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Laut duduk bersebelahan dengan Sunu.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Kinan duduk berseberangan dengan Sunu.",
+          "bobot": 5,
+          "pembahasan": "Informasi yang diberikan:\n(1) Laut duduk berhadapan dengan Daniel.\n(2) Sunu duduk tepat di antara Daniel dan Alex.\n(3) Kinan duduk tepat di sebelah kanan Laut.\nSusunannya menjadi:\n[gambar:gambar/no113_pembahasan1|diagram]\nKemudian sesuaikan dengan tiap pernyataan.\n• Naratama duduk berhadapan dengan Daniel. (Salah)\n• Alex duduk tepat di sebelah kanan Daniel. (Salah)\n• Laut duduk bersebelahan dengan Sunu. (Salah)\n• Kinan duduk berseberangan dengan Sunu. (Benar)\n• Naratama duduk bersebelahan dengan Alex. (Salah)"
+        },
+        {
+          "teks": "Naratama duduk bersebelahan dengan Alex.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 114 ----- (Part_41 no. 55)
+    {
+      "soal": "Dalam pengamatan geologi, ditemukan lima lapisan batuan, yaitu Andesit, Breksi, Kapur, Serpih, dan Konglomerat. Lapisan tersebut terbentuk pada waktu yang berbeda.\nDiketahui bahwa:\n(1) Lapisan Breksi terbentuk lebih dahulu daripada lapisan Kapur.\n(2) Lapisan Kapur terbentuk lebih dahulu daripada lapisan Serpih.\n(3) Lapisan Andesit terbentuk lebih dahulu daripada lapisan Konglomerat.\n(4) Lapisan Konglomerat terbentuk lebih dahulu daripada lapisan Serpih.\nLapisan batuan manakah yang terbentuk paling akhir?",
+      "opsi": [
+        {
+          "teks": "Andesit",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Breksi",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Kapur",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Serpih",
+          "bobot": 5,
+          "pembahasan": "Informasi yang diberikan:\n(1) Lapisan Breksi terbentuk lebih dahulu daripada lapisan Kapur.\n(2) Lapisan Kapur terbentuk lebih dahulu daripada lapisan Serpih.\n(3) Lapisan Andesit terbentuk lebih dahulu daripada lapisan Konglomerat.\n(4) Lapisan Konglomerat terbentuk lebih dahulu daripada lapisan Serpih.\nDari ketentuan diperoleh:\nBreksi < Kapur < Serpih\ndan\nAndesit < Konglomerat < Serpih\nLapisan Serpih terbentuk setelah Kapur dan Konglomerat.\nSementara itu, Kapur terbentuk setelah Breksi dan Konglomerat terbentuk setelah Andesit.\nDengan demikian, seluruh lapisan lainnya terbentuk sebelum Serpih, sehingga Serpih pasti terbentuk paling akhir.\n[gambar:gambar/no114_pembahasan1|diagram]\nJadi, lapisan batuan yang terbentuk paling akhir adalah Serpih."
+        },
+        {
+          "teks": "Konglomerat",
           "bobot": 0,
           "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
         }
