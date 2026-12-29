@@ -1,5 +1,5 @@
-/* ===== BANK SOAL: KEMAMPUAN NUMERIK (48 soal) =====
-   Sumber: Try_Out_SKD_CASN_2027_Part_7.docx Part_39.docx, dan Part_40.docx (nomor soal dan gambar mengikuti urutan file js: verbal, numerik, figural).
+/* ===== BANK SOAL: KEMAMPUAN NUMERIK (65 soal) =====
+   Sumber: Try_Out_SKD_CASN_2027_Part_7.docx Part_39.docx, Part_40.docx, dan Part_41.docx (nomor soal dan gambar mengikuti urutan file js: verbal, numerik, figural).
    Gambar: [gambar:gambar/no<nomor>_soal], [gambar:gambar/no<nomor>_opsi<A-E>],
            [gambar:gambar/no<nomor>_pembahasan<urutan>]  (ekstensi dicari otomatis oleh index.html)
    Tabel: [tabel:Judul1|Judul2//a|b//c|d] atau [tabel0:...] tanpa baris judul.
@@ -1491,6 +1491,533 @@ window.BANK_SOAL['kemampuan-numerik'] = {
         },
         {
           "teks": "40",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 115 ----- (Part_41 no. 37)
+    {
+      "soal": "Estimasi terdekat dari hasil perhitungan (557 × 66)/31 berada pada nilai ...",
+      "opsi": [
+        {
+          "teks": "800",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "1000",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "1200",
+          "bobot": 5,
+          "pembahasan": "(557 × 66)/31\nPakai pendekatan:\nKarena: 31 × 18 = 558\nmaka:\n557/31 ≈ 18\nJadi, 18 × 66 = 1.188\nNilai sekitar:\n(557 × 66)/31 ≈ 18 × 66 = 1.188\nNilai yang paling mendekati adalah 1.200."
+        },
+        {
+          "teks": "1400",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "1600",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 116 ----- (Part_41 no. 38)
+    {
+      "soal": "Perhatikan tabel berikut.\n[tabel:Suku ke-|Nilai//1|7//3|15//6|27//10|43//15|63//21|87//28|115//36|?]\nNilai suku ke-36 adalah ...",
+      "opsi": [
+        {
+          "teks": "114",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "144",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "147",
+          "bobot": 5,
+          "pembahasan": "Lihat pola pada kolom nilai:\nSuku ke-1 → 4(1) + 3 = 7\nSuku ke-3 → 4(3) + 3 = 15\nSuku ke-6 → 4(6) + 3 = 27\nSuku ke-10 → 4(10) + 3 = 43\nSuku ke-15 → 4(15) + 3 = 63\nJadi polanya adalah\nUₙ = 4n + 3\nMaka untuk suku ke-36:\nU₃₆ = 4(36) + 3 = 144 + 3 = 147"
+        },
+        {
+          "teks": "150",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "153",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 117 ----- (Part_41 no. 39)
+    {
+      "soal": "Perhatikan pola bilangan pada tabel di bawah ini!\n[tabel:Kolom A|Kolom B//3|18//4|28//6|54//8|88//10|?]\nNilai yang tepat untuk mengisi tanda tanya (?) adalah ...",
+      "opsi": [
+        {
+          "teks": "110",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "120",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "130",
+          "bobot": 5,
+          "pembahasan": "Nilai pada Kolom B diperoleh dengan menguadratkan nilai pada Kolom A, kemudian menambahkannya dengan tiga kali nilai pada Kolom A.\nB = A² + 3A\n[tabel:Kolom A|Kolom B|Pola//3|18|3² + 3(3) = 18//4|28|4² + 3(4) = 28//6|54|6² + 3(6) = 54//8|88|8² + 3(8) = 88//10|?|10² + 3(10) = 130]\nMaka, nilai yang tepat untuk mengisi tanda tanya (?) adalah 130."
+        },
+        {
+          "teks": "140",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "150",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 118 ----- (Part_41 no. 40)
+    {
+      "soal": "Perhatikan pola bilangan pada tabel berikut!\n[tabel0:3|7|x//10|4|104//5|6|31]\nNilai x yang tepat adalah ....",
+      "opsi": [
+        {
+          "teks": "15",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "16",
+          "bobot": 5,
+          "pembahasan": "Amati pola pada setiap baris. Angka pada kolom ketiga diperoleh dari:\n(angka pertama)² + angka kedua\n[gambar:gambar/no118_pembahasan1|angka]\nMaka pada baris pertama: 3² + 7 = 9 + 7 = 16\nJadi x = 16"
+        },
+        {
+          "teks": "17",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "18",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "19",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 119 ----- (Part_41 no. 41)
+    {
+      "soal": "Petugas perpustakaan menata beberapa koleksi buku ke dalam rak secara merata. Pasangan pembagian yang menghasilkan jumlah buku pada setiap rak yang sama adalah ....",
+      "opsi": [
+        {
+          "teks": "1.240 ÷ 31 sama dengan 1.470 ÷ 35",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "1.080 ÷ 24 sama dengan 1.260 ÷ 30",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "1.440 ÷ 36 sama dengan 1.720 ÷ 40",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "1.350 ÷ 30 sama dengan 1.620 ÷ 36",
+          "bobot": 5,
+          "pembahasan": "Jumlah buku per rak dapat ditentukan dengan membagi jumlah buku dengan jumlah rak. Pilihan yang tepat adalah yang menghasilkan nilai pembagian yang sama.\n• 1.240 ÷ 31 = 40 sedangkan 1.470 ÷ 35 = 42 → tidak sama\n• 1.080 ÷ 24 = 45, sedangkan 1.260 ÷ 30 = 42 → tidak sama\n• 1.440 ÷ 36 = 40, sedangkan 1.720 ÷ 40 = 43 → tidak sama\n• 1.350 ÷ 30 = 45, sedangkan 1.620 ÷ 36 = 45 → sama\n• 1.560 ÷ 40 = 39, sedangkan 1.840 ÷ 46 = 40 → tidak sama"
+        },
+        {
+          "teks": "1.560 ÷ 40 sama dengan 1.840 ÷ 46",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 120 ----- (Part_41 no. 42)
+    {
+      "soal": "Seorang pedagang menghitung total buah dengan mengalikan jumlah keranjang dan banyaknya buah per keranjang. Pasangan perkalian yang menghasilkan total buah yang sama adalah ....",
+      "opsi": [
+        {
+          "teks": "25 × 32 sama dengan 20 × 42",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "24 × 35 sama dengan 28 × 32",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "32 × 40 sama dengan 35 × 36",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "36 × 45 sama dengan 40 × 42",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "30 × 36 sama dengan 27 × 40",
+          "bobot": 5,
+          "pembahasan": "Jumlah buah dapat ditentukan dengan mengalikan jumlah keranjang dengan banyaknya buah per keranjang. Pilihan yang tepat adalah pasangan perkalian yang menghasilkan nilai yang sama.\n• 25 × 32 = 800, sedangkan 20 × 42 = 840 → tidak sama\n• 24 × 35 = 840, sedangkan 28 × 32 = 896 → tidak sama\n• 32 × 40 = 1.280, sedangkan 35 × 36 = 1.260 → tidak sama\n• 36 × 45 = 1.620, sedangkan 40 × 42 = 1.680 → tidak sama\n• 30 × 36 = 1.080, sedangkan 27 × 40 = 1.080 → Sama"
+        }
+      ]
+    },
+    // ----- No. 121 ----- (Part_41 no. 43)
+    {
+      "soal": "Dalam proses pengemasan barang, petugas membandingkan beberapa hasil perhitungan. Pasangan operasi yang menghasilkan nilai yang sama adalah ....",
+      "opsi": [
+        {
+          "teks": "720 ÷ 12 sama dengan 15 × 4",
+          "bobot": 5,
+          "pembahasan": "Hitung masing-masing operasi.\n• 720 ÷ 12 = 60, dan 15 × 4 = 60 → Sama\n• 840 ÷ 14 = 60, sedangkan 12 × 6 = 72 → Tidak sama\n• 960 ÷ 16 = 60, sedangkan 10 × 5 = 50 → Tidak sama\n• 1.050 ÷ 15 = 70, sedangkan 12 × 5 = 60 → Tidak sama\n• 900 ÷ 15 = 60, sedangkan 11 × 5 = 55 → Tidak sama"
+        },
+        {
+          "teks": "840 ÷ 14 sama dengan 12 × 6",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "960 ÷ 16 sama dengan 10 × 5",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "1.050 ÷ 15 sama dengan 12 × 5",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "900 ÷ 15 sama dengan 11 × 5",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 122 ----- (Part_41 no. 44)
+    {
+      "soal": "Sebuah tangki air mula-mula terisi 20% dari kapasitasnya. Setelah ditambahkan air hingga terisi 50%, volume air yang ditambahkan adalah 1.500 liter. Berapa liter air yang harus ditambahkan jika tangki tersebut ingin diisi dari 20% hingga 80% kapasitasnya?",
+      "opsi": [
+        {
+          "teks": "2.500 liter",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "2.750 liter",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "3.000 liter",
+          "bobot": 5,
+          "pembahasan": "Diketahui:\n• Dari 20% menjadi 50% berarti bertambah 30%\n• Pertambahan 30% = 1.500 liter\nDitanya: Dari 20% menjadi 80% berarti bertambah:\n80% − 20% = 60%\n[gambar:gambar/no122_pembahasan1|rumus]\nUntuk menyelesaikan soal tersebut dapat kita gunakan perbandingan senilai.\n30%/60% = 1.500/x\n1/2 = 1.500/x\nx = 3.000\nJadi, air yang harus ditambahkan adalah 3.000 liter."
+        },
+        {
+          "teks": "3.250 liter",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "3.500 liter",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 123 ----- (Part_41 no. 45)
+    {
+      "soal": "Sebuah tangki air dilengkapi dengan tiga keran, yaitu Keran A, Keran B, dan Keran C. Keran A dapat mengisi penuh tangki dalam 6 jam, sedangkan Keran B dapat mengisi penuh dalam 15 jam. Sementara itu, Keran C dapat mengosongkan tangki yang penuh dalam 10 jam.\nMula-mula tangki dalam keadaan kosong. Keran A dan B dibuka secara bersamaan selama 2 jam. Setelah itu, Keran C juga dibuka sehingga ketiga keran bekerja secara bersamaan. Berapa total waktu yang diperlukan sejak awal hingga tangki terisi penuh?",
+      "opsi": [
+        {
+          "teks": "5 jam",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "6 jam",
+          "bobot": 5,
+          "pembahasan": "Kecepatan masing-masing keran\nKeran A: 1/6 tangki/jam\nKeran B: 1/15 tangki/jam\nKeran C: −1/10 tangki/jam\nKarena Keran C mengosongkan tangki, lajunya dianggap negatif.\nSelama 2 jam pertama, Keran A dan B bekerja bersama.\nLaju gabungan A dan B,\n1/6 + 1/15 = 5/30 + 2/30 = 7/30\nDalam 2 jam, bagian tangki yang terisi adalah\n2 × 7/30 = 7/15 bagian\nSisa tangki → 1 − 7/15 = 8/15\nSelanjutnya, ketiga keran bekerja secara bersamaan. Jadi, laju gabungannya adalah\n1/6 + 1/15 − 1/10\n= 5/30 + 2/30 − 3/30\n= 4/30\n= 2/15\nArtinya, dalam 1 jam ketiga keran mengisi 2/15 bagian tangki.\nWaktu untuk mengisi sisa 8/15 bagian:\n(8/15)/(2/15) = 4 jam\nJadi, total waktu yang diperlukan sejak awal hingga tangki terisi penuh adalah 2 + 4 = 6 jam."
+        },
+        {
+          "teks": "7 jam",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "8 jam",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "9 jam",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 124 ----- (Part_41 no. 46)
+    {
+      "soal": "Dua motor listrik diuji dengan kecepatan dan waktu tempuh tertentu. Perhatikan data pada tabel berikut!\n[tabel:Jenis|Waktu|Kecepatan//Motor Listrik A|t|50 km/jam//Motor Listrik B|5 jam|30 km/jam]\nPertanyaan:\nBerapa jarak yang ditempuh oleh Motor Listrik A?\nPilihlah informasi yang dapat digunakan untuk menjawab pertanyaan tersebut!\n(1) Motor Listrik A menempuh jarak yang sama dengan Motor Listrik B.\n(2) Motor Listrik A mulai melakukan perjalanan pukul 08.00.",
+      "opsi": [
+        {
+          "teks": "Pernyataan (1) SAJA cukup untuk menjawab.",
+          "bobot": 5,
+          "pembahasan": "Jarak tempuh diperoleh dengan mengalikan kecepatan dan waktu: s = v × t\n(1) Motor Listrik A menempuh jarak yang sama dengan Motor Listrik B.\nsA = sB\nsA = 30 × 5\nsA = 150 km\nJadi, pernyataan (1) SAJA cukup.\n(2) Motor Listrik A mulai melakukan perjalanan pukul 08.00.\nPernyataan (2) tidak cukup karena jam keberangkatan tidak memberi tahu lama perjalanan Motor Listrik A sehingga jarak yang ditempuhnya tidak dapat diketahui.\nJadi, pernyataan (2) SAJA tidak cukup."
+        },
+        {
+          "teks": "Pernyataan (2) SAJA cukup untuk menjawab.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (1) SAJA cukup atau (2) SAJA cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (1) DAN (2) bersama-sama TIDAK cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 125 ----- (Part_41 no. 47)
+    {
+      "soal": "Berapakah nilai dari x − 3y?\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut\n(1) 3x − 9y = 15\n(2) x + y = 4",
+      "opsi": [
+        {
+          "teks": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+          "bobot": 5,
+          "pembahasan": "(1) Diketahui 3x − 9y = 15\nKedua ruas dibagi 3, sehingga diperoleh\n(3x − 9y) ÷ 3 = 15 ÷ 3\nx − 3y = 5\nNilai yang ditanyakan sudah pasti, yaitu 5. Jadi, pernyataan (1) saja cukup.\n(2) Diketahui x + y = 4\nDiperoleh x = 4 − y. Substitusikan ke bentuk yang ditanyakan:\nx − 3y = 4 − y − 3y\n= 4 − 4y\nKarena nilai y belum diketahui, nilai x − 3y belum dapat ditentukan secara pasti. Jadi, pernyataan (2) saja tidak cukup.\nDengan demikian, pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup."
+        },
+        {
+          "teks": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "DUA pernyataan BERSAMA-SAMA cukup menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 126 ----- (Part_41 no. 48)
+    {
+      "soal": "Sebuah instansi sedang menyelesaikan pekerjaan pengarsipan. Dua tim memiliki jumlah petugas dan waktu penyelesaian yang berbeda seperti pada tabel berikut.\n[tabel:Kelompok Kerja|Jumlah Petugas|Waktu Penyelesaian//Tim Digitalisasi Arsip|8 orang|15 hari//Tim Klasifikasi Arsip|n orang|t hari]\nPertanyaan Utama:\nApakah Tim Klasifikasi Arsip dapat menyelesaikan pekerjaan dalam waktu paling lama 11 hari?\nPilihlah informasi yang dapat digunakan untuk menjawab pertanyaan tersebut!\n(1) Tim Klasifikasi Arsip terdiri dari 10 petugas dan setiap petugas memiliki kecepatan kerja yang sama dengan petugas Tim Digitalisasi Arsip.\n(2) Jumlah pekerjaan kedua tim sama.",
+      "opsi": [
+        {
+          "teks": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+          "bobot": 5,
+          "pembahasan": "Diketahui Tim Digitalisasi Arsip terdiri atas 8 petugas dan dapat menyelesaikan pekerjaan dalam 15 hari.\n(1) Tim Klasifikasi Arsip terdiri dari 10 petugas dan setiap petugas memiliki kecepatan kerja yang sama dengan petugas Tim Digitalisasi Arsip.\nNamun, belum diketahui apakah jumlah pekerjaan Tim Klasifikasi Arsip sama dengan jumlah pekerjaan Tim Digitalisasi Arsip. Jika jumlah pekerjaannya berbeda, waktu penyelesaiannya juga dapat berbeda.\nJadi, pernyataan (1) saja tidak cukup.\n(2) Jumlah pekerjaan kedua tim sama.\nJumlah pekerjaan Tim Klasifikasi Arsip sama dengan jumlah pekerjaan Tim Digitalisasi Arsip. Namun, jumlah petugas Tim Klasifikasi Arsip dan kecepatan kerja tiap petugas belum diketahui.\nJadi, pernyataan (2) saja tidak cukup.\nPernyataan (1) dan (2) bersama-sama:\n[tabel:Kelompok Kerja|Jumlah Petugas|Waktu Penyelesaian//Tim Digitalisasi Arsip|8 orang|15 hari//Tim Klasifikasi Arsip|n = 10 orang|t hari]\nJumlah pekerjaan kedua tim sama dan setiap petugas memiliki kecepatan kerja yang sama, sehingga dapat kita selesaikan dengan perbandingan berbalik nilai.\nt = (8 × 15)/10\n= (4 × 15)/5\n= 4 × 3\n= 12 hari\nKarena 12 > 11, maka Tim Klasifikasi Arsip tidak dapat menyelesaikan pekerjaan dalam waktu maksimal 11 hari.\nPernyataan (1) dan (2) bersama-sama cukup untuk menjawab pertanyaan."
+        },
+        {
+          "teks": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 127 ----- (Part_41 no. 49)
+    {
+      "soal": "Sebuah unit produksi memiliki dua tim perakitan. Tim A terdiri atas 120 pekerja, dengan setiap pekerja mampu merakit 6 unit produk per hari. Sementara itu, Tim B terdiri atas m pekerja, dengan kemampuan setiap pekerja merakit n unit produk per hari.\nBerapakah jumlah produk yang dapat dirakit Tim B setiap hari?\nPilihlah informasi yang dapat digunakan untuk menjawab pertanyaan tersebut!\n(1) Jumlah pekerja Tim A 30 orang lebih banyak daripada jumlah pekerja Tim B.\n(2) Rasio jumlah pekerja Tim A dan Tim B adalah 4 : 3.",
+      "opsi": [
+        {
+          "teks": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+          "bobot": 5,
+          "pembahasan": "Diketahui:\n• Tim A terdiri atas 120 pekerja, dengan setiap pekerja mampu merakit 6 unit produk per hari.\n• Tim B terdiri atas m pekerja, dengan kemampuan setiap pekerja merakit n unit produk per hari.\nPernyataan (1):\nJumlah pekerja Tim A 30 orang lebih banyak daripada jumlah pekerja Tim B.\n30 + Tim B = Tim A\nTim B = Tim A − 30\nTim B = 120 − 30\nTim B = 90 orang\nNamun nilai n belum dapat ditentukan karena produktivitas tiap pekerja Tim B belum tentu sama dengan Tim A.\nPernyataan (1) saja tidak cukup.\nPernyataan (2):\nRasio jumlah pekerja Tim A dan Tim B adalah 4 : 3\n120 : m = 4 : 3\n120/m = 4/3\n4m = 120 × 3\n4m = 360\nm = 360/4\nm = 90\nNamun nilai n belum dapat ditentukan karena produktivitas tiap pekerja Tim B belum tentu sama dengan Tim A.\nPernyataan (2) saja tidak cukup.\nKedua pernyataan bersama-sama hanya memberikan nilai m, tetapi tidak ada informasi lain untuk menentukan nilai n.\nPernyataan (1) dan (2) tidak cukup."
+        }
+      ]
+    },
+    // ----- No. 128 ----- (Part_41 no. 50)
+    {
+      "soal": "Sebuah pusat digitalisasi arsip menggunakan sejumlah mesin pemindai dengan kemampuan kerja yang sama untuk mengubah dokumen fisik menjadi berkas digital. Jika jumlah mesin pemindai ditambah 6 mesin, apakah seluruh dokumen dapat diproses dalam waktu kurang dari 8 jam?\nPilihlah informasi yang dapat digunakan untuk menjawab pertanyaan tersebut!\n(1) 18 mesin pemindai dapat menyelesaikan seluruh dokumen dalam waktu 16 jam.\n(2) Terdapat 2.400 dokumen yang harus dipindai.",
+      "opsi": [
+        {
+          "teks": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+          "bobot": 5,
+          "pembahasan": "Pernyataan (1):\n18 mesin pemindai dapat menyelesaikan pekerjaan dalam 16 jam. Jika jumlah mesin ditambah 6, maka:\n[gambar:gambar/no128_pembahasan1|rumus]\nKarena semakin banyak mesin, waktu yang dibutuhkan semakin sedikit, maka digunakan perbandingan berbalik nilai.\nx = (18 × 16)/24\nx = (3 × 16)/4\nx = (3 × 4)/1\n= 12 jam\nKarena 12 jam > 8 jam, maka waktu yang diperlukan tidak kurang dari 8 jam.\nJadi, pekerjaan tidak dapat diselesaikan dalam waktu kurang dari 8 jam.\nPernyataan (1) saja cukup untuk menjawab pertanyaan.\nPernyataan (2):\nDiketahui terdapat 2.400 dokumen yang harus dipindai.\nInformasi tersebut hanya menunjukkan jumlah dokumen, tetapi tidak memberikan informasi mengenai jumlah mesin maupun waktu yang diperlukan untuk menyelesaikan pekerjaan.\nPernyataan (2) saja tidak cukup.\nJadi, pernyataan (1) SAJA cukup, sedangkan pernyataan (2) SAJA tidak cukup."
+        },
+        {
+          "teks": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 129 ----- (Part_41 no. 51)
+    {
+      "soal": "Panitia kegiatan sedang menyusun rencana anggaran agar kebutuhan utama dapat dipenuhi sesuai alokasi dana. Dua komponen yang dicatat adalah biaya sewa tempat dan konsumsi.\n[tabel:Komponen|Anggaran//Sewa Tempat|x//Konsumsi|y]\nPertanyaan Utama:\nBerapakah jumlah anggaran Sewa Tempat dan Konsumsi?\nPilihlah informasi yang dapat digunakan untuk menjawab pertanyaan tersebut!\nPernyataan (1):\nAnggaran Sewa Tempat sebesar Rp6.000.000,00.\nPernyataan (2):\nAnggaran Konsumsi 30% lebih besar daripada anggaran Sewa Tempat.",
+      "opsi": [
+        {
+          "teks": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+          "bobot": 5,
+          "pembahasan": "Nilai yang ditanya: Total anggaran Sewa Tempat dan Konsumsi\nPernyataan (1):\nAnggaran Sewa Tempat sebesar Rp6.000.000,00.\nNamun, anggaran Konsumsi belum diketahui. Jadi, total anggaran belum dapat ditentukan.\nPernyataan (1) saja tidak cukup.\nPernyataan (2):\nAnggaran Konsumsi 30% lebih besar daripada anggaran Sewa Tempat, sehingga:\nKonsumsi = 130% × Sewa Tempat\nNamun, nilai Sewa Tempat belum diketahui. Jadi, total anggaran belum dapat ditentukan.\nPernyataan (2) saja tidak cukup.\nPernyataan (1) dan (2) bersama-sama:\nDiketahui, Sewa Tempat = Rp6.000.000\nKonsumsi = 130% × Sewa Tempat\nMaka,\nKonsumsi = 130% × 6.000.000\n= 7.800.000\nJadi, total anggaran adalah:\nSewa Tempat + Konsumsi = 6.000.000 + 7.800.000 = 13.800.000.\nJadi, kedua pernyataan bersama-sama cukup untuk menentukan total anggaran."
+        },
+        {
+          "teks": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 130 ----- (Part_41 no. 52)
+    {
+      "soal": "Sebuah kolam penampungan dapat diisi melalui beberapa saluran air. Setiap saluran memiliki debit yang sama. Data pengisian Kolam A dan Kolam B ditunjukkan pada tabel berikut.\n[tabel:Pengisian|Jumlah Saluran|Target Waktu//Kolam A|3 saluran|20 menit//Kolam B|n saluran|t menit]\nPertanyaan Utama:\nApakah Kolam B dapat terisi penuh dalam waktu paling lama 12 menit?\nPilihlah informasi yang dapat digunakan untuk menjawab pertanyaan tersebut!\nPernyataan (1):\nKolam B menggunakan 5 saluran air.\nPernyataan (2):\nKapasitas Kolam A dan Kolam B sama.",
+      "opsi": [
+        {
+          "teks": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Dua pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+          "bobot": 5,
+          "pembahasan": "Yang ditanyakan: Apakah Kolam B dapat terisi penuh dalam waktu paling lama 12 menit?\nPernyataan (1): Kolam B menggunakan 5 saluran air.\nNamun, belum diketahui apakah kapasitas Kolam A dan Kolam B sama. Oleh karena itu, waktu yang diperlukan untuk mengisi Kolam B belum dapat ditentukan.\nBelum bisa menjawab pertanyaan, maka pernyataan (1) saja tidak cukup.\nPernyataan (2): Kapasitas Kolam A dan Kolam B sama.\nNamun, jumlah saluran yang digunakan untuk mengisi Kolam B belum diketahui. Oleh karena itu, waktu pengisian Kolam B belum dapat ditentukan.\nBelum bisa menjawab pertanyaan, maka pernyataan (2) saja tidak cukup.\nPernyataan (1) dan (2) bersama-sama:\nDiketahui:\nKolam A = 3 saluran\nWaktu pengisian Kolam A = 20 menit\nKolam B = 5 saluran\nKapasitas kedua kolam sama\nKarena setiap saluran memiliki debit yang sama, maka:\n3 × 20 = 5 × t\n60 = 5t\nt = 12 menit\nJadi, waktu yang diperlukan untuk mengisi Kolam B adalah 12 menit.\nKarena waktu pengisian Kolam B adalah 12 menit, maka Kolam B dapat terisi penuh dalam waktu paling lama 12 menit atau t ≤ 12 menit.\nJadi, kedua pernyataan harus digunakan bersama-sama untuk mendapatkan jawaban."
+        },
+        {
+          "teks": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        }
+      ]
+    },
+    // ----- No. 131 ----- (Part_41 no. 56)
+    {
+      "soal": "Sebuah kelompok pembudidaya ikan nila membutuhkan sedikitnya 240 kg pakan untuk persediaan selama satu periode pemeliharaan. Tersedia lima jenis paket pakan dengan berat dan harga sebagai berikut.\n[tabel:Paket Pakan|Berat|Harga//A|20 kg|Rp310.000//B|30 kg|Rp450.000//C|40 kg|Rp580.000//D|50 kg|Rp750.000//E|60 kg|Rp900.000]\nDengan ketentuan:\n• Total pakan yang dibeli minimal 240 kg.\n• Kelebihan pakan dari kebutuhan maksimal 20 kg.\n• Jika terdapat beberapa kombinasi yang memenuhi ketentuan, dipilih kombinasi dengan total harga paling rendah.\nManakah kombinasi paket pakan yang memenuhi seluruh ketentuan dengan biaya paling rendah?",
+      "opsi": [
+        {
+          "teks": "3 paket A dan 5 paket B",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "2 paket A dan 5 paket C",
+          "bobot": 5,
+          "pembahasan": "Pakan yang dibutuhkan minimal 240 kg, sedangkan kelebihan pakan maksimal 20 kg.\nMaka, total pakan harus berada pada rentang:\n240 ≤ total pakan ≤ 260 kg\n• 3 paket A dan 5 paket B\nTotal pakan:\n3(20) + 5(30) = 60 + 150\n= 210\nKarena 210 < 240, maka jumlah pakan tidak mencukupi.\nTidak memenuhi ketentuan.\n• 2 paket A dan 5 paket C\nTotal pakan:\n2(20) + 5(40) = 40 + 200\n= 240 kg\nKelebihan pakan:\n240 − 240 = 0 kg\nPilihan ini memenuhi ketentuan.\nTotal harga:\n2(310.000) + 5(580.000)\n= 620.000 + 2.900.000\n= Rp3.520.000\n• 2 paket B dan 3 paket E\nTotal pakan:\n2(30) + 3(60) = 60 + 180\n= 240 kg\nKelebihan pakan:\n240 − 240 = 0 kg\nPilihan ini memenuhi ketentuan.\nTotal harga:\n2(450.000) + 3(900.000)\n= 900.000 + 2.700.000\n= Rp3.600.000\n• 1 paket A, 3 paket C, dan 2 paket D\nTotal pakan:\n1(20) + 3(40) + 2(50)\n= 20 + 120 + 100\n= 240 kg\nKelebihan pakan:\n240 − 240 = 0 kg\nPilihan ini memenuhi ketentuan.\nTotal harga:\n1(310.000) + 3(580.000) + 2(750.000)\n= 310.000 + 1.740.000 + 1.500.000\n= Rp3.550.000\n• 2 paket A, 2 paket C, dan 3 paket D\nTotal pakan:\n2(20) + 2(40) + 3(50)\n= 40 + 80 + 150\n= 270 kg\nKelebihan pakan:\n270 − 240 = 30 kg\nKarena 30 kg > 20 kg.\nTidak memenuhi ketentuan.\nDari pilihan yang memenuhi ketentuan, total harganya adalah:\n• 2 paket A dan 5 paket C = Rp3.520.000\n• 2 paket B dan 3 paket E = Rp3.600.000\n• 1 paket A, 3 paket C, dan 2 paket D = Rp3.550.000\nJadi, harga terendah adalah Rp3.520.000 yang diperoleh dari 2 paket A dan 5 paket C."
+        },
+        {
+          "teks": "2 paket B dan 3 paket E",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "1 paket A, 3 paket C, dan 2 paket D",
+          "bobot": 0,
+          "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
+        },
+        {
+          "teks": "2 paket A, 2 paket C, dan 3 paket D",
           "bobot": 0,
           "pembahasan": "Bukan kunci jawaban. Lihat pembahasan pada opsi kunci jawaban."
         }
