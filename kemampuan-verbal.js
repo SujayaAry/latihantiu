@@ -294,7 +294,7 @@ window.BANK_SOAL['kemampuan-verbal'] = {
         {
           "teks": "Kamila duduk di belakang Nurul",
           "bobot": 5,
-          "pembahasan": "Misalkan:\nM = Maharatu\nJ = Josh\nL = Lion\nK = Kamila\nR = Raja\nN = Nurul\nP = Pingkan\nSusunannya (dengan Pingkan di pojok kiri belakang):\n1) Pingkan duduk di pojok belakang dan Josh tepat di depannya.\n2) Maharatu dan Josh duduk bersebelahan, sehingga Maharatu berada di sebelah kanan Josh.\n3) Lion dan Maharatu berada di lajur yang sama, sehingga Lion duduk di belakang Maharatu, yaitu di sebelah kanan Pingkan.\n4) Kamila duduk bersebelahan dengan Lion di baris belakang, yaitu di sebelah kanan Lion.\n5) Raja duduk di depan kursi kosong, sehingga kursi di sebelah Kamila pasti kosong dan Nurul berada di antara Maharatu dan Raja.\nSehingga terbentuk:\n[gambar:gambar/no10_pembahasan1]\nJadi, pernyataan yang benar adalah Kamila duduk di belakang Nurul."
+          "pembahasan": "Misalkan:\nM = Maharatu\nJ = Josh\nL = Lion\nK = Kamila\nR = Raja\nN = Nurul\nP = Pingkan\nSusunannya (dengan Pingkan di pojok kiri belakang):\n1) Pingkan duduk di pojok belakang dan Josh tepat di depannya.\n2) Maharatu dan Josh duduk bersebelahan, sehingga Maharatu berada di sebelah kanan Josh.\n3) Lion dan Maharatu berada di lajur yang sama, sehingga Lion duduk di belakang Maharatu, yaitu di sebelah kanan Pingkan.\n4) Kamila duduk bersebelahan dengan Lion di baris belakang, yaitu di sebelah kanan Lion.\n5) Raja duduk di depan kursi kosong, sehingga kursi di sebelah Kamila pasti kosong dan Nurul berada di antara Maharatu dan Raja.\nJadi, terbentuk:\n[gambar:gambar/no10_pembahasan1]\nJadi, pernyataan yang benar adalah Kamila duduk di belakang Nurul."
         },
         {
           "teks": "Lion di sebelah kursi kosong",
@@ -588,7 +588,7 @@ window.BANK_SOAL['kemampuan-verbal'] = {
         {
           "teks": "E",
           "bobot": 5,
-          "pembahasan": "Pertama, gambar lingkaran dan beri enam tempat untuk mengisi nama-nama. Selanjutnya, susun pernyataan yang diketahui secara melingkar.\n[gambar:gambar/no43_pembahasan1]\nSehingga, berdasarkan gambar tersebut diketahui yang kemungkinan duduk di sebelah kiri C adalah E."
+          "pembahasan": "Pertama, gambar lingkaran dan beri enam tempat untuk mengisi nama-nama. Selanjutnya, susun pernyataan yang diketahui secara melingkar.\n[gambar:gambar/no43_pembahasan1]\nJadi, berdasarkan gambar tersebut diketahui yang kemungkinan duduk di sebelah kiri C adalah E."
         },
         {
           "teks": "F",
