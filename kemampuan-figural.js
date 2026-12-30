@@ -25,7 +25,7 @@ window.BANK_SOAL['kemampuan-figural'] = {
         {
           "teks": "[gambar:gambar/no28_opsiC]",
           "bobot": 5,
-          "pembahasan": "[gambar:gambar/no28_pembahasan1]\n• Terdapat objek lingkaran yang ditandai warna merah dan biru, kemudian kotak hitam bertambah 1 dengan posisi berjarak satu kotak dari kotak sebelumnya.\n• Objek memiliki pola melingkar: Lingkaran Putih > Kotak Hitam > Lingkaran Hitam > Lingkaran Putih > dan seterusnya.\n• Objek bisa tersembunyi di balik kotak hitam, dan kotak hitam tidak hilang setelah perpindahan pola.\nSehingga gambar selanjutnya adalah\n[gambar:gambar/no28_pembahasan2]"
+          "pembahasan": "[gambar:gambar/no28_pembahasan1]\n• Terdapat objek lingkaran yang ditandai warna merah dan biru, kemudian kotak hitam bertambah 1 dengan posisi berjarak satu kotak dari kotak sebelumnya.\n• Objek memiliki pola melingkar: Lingkaran Putih > Kotak Hitam > Lingkaran Hitam > Lingkaran Putih > dan seterusnya.\n• Objek bisa tersembunyi di balik kotak hitam, dan kotak hitam tidak hilang setelah perpindahan pola.\nJadi, gambar selanjutnya adalah\n[gambar:gambar/no28_pembahasan2]"
         },
         {
           "teks": "[gambar:gambar/no28_opsiD]",
@@ -66,7 +66,7 @@ window.BANK_SOAL['kemampuan-figural'] = {
         {
           "teks": "[gambar:gambar/no29_opsiE]",
           "bobot": 5,
-          "pembahasan": "[gambar:gambar/no29_pembahasan1]\n• Pada baris ke-1, kolom ke-1 merupakan gabungan dari kolom ke-2 dan ke-3. Objek yang ditandai warna merah berputar 90° searah jarum jam, sedangkan objek yang ditandai warna biru berputar 180° searah jarum jam.\n• Pada baris ke-2, kolom ke-2 merupakan gabungan dari kolom ke-1 dan ke-3. Objek yang ditandai warna merah berputar 90° searah jarum jam, sedangkan objek yang ditandai warna biru berputar 180° searah jarum jam.\n• Pada baris ke-3, kolom ke-2 merupakan gabungan dari kolom ke-1 dan ke-3. Objek yang ditandai warna merah berputar 90° searah jarum jam, sedangkan objek yang ditandai warna biru berputar 180° searah jarum jam.\nSehingga gambar yang tepat pada kolom ke-3 adalah\n[gambar:gambar/no29_pembahasan2]"
+          "pembahasan": "[gambar:gambar/no29_pembahasan1]\n• Pada baris ke-1, kolom ke-1 merupakan gabungan dari kolom ke-2 dan ke-3. Objek yang ditandai warna merah berputar 90° searah jarum jam, sedangkan objek yang ditandai warna biru berputar 180° searah jarum jam.\n• Pada baris ke-2, kolom ke-2 merupakan gabungan dari kolom ke-1 dan ke-3. Objek yang ditandai warna merah berputar 90° searah jarum jam, sedangkan objek yang ditandai warna biru berputar 180° searah jarum jam.\n• Pada baris ke-3, kolom ke-2 merupakan gabungan dari kolom ke-1 dan ke-3. Objek yang ditandai warna merah berputar 90° searah jarum jam, sedangkan objek yang ditandai warna biru berputar 180° searah jarum jam.\nJadi, gambar yang tepat pada kolom ke-3 adalah\n[gambar:gambar/no29_pembahasan2]"
         }
       ]
     },
@@ -77,7 +77,7 @@ window.BANK_SOAL['kemampuan-figural'] = {
         {
           "teks": "[gambar:gambar/no30_opsiA]",
           "bobot": 5,
-          "pembahasan": "[gambar:gambar/no30_pembahasan1]\nPola gambar di atas adalah salah satu kolom merupakan hasil gabungan dua kolom lainnya dalam baris yang sama.\n• Baris ke-1: kolom ke-2 merupakan hasil gabungan kolom ke-1 dan ke-3.\n• Baris ke-2: kolom ke-2 merupakan hasil gabungan kolom ke-1 dan ke-3.\n• Aturan gabungan: garis penuh (—) bertemu dengan garis penuh (—) menghasilkan garis putus-putus (- - -).\n• Baris ke-3: kolom ke-1 merupakan hasil gabungan kolom ke-2 dan ke-3.\nSehingga gambar pada baris ke-3 kolom ke-3 adalah\n[gambar:gambar/no30_pembahasan2]"
+          "pembahasan": "[gambar:gambar/no30_pembahasan1]\nPola gambar di atas adalah salah satu kolom merupakan hasil gabungan dua kolom lainnya dalam baris yang sama.\n• Baris ke-1: kolom ke-2 merupakan hasil gabungan kolom ke-1 dan ke-3.\n• Baris ke-2: kolom ke-2 merupakan hasil gabungan kolom ke-1 dan ke-3.\n• Aturan gabungan: garis penuh (—) bertemu dengan garis penuh (—) menghasilkan garis putus-putus (- - -).\n• Baris ke-3: kolom ke-1 merupakan hasil gabungan kolom ke-2 dan ke-3.\nJadi, gambar pada baris ke-3 kolom ke-3 adalah\n[gambar:gambar/no30_pembahasan2]"
         },
         {
           "teks": "[gambar:gambar/no30_opsiB]",
@@ -154,7 +154,7 @@ window.BANK_SOAL['kemampuan-figural'] = {
         {
           "teks": "[gambar:gambar/no32_opsiD]",
           "bobot": 5,
-          "pembahasan": "[gambar:gambar/no32_pembahasan1]\n• Baris ke-1 dan ke-2: objek persegi berotasi 90° searah jarum jam dan berganti warna pada setiap kolom.\n• Objek lingkaran pada setiap baris memiliki pola ¼, ½, dan ¾ bagian, lalu berganti warna pada setiap kolom.\nSehingga gambar pada baris ke-3 kolom ke-3 adalah\n[gambar:gambar/no32_pembahasan2]"
+          "pembahasan": "[gambar:gambar/no32_pembahasan1]\n• Baris ke-1 dan ke-2: objek persegi berotasi 90° searah jarum jam dan berganti warna pada setiap kolom.\n• Objek lingkaran pada setiap baris memiliki pola ¼, ½, dan ¾ bagian, lalu berganti warna pada setiap kolom.\nJadi, gambar pada baris ke-3 kolom ke-3 adalah\n[gambar:gambar/no32_pembahasan2]"
         },
         {
           "teks": "[gambar:gambar/no32_opsiE]",
