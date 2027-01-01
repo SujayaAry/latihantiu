@@ -188,11 +188,20 @@
   .durasi-wrap .sep{font-weight:700;color:#555}
   .ket-durasi{margin:-6px 0 8px;padding-left:2px;font-size:12.5px;font-weight:400;text-align:left;color:#222;line-height:1.4}
   .ket-durasi.salah{color:#8b1a1a}
-  @media (max-width:420px){
-    .durasi-wrap{flex-wrap:wrap}
-    .durasi-wrap .lbl{flex-basis:100%}
-    .durasi-wrap{column-gap:3px;padding:6px}
-    .durasi-wrap select{padding:8px 1px}
+  @media (max-width:480px){
+    #page-login{padding-left:15px;padding-right:15px}
+    .login-card{max-width:100%;padding:91px 14px 31px}
+    .logo-wrap{width:145px;height:145px;top:-72px}
+    .field .icon{width:48px}
+    .field input{padding-left:14px}
+    .durasi-wrap{column-gap:4px;padding:5px 5px 5px 8px;min-width:0}
+    .durasi-wrap select{width:45px;height:34px;padding:0 0 0 7px}
+    .ket-durasi{margin-bottom:4px;padding-left:0}
+  }
+  @media (max-width:340px){
+    .durasi-wrap{column-gap:3px;padding:5px 4px}
+    .durasi-wrap .lbl{padding-left:0}
+    .durasi-wrap select{width:38px;padding-left:3px}
   }
   
 
